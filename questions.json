@@ -1,0 +1,36 @@
+{
+  "NEET_Mock_2026_1": [
+    {
+      "id": "Q1",
+      "type": "mcq",
+      "sourceChapter": "Kinematics",
+      "topic": "Motion in a Straight Line",
+      "q": "A particle is moving with uniform acceleration along a straight line. Its velocities at A & B are respectively $7 \\text{ m/s}$ & $17 \\text{ m/s}$. M is mid point of AB. If $t_1$ is the time taken to go from A to M and $t_2$ the time taken to go from M to B, the ratio $t_1 / t_2$ is equal to :-",
+      "imgUrl": "",
+      "options": [
+        "3 : 2",
+        "3 : 1",
+        "2 : 1",
+        "2 : 3"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Let $M$ be the midpoint of $AB$ with total distance $2x$. The velocity at $M$ is given by $v_M = \\sqrt{\\frac{v_A^2 + v_B^2}{2}}$.<br><b>Step 2:</b> Substitute the given values: $v_M = \\sqrt{\\frac{7^2 + 17^2}{2}} = \\sqrt{\\frac{49 + 289}{2}} = \\sqrt{169} = 13 \\text{ m/s}$.<br><b>Step 3:</b> Using $v = u + at$, the ratio of times is $\\frac{t_1}{t_2} = \\frac{v_M - v_A}{v_B - v_M} = \\frac{13 - 7}{17 - 13} = \\frac{6}{4} = \\frac{3}{2}$."
+    },
+    {
+      "id": "Q2",
+      "type": "mcq",
+      "sourceChapter": "Kinematics",
+      "topic": "Relative Motion",
+      "q": "A person drops a stone from a building of height $20 \\text{ m}$. At the same instant the front end of a truck passes below the building moving with constant acceleration of $1 \\text{ m/s}^2$ and velocity of $2 \\text{ m/s}$ at that instant. Length of the truck if the stone just misses to hit its rear part is :-",
+      "imgUrl": "",
+      "options": [
+        "$6 \\text{ m}$",
+        "$4 \\text{ m}$",
+        "$5 \\text{ m}$",
+        "$2 \\text{ m}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Find the time taken for the stone to hit the ground using $h = \\frac{1}{2}gt^2$: $20 = \\frac{1}{2}(10)t^2$, which gives $t = 2 \\text{ s}$.<br><b>Step 2:</b> Calculate the distance traveled by the front of the truck in this time using $S = ut + \\frac{1}{2}at^2$: $S = 2(2) + \\frac{1}{2}(1)(2)^2 = 4 + 2 = 6 \\text{ m}$.<br><b>Step 3:</b> Since the stone just misses the rear part, the rear end must be exactly at the initial position of the front end. Thus, the length of the truck is $6 \\text{ m}$."
+    }
+  ]
+}
