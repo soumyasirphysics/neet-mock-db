@@ -159,6 +159,326 @@
       ],
       "correct": 0,
       "sol": "<b>Step 1:</b> From the balanced meter bridge condition initially, $\\frac{R}{20} = \\frac{60}{100 - 60} = \\frac{60}{40} = \\frac{3}{2}$, which gives $R = 30\\ \\Omega$.<br><b>Step 2:</b> Connecting a $20\\ \\Omega$ resistor in parallel with $S = 20\\ \\Omega$ reduces the right-gap resistance to $S' = \\frac{20 \\times 20}{20 + 20} = 10\\ \\Omega$.<br><b>Step 3:</b> For the new balance length $l'$, $\\frac{l'}{100 - l'} = \\frac{30}{10} = 3 \\implies l' = 75\\text{ cm}$, so the null point shifts by $75 - 60 = 15\\text{ cm}$ towards the right end."
+    },
+    {
+      "id": "Q11",
+      "type": "mcq",
+      "sourceChapter": "Units and Measurements",
+      "topic": "Vernier Calipers",
+      "q": "In a Vernier calipers, $1\\text{ main scale division (MSD)} = 1\\text{ mm}$ and $10$ Vernier scale divisions coincide with $9$ main scale divisions. When the jaws are brought in contact with nothing between them, the zero of the Vernier scale lies slightly to the left of the zero of the main scale (within $1\\text{ mm}$), and the $6\\text{th}$ Vernier division coincides with a main scale division. While measuring the length of a cylinder, the main scale reads $3.2\\text{ cm}$ and the $4\\text{th}$ Vernier division coincides with a main scale division. The true length of the cylinder is:",
+      "imgUrl": "",
+      "options": [
+        "$3.20\\text{ cm}$",
+        "$3.24\\text{ cm}$",
+        "$3.28\\text{ cm}$",
+        "$3.30\\text{ cm}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Since $10\\text{ VSD} = 9\\text{ MSD}$, the least count is $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD} = 1\\text{ mm} - 0.9\\text{ mm} = 0.1\\text{ mm} = 0.01\\text{ cm}$.<br><b>Step 2:</b> Because the Vernier zero lies to the left of the main scale zero, the zero error is negative: $e = -(10 - 6) \\times \\text{LC} = -4 \\times 0.01\\text{ cm} = -0.04\\text{ cm}$.<br><b>Step 3:</b> The observed reading is $3.2\\text{ cm} + 4(0.01\\text{ cm}) = 3.24\\text{ cm}$, so the true length is $\\text{Observed Reading} - e = 3.24 - (-0.04) = 3.28\\text{ cm}$."
+    },
+    {
+      "id": "Q12",
+      "type": "mcq",
+      "sourceChapter": "Kinematics",
+      "topic": "Relative Motion in 2D",
+      "q": "A swimmer can swim at a speed of $5\\text{ m/s}$ in still water and wants to cross a straight river of width $240\\text{ m}$ flowing uniformly at $3\\text{ m/s}$. The difference between the time taken to cross the river along the shortest possible path and the minimum possible time to cross the river is:",
+      "imgUrl": "",
+      "options": [
+        "$8\\text{ s}$",
+        "$12\\text{ s}$",
+        "$16\\text{ s}$",
+        "$20\\text{ s}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> For the minimum crossing time, the swimmer must swim perpendicular to the river bank, giving $t_{\\min} = \\frac{d}{v_s} = \\frac{240}{5} = 48\\text{ s}$.<br><b>Step 2:</b> For the shortest path (zero drift), the swimmer's resultant velocity must be perpendicular to the river flow, with magnitude $v_{\\perp} = \\sqrt{v_s^{2} - v_r^{2}} = \\sqrt{5^{2} - 3^{2}} = 4\\text{ m/s}$, taking time $t_{\\text{short}} = \\frac{240}{4} = 60\\text{ s}$.<br><b>Step 3:</b> Therefore, the required time difference is $t_{\\text{short}} - t_{\\min} = 60\\text{ s} - 48\\text{ s} = 12\\text{ s}$."
+    },
+    {
+      "id": "Q13",
+      "type": "mcq",
+      "sourceChapter": "Electric Charges and Fields",
+      "topic": "Electric Dipole in Uniform Field",
+      "q": "An electric dipole of dipole moment $p = 4 \\times 10^{-6}\\text{ C}\\cdot\\text{m}$ is held in a uniform electric field $E = 5 \\times 10^{4}\\text{ N/C}$ at an angle of $120^{\\circ}$ with the direction of the field. If the dipole is released from rest and is free to rotate about its centre, its maximum kinetic energy during the subsequent motion is:",
+      "imgUrl": "",
+      "options": [
+        "$0.1\\text{ J}$",
+        "$0.2\\text{ J}$",
+        "$0.4\\text{ J}$",
+        "$0.3\\text{ J}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> The electrostatic potential energy of a dipole is $U(\\theta) = -pE\\cos\\theta$, where $pE = (4 \\times 10^{-6})(5 \\times 10^{4}) = 0.2\\text{ J}$.<br><b>Step 2:</b> Initially at $\\theta = 120^{\\circ}$, $U_i = -pE\\cos 120^{\\circ} = +\\frac{1}{2}pE = +0.1\\text{ J}$; kinetic energy is maximum at the stable equilibrium position $\\theta = 0^{\\circ}$, where $U_{\\min} = -pE\\cos 0^{\\circ} = -0.2\\text{ J}$.<br><b>Step 3:</b> By conservation of mechanical energy, $K_{\\max} = U_i - U_{\\min} = 0.1 - (-0.2) = 0.3\\text{ J}$."
+    },
+    {
+      "id": "Q14",
+      "type": "mcq",
+      "sourceChapter": "Electrostatic Potential and Capacitance",
+      "topic": "Combination of Parallel Plates",
+      "q": "Four identical thin conducting plates, each of area $A$, are arranged parallel to one another with equal separation $d$ between consecutive plates as shown in the figure. Plates $1$ and $3$ are connected by a conducting wire, while terminals $X$ and $Y$ are connected to plates $2$ and $4$, respectively. The equivalent capacitance between terminals $X$ and $Y$ is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20220%22%20width%3D%22360%22%20height%3D%22220%22%3E%3Crect%20width%3D%22360%22%20height%3D%22220%22%20fill%3D%22%23ffffff%22/%3E%3Cpolyline%20points%3D%22100,65%20100,32%20210,32%20210,65%22%20fill%3D%22none%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cpolyline%20points%3D%22155,165%20155,192%2052,192%22%20fill%3D%22none%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%22265%22%20y1%3D%22115%22%20x2%3D%22312%22%20y2%3D%22115%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%22100%22%20y1%3D%2265%22%20x2%3D%22100%22%20y2%3D%22165%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%224%22/%3E%3Cline%20x1%3D%22155%22%20y1%3D%2265%22%20x2%3D%22155%22%20y2%3D%22165%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%224%22/%3E%3Cline%20x1%3D%22210%22%20y1%3D%2265%22%20x2%3D%22210%22%20y2%3D%22165%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%224%22/%3E%3Cline%20x1%3D%22265%22%20y1%3D%2265%22%20x2%3D%22265%22%20y2%3D%22165%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%224%22/%3E%3Cline%20x1%3D%22105%22%20y1%3D%22130%22%20x2%3D%22150%22%20y2%3D%22130%22%20stroke%3D%22%23777777%22%20stroke-width%3D%221.2%22%20stroke-dasharray%3D%223,3%22/%3E%3Cline%20x1%3D%22160%22%20y1%3D%22130%22%20x2%3D%22205%22%20y2%3D%22130%22%20stroke%3D%22%23777777%22%20stroke-width%3D%221.2%22%20stroke-dasharray%3D%223,3%22/%3E%3Cline%20x1%3D%22215%22%20y1%3D%22130%22%20x2%3D%22260%22%20y2%3D%22130%22%20stroke%3D%22%23777777%22%20stroke-width%3D%221.2%22%20stroke-dasharray%3D%223,3%22/%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22192%22%20r%3D%224%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22312%22%20cy%3D%22115%22%20r%3D%224%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2284%22%20y%3D%2278%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E1%3C/text%3E%3Ctext%20x%3D%22139%22%20y%3D%2278%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E2%3C/text%3E%3Ctext%20x%3D%22194%22%20y%3D%2278%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E3%3C/text%3E%3Ctext%20x%3D%22249%22%20y%3D%2278%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E4%3C/text%3E%3Ctext%20x%3D%22123%22%20y%3D%22123%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-style%3D%22italic%22%20fill%3D%22%23444444%22%3Ed%3C/text%3E%3Ctext%20x%3D%22178%22%20y%3D%22123%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-style%3D%22italic%22%20fill%3D%22%23444444%22%3Ed%3C/text%3E%3Ctext%20x%3D%22233%22%20y%3D%22123%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-style%3D%22italic%22%20fill%3D%22%23444444%22%3Ed%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%22197%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EX%3C/text%3E%3Ctext%20x%3D%22323%22%20y%3D%22120%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EY%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$\\frac{2\\varepsilon_0 A}{3d}$",
+        "$\\frac{3\\varepsilon_0 A}{2d}$",
+        "$\\frac{\\varepsilon_0 A}{3d}$",
+        "$\\frac{2\\varepsilon_0 A}{d}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Let $C = \\frac{\\varepsilon_0 A}{d}$ be the capacitance between any two adjacent plates, and let the common potential of connected plates $1$ and $3$ be node $O$.<br><b>Step 2:</b> Plate pair $(1, 2)$ and plate pair $(2, 3)$ both lie between terminal $X$ and node $O$, so they are in parallel with equivalent capacitance $C_{XO} = C + C = 2C$.<br><b>Step 3:</b> Plate pair $(3, 4)$ of capacitance $C$ connects node $O$ to terminal $Y$ in series with $C_{XO}$, giving $C_{XY} = \\frac{(2C)(C)}{2C + C} = \\frac{2}{3}C = \\frac{2\\varepsilon_0 A}{3d}$."
+    },
+    {
+      "id": "Q15",
+      "type": "mcq",
+      "sourceChapter": "Current Electricity",
+      "topic": "Combination of Cells",
+      "q": "Two cells of emfs $E_1 = 6\\text{ V}$ and $E_2 = 18\\text{ V}$, each having an internal resistance of $2\\ \\Omega$, are connected in parallel with their positive terminals joined together. If this combination is connected across an external resistor of $3\\ \\Omega$, the current passing through the $6\\text{ V}$ cell is:",
+      "imgUrl": "",
+      "options": [
+        "$1.5\\text{ A}$ (discharging)",
+        "$1.5\\text{ A}$ (charging)",
+        "$3.0\\text{ A}$ (charging)",
+        "$4.5\\text{ A}$ (discharging)"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> For the two cells in parallel, $E_{\\text{eq}} = \\frac{E_1/r_1 + E_2/r_2}{1/r_1 + 1/r_2} = \\frac{6/2 + 18/2}{1/2 + 1/2} = 12\\text{ V}$ and $r_{\\text{eq}} = \\frac{2 \\times 2}{2 + 2} = 1\\ \\Omega$.<br><b>Step 2:</b> The total current supplied to the $3\\ \\Omega$ resistor is $I = \\frac{E_{\\text{eq}}}{R + r_{\\text{eq}}} = \\frac{12}{3 + 1} = 3\\text{ A}$, so the terminal potential difference across both cells is $V = IR = 3 \\times 3 = 9\\text{ V}$.<br><b>Step 3:</b> Since $V = 9\\text{ V} > E_1 = 6\\text{ V}$, the $6\\text{ V}$ cell is being charged with current $I_1 = \\frac{V - E_1}{r_1} = \\frac{9 - 6}{2} = 1.5\\text{ A}$."
+    },
+    {
+      "id": "Q16",
+      "type": "mcq",
+      "sourceChapter": "Units and Measurements",
+      "topic": "Error Analysis",
+      "q": "In an experiment to determine the acceleration due to gravity $g$ using a simple pendulum ($T = 2\\pi\\sqrt{\\frac{l}{g}}$), the length $l$ is measured as $100.0\\text{ cm}$ with an accuracy of $1\\text{ mm}$, and the time for $50$ oscillations is recorded as $100\\text{ s}$ using a stopwatch of resolution $0.2\\text{ s}$. The maximum percentage error in the calculated value of $g$ is:",
+      "imgUrl": "",
+      "options": [
+        "$0.3\\%$",
+        "$0.4\\%$",
+        "$0.5\\%$",
+        "$1.4\\%$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Rearranging $T = 2\\pi\\sqrt{\\frac{l}{g}}$ gives $g = \\frac{4\\pi^{2} l}{T^{2}}$, so the maximum percentage error is $\\frac{\\Delta g}{g} \\times 100\\% = \\left(\\frac{\\Delta l}{l} + 2\\frac{\\Delta T}{T}\\right) \\times 100\\%$.<br><b>Step 2:</b> Here $\\frac{\\Delta l}{l} \\times 100\\% = \\frac{0.1\\text{ cm}}{100.0\\text{ cm}} \\times 100\\% = 0.1\\%$, and since $T = \\frac{t}{n}$, $\\frac{\\Delta T}{T} \\times 100\\% = \\frac{\\Delta t}{t} \\times 100\\% = \\frac{0.2\\text{ s}}{100\\text{ s}} \\times 100\\% = 0.2\\%$.<br><b>Step 3:</b> Substituting both contributions yields $\\frac{\\Delta g}{g} \\times 100\\% = 0.1\\% + 2(0.2\\%) = 0.5\\%$."
+    },
+    {
+      "id": "Q17",
+      "type": "mcq",
+      "sourceChapter": "Kinematics",
+      "topic": "Motion with Variable Velocity",
+      "q": "A particle moving along the positive $x$-axis has its velocity $v$ varying with position $x$ as $v = \\beta\\sqrt{x}$, where $\\beta = 4\\text{ m}^{1/2}\\text{s}^{-1}$. If the particle starts from $x = 0$ at $t = 0$, the distance travelled by it in the first $3\\text{ s}$ is:",
+      "imgUrl": "",
+      "options": [
+        "$36\\text{ m}$",
+        "$18\\text{ m}$",
+        "$24\\text{ m}$",
+        "$72\\text{ m}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Differentiating $v = \\beta\\sqrt{x}$ with respect to $x$, the acceleration is $a = v\\frac{dv}{dx} = (\\beta\\sqrt{x})\\left(\\frac{\\beta}{2\\sqrt{x}}\\right) = \\frac{\\beta^{2}}{2} = \\frac{4^{2}}{2} = 8\\text{ m/s}^{2}$, which is constant.<br><b>Step 2:</b> At $t = 0$, the particle is at $x = 0$, so its initial velocity is $u = \\beta\\sqrt{0} = 0$.<br><b>Step 3:</b> Using the uniform acceleration equation $s = ut + \\frac{1}{2}at^{2}$, the distance travelled in $t = 3\\text{ s}$ is $s = 0 + \\frac{1}{2}(8)(3)^{2} = 36\\text{ m}$."
+    },
+    {
+      "id": "Q18",
+      "type": "mcq",
+      "sourceChapter": "Electric Charges and Fields",
+      "topic": "Electric Field of Concentric Shells",
+      "q": "Two thin concentric conducting spherical shells of radii $R$ and $2R$ carry net charges $+2Q$ and $-5Q$, respectively. The ratio of the magnitude of the electric field at a distance $\\frac{3R}{2}$ from the centre to that at a distance $3R$ from the centre is:",
+      "imgUrl": "",
+      "options": [
+        "$2:3$",
+        "$8:7$",
+        "$8:5$",
+        "$8:3$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> For a spherical Gaussian surface of radius $r_1 = \\frac{3R}{2}$ (between the two shells), the enclosed charge is $q_1 = +2Q$, so $E_1 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{2Q}{(3R/2)^{2}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{8Q}{9R^{2}}$.<br><b>Step 2:</b> For a spherical Gaussian surface of radius $r_2 = 3R$ (outside both shells), the enclosed charge is $q_2 = +2Q - 5Q = -3Q$, so $|E_2| = \\frac{1}{4\\pi\\varepsilon_0}\\frac{3Q}{(3R)^{2}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{3Q}{9R^{2}}$.<br><b>Step 3:</b> Taking the ratio of the two field magnitudes gives $\\frac{E_1}{|E_2|} = \\frac{8/9}{3/9} = 8:3$."
+    },
+    {
+      "id": "Q19",
+      "type": "mcq",
+      "sourceChapter": "Electrostatic Potential and Capacitance",
+      "topic": "Earthing of Concentric Shells",
+      "q": "Two concentric thin conducting spherical shells have radii $R$ and $3R$. The outer shell is given a charge $+Q$, and the inner shell is connected to the Earth (grounded). The final electrostatic potential of the outer shell is:",
+      "imgUrl": "",
+      "options": [
+        "$\\frac{Q}{12\\pi\\varepsilon_0 R}$",
+        "$\\frac{Q}{18\\pi\\varepsilon_0 R}$",
+        "$\\frac{Q}{9\\pi\\varepsilon_0 R}$",
+        "$0$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Let $q$ be the induced charge on the earthed inner shell; since its potential is zero, $V_{\\text{inner}} = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q}{R} + \\frac{Q}{3R}\\right) = 0$, which gives $q = -\\frac{Q}{3}$.<br><b>Step 2:</b> The final electrostatic potential of the outer shell is the sum of potentials due to both shells: $V_{\\text{outer}} = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{q}{3R} + \\frac{Q}{3R}\\right)$.<br><b>Step 3:</b> Substituting $q = -\\frac{Q}{3}$ yields $V_{\\text{outer}} = \\frac{1}{4\\pi\\varepsilon_0}\\left(\\frac{2Q/3}{3R}\\right) = \\frac{Q}{18\\pi\\varepsilon_0 R}$."
+    },
+    {
+      "id": "Q20",
+      "type": "mcq",
+      "sourceChapter": "Current Electricity",
+      "topic": "Drift Velocity and Electric Field",
+      "q": "Two cylindrical conductors $A$ and $B$ of the same metallic material, having circular cross-sectional radii $r$ and $2r$ respectively, are joined end-to-end in series and carry a steady current $I$ as shown in the figure. If the drift speed of free electrons and the magnitude of the electric field inside section $A$ are $v_0$ and $E_0$ respectively, then inside section $B$ their values are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20175%22%20width%3D%22360%22%20height%3D%22175%22%3E%3Crect%20width%3D%22360%22%20height%3D%22175%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3Cmarker%20id%3D%22arrb%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23222222%22/%3E%3C/marker%3E%3C/defs%3E%3Crect%20x%3D%2270%22%20y%3D%2272%22%20width%3D%22105%22%20height%3D%2236%22%20fill%3D%22%23eff6ff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22175%22%20y%3D%2254%22%20width%3D%22115%22%20height%3D%2272%22%20fill%3D%22%23eff6ff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%2265%22%20y1%3D%2290%22%20x2%3D%22295%22%20y2%3D%2290%22%20stroke%3D%22%23888888%22%20stroke-width%3D%221.2%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%2218%22%20y1%3D%2290%22%20x2%3D%2262%22%20y2%3D%2290%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.2%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22298%22%20y1%3D%2290%22%20x2%3D%22342%22%20y2%3D%2290%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.2%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22118%22%20y1%3D%2290%22%20x2%3D%22118%22%20y2%3D%2274%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.4%22%20marker-end%3D%22url(%23arrb)%22/%3E%3Cline%20x1%3D%22230%22%20y1%3D%2290%22%20x2%3D%22230%22%20y2%3D%2256%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.4%22%20marker-end%3D%22url(%23arrb)%22/%3E%3Ctext%20x%3D%2235%22%20y%3D%2279%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3EI%3C/text%3E%3Ctext%20x%3D%22315%22%20y%3D%2279%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3EI%3C/text%3E%3Ctext%20x%3D%22124%22%20y%3D%2286%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-style%3D%22italic%22%20fill%3D%22%23222222%22%3Er%3C/text%3E%3Ctext%20x%3D%22236%22%20y%3D%2278%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-style%3D%22italic%22%20fill%3D%22%23222222%22%3E2r%3C/text%3E%3Ctext%20x%3D%2292%22%20y%3D%2260%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%231d4ed8%22%3ESection%20A%3C/text%3E%3Ctext%20x%3D%22202%22%20y%3D%2242%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%231d4ed8%22%3ESection%20B%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$\\frac{v_0}{2}$ and $\\frac{E_0}{2}$",
+        "$\\frac{v_0}{4}$ and $E_0$",
+        "$\\frac{v_0}{2}$ and $\\frac{E_0}{4}$",
+        "$\\frac{v_0}{4}$ and $\\frac{E_0}{4}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> Because sections $A$ and $B$ are connected in series, the steady current $I$ is the same in both, while their cross-sectional areas satisfy $\\frac{A_B}{A_A} = \\frac{\\pi(2r)^{2}}{\\pi r^{2}} = 4$.<br><b>Step 2:</b> For the same material (constant free-electron density $n$ and resistivity $\\rho$), drift speed is $v_d = \\frac{I}{neA} \\propto \\frac{1}{A}$, so $v_{dB} = \\frac{v_0}{4}$.<br><b>Step 3:</b> Similarly, electric field inside a conductor is $E = \\rho J = \\frac{\\rho I}{A} \\propto \\frac{1}{A}$, which gives $E_B = \\frac{E_0}{4}$."
+    },
+    {
+      "id": "Q21",
+      "type": "mcq",
+      "sourceChapter": "Units and Measurements",
+      "topic": "Dimensional Consistency",
+      "q": "The force $F$ acting on a particle is given by the relation $F = \\frac{a}{t} + bx\\exp\\left(-\\frac{cx}{t}\\right)$, where $x$ is displacement, $t$ is time, and $a$, $b$, $c$ are constants. The dimensional formula of $\\frac{ac}{b}$ is:",
+      "imgUrl": "",
+      "options": [
+        "$[M^{0} L^{0} T^{2}]$",
+        "$[M^{0} L^{2} T^{-2}]$",
+        "$[M^{0} L^{1} T^{-1}]$",
+        "$[M^{1} L^{0} T^{-2}]$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Since the argument of an exponential function must be dimensionless, $\\left[\\frac{cx}{t}\\right] = [M^{0} L^{0} T^{0}]$, which gives $[c] = \\left[\\frac{t}{x}\\right] = [L^{-1} T^{1}]$.<br><b>Step 2:</b> By the principle of homogeneity of dimensions, $\\left[\\frac{a}{t}\\right] = [F] = [M L T^{-2}] \\implies [a] = [M L T^{-1}]$, and $[bx] = [F] \\implies [b] = [M L^{0} T^{-2}]$.<br><b>Step 3:</b> Combining these dimensions yields $\\left[\\frac{ac}{b}\\right] = \\frac{[M L T^{-1}][L^{-1} T^{1}]}{[M T^{-2}]} = [M^{0} L^{0} T^{2}]$."
+    },
+    {
+      "id": "Q22",
+      "type": "mcq",
+      "sourceChapter": "Kinematics",
+      "topic": "Equation of Trajectory",
+      "q": "The trajectory of a projectile launched from the origin in a vertical $x$-$y$ plane (with the $y$-axis directed vertically upwards) is given by $y = \\sqrt{3}x - \\frac{x^{2}}{20}$, where $x$ and $y$ are in metres. Taking $g = 10\\text{ m/s}^{2}$, the initial speed of projection and the maximum height attained by the projectile are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$10\\text{ m/s}$ and $15\\text{ m}$",
+        "$20\\text{ m/s}$ and $15\\text{ m}$",
+        "$20\\text{ m/s}$ and $30\\text{ m}$",
+        "$10\\sqrt{3}\\text{ m/s}$ and $15\\text{ m}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Comparing $y = \\sqrt{3}x - \\frac{x^{2}}{20}$ with the standard trajectory equation $y = x\\tan\\theta - \\frac{gx^{2}}{2u^{2}\\cos^{2}\\theta}$ gives $\\tan\\theta = \\sqrt{3} \\implies \\theta = 60^{\\circ}$, so $\\cos\\theta = \\frac{1}{2}$ and $\\sin\\theta = \\frac{\\sqrt{3}}{2}$.<br><b>Step 2:</b> Equating the $x^{2}$ coefficients gives $\\frac{g}{2u^{2}\\cos^{2}\\theta} = \\frac{1}{20} \\implies \\frac{10}{2u^{2}(1/4)} = \\frac{1}{20} \\implies u^{2} = 400 \\implies u = 20\\text{ m/s}$.<br><b>Step 3:</b> The maximum height attained is $H = \\frac{u^{2}\\sin^{2}\\theta}{2g} = \\frac{400 \\times (3/4)}{2 \\times 10} = 15\\text{ m}$."
+    },
+    {
+      "id": "Q23",
+      "type": "mcq",
+      "sourceChapter": "Electric Charges and Fields",
+      "topic": "Gauss's Law in Non-Uniform Field",
+      "q": "A cube of side $a = 0.2\\text{ m}$ is placed in a region of non-uniform electric field $\\vec{E} = (50x + 20)\\hat{i}\\text{ N/C}$ (where $x$ is in metres) with its left face lying in the plane $x = 0.2\\text{ m}$, as shown in the figure. The net electric charge enclosed inside the cube is: (Take $\\varepsilon_0 = 8.85 \\times 10^{-12}\\text{ C}^{2}\\text{N}^{-1}\\text{m}^{-2}$)",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20215%22%20width%3D%22360%22%20height%3D%22215%22%3E%3Crect%20width%3D%22360%22%20height%3D%22215%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23222222%22/%3E%3C/marker%3E%3Cmarker%20id%3D%22arrR%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2265%22%20y1%3D%22155%22%20x2%3D%22335%22%20y2%3D%22155%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%2265%22%20y1%3D%22155%22%20x2%3D%2265%22%20y2%3D%2220%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%2265%22%20y1%3D%22155%22%20x2%3D%2225%22%20y2%3D%22195%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpolygon%20points%3D%22145,75%20145,155%20123,177%20123,97%22%20fill%3D%22%23dbeafe%22%20fill-opacity%3D%220.7%22%20stroke%3D%22none%22/%3E%3Cpolygon%20points%3D%22225,75%20225,155%20203,177%20203,97%22%20fill%3D%22%23bfdbfe%22%20fill-opacity%3D%220.7%22%20stroke%3D%22none%22/%3E%3Cline%20x1%3D%22145%22%20y1%3D%2275%22%20x2%3D%22145%22%20y2%3D%22155%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%224,3%22/%3E%3Cline%20x1%3D%22145%22%20y1%3D%22155%22%20x2%3D%22225%22%20y2%3D%22155%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%224,3%22/%3E%3Cline%20x1%3D%22145%22%20y1%3D%22155%22%20x2%3D%22123%22%20y2%3D%22177%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%224,3%22/%3E%3Cpolygon%20points%3D%22123,97%20203,97%20203,177%20123,177%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Cpolyline%20points%3D%22123,97%20145,75%20225,75%20225,155%20203,177%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22203%22%20y1%3D%2297%22%20x2%3D%22225%22%20y2%3D%2275%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22248%22%20y1%3D%2288%22%20x2%3D%22312%22%20y2%3D%2288%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Cline%20x1%3D%22248%22%20y1%3D%22115%22%20x2%3D%22312%22%20y2%3D%22115%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Cline%20x1%3D%22248%22%20y1%3D%22142%22%20x2%3D%22312%22%20y2%3D%22142%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Ctext%20x%3D%2253%22%20y%3D%2225%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23222222%22%3Ey%3C/text%3E%3Ctext%20x%3D%22336%22%20y%3D%22170%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23222222%22%3Ex%3C/text%3E%3Ctext%20x%3D%2214%22%20y%3D%22203%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23222222%22%3Ez%3C/text%3E%3Ctext%20x%3D%2250%22%20y%3D%22152%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3EO%3C/text%3E%3Ctext%20x%3D%2286%22%20y%3D%22148%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20fill%3D%22%23333333%22%3E0.2%20m%3C/text%3E%3Ctext%20x%3D%22160%22%20y%3D%2266%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20fill%3D%22%231d4ed8%22%20font-weight%3D%22bold%22%3Ea%20%3D%200.2%20m%3C/text%3E%3Ctext%20x%3D%22228%22%20y%3D%22173%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20fill%3D%22%23333333%22%3Ex%20%3D%200.4%20m%3C/text%3E%3Ctext%20x%3D%22274%22%20y%3D%2274%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3EE%3C/text%3E%3Cline%20x1%3D%22273%22%20y1%3D%2260%22%20x2%3D%22286%22%20y2%3D%2260%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.3%22%20marker-end%3D%22url(%23arrR)%22/%3E%3C/svg%3E",
+      "options": [
+        "$1.77\\text{ pC}$",
+        "$7.08\\text{ pC}$",
+        "$3.54\\text{ pC}$",
+        "$14.16\\text{ pC}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Since $\\vec{E}$ is directed strictly along $+\\hat{i}$, electric flux passes only through the left face ($x_1 = 0.2\\text{ m}$) and the right face ($x_2 = 0.4\\text{ m}$), each of area $A = a^{2} = (0.2)^{2} = 0.04\\text{ m}^{2}$.<br><b>Step 2:</b> Evaluating the field on both faces gives $E_1 = 50(0.2) + 20 = 30\\text{ N/C}$ and $E_2 = 50(0.4) + 20 = 40\\text{ N/C}$, so the net outward flux is $\\Phi_{\\text{net}} = (E_2 - E_1)A = (40 - 30)(0.04) = 0.4\\text{ N}\\cdot\\text{m}^{2}/\\text{C}$.<br><b>Step 3:</b> By Gauss's law, the enclosed charge is $q_{\\text{in}} = \\varepsilon_0 \\Phi_{\\text{net}} = 8.85 \\times 10^{-12} \\times 0.4 = 3.54 \\times 10^{-12}\\text{ C} = 3.54\\text{ pC}$."
+    },
+    {
+      "id": "Q24",
+      "type": "mcq",
+      "sourceChapter": "Electrostatic Potential and Capacitance",
+      "topic": "Redistribution of Charge and Energy Loss",
+      "q": "A $4\\ \\mu\\text{F}$ capacitor is charged to $100\\text{ V}$ and a $6\\ \\mu\\text{F}$ capacitor is charged to $50\\text{ V}$. Both capacitors are disconnected from their charging batteries and then connected in parallel such that the positive plate of one is joined to the negative plate of the other. The total heat dissipated in the connecting wires is:",
+      "imgUrl": "",
+      "options": [
+        "$3\\text{ mJ}$",
+        "$13.5\\text{ mJ}$",
+        "$27\\text{ mJ}$",
+        "$54\\text{ mJ}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> The initial charges on the capacitors are $q_1 = C_1 V_1 = 4 \\times 100 = 400\\ \\mu\\text{C}$ and $q_2 = C_2 V_2 = 6 \\times 50 = 300\\ \\mu\\text{C}$, with initial total stored energy $U_i = \\frac{1}{2}(4 \\times 10^{-6})(100)^{2} + \\frac{1}{2}(6 \\times 10^{-6})(50)^{2} = 20 + 7.5 = 27.5\\text{ mJ}$.<br><b>Step 2:</b> When connected with opposite polarity, the net charge is $q_{\\text{net}} = |q_1 - q_2| = 100\\ \\mu\\text{C}$, yielding a common potential $V_c = \\frac{q_{\\text{net}}}{C_1 + C_2} = \\frac{100\\ \\mu\\text{C}}{10\\ \\mu\\text{F}} = 10\\text{ V}$.<br><b>Step 3:</b> The final energy is $U_f = \\frac{1}{2}(C_1 + C_2)V_c^{2} = \\frac{1}{2}(10 \\times 10^{-6})(10)^{2} = 0.5\\text{ mJ}$, so the heat dissipated is $\\Delta H = U_i - U_f = 27.5 - 0.5 = 27\\text{ mJ}$."
+    },
+    {
+      "id": "Q25",
+      "type": "mcq",
+      "sourceChapter": "Current Electricity",
+      "topic": "Electrical Power and Heating",
+      "q": "Two electric bulbs $B_1$ and $B_2$ are rated $(60\\text{ W},\\ 220\\text{ V})$ and $(120\\text{ W},\\ 220\\text{ V})$, respectively. If they are connected in series across a $220\\text{ V}$ supply, the ratio of the power dissipated in $B_1$ to that in $B_2$ ($P_1 : P_2$) and the total power consumed by the combination are respectively: (Assume the filament resistances remain constant)",
+      "imgUrl": "",
+      "options": [
+        "$1:2$ and $40\\text{ W}$",
+        "$2:1$ and $40\\text{ W}$",
+        "$2:1$ and $180\\text{ W}$",
+        "$1:2$ and $90\\text{ W}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Using $R = \\frac{V^{2}}{P_{\\text{rated}}}$, the resistances of the two bulbs are $R_1 = \\frac{220^{2}}{60}$ and $R_2 = \\frac{220^{2}}{120}$, which gives the resistance ratio $\\frac{R_1}{R_2} = \\frac{120}{60} = 2:1$.<br><b>Step 2:</b> In a series combination, the same current $I$ flows through both bulbs, so the power dissipated satisfies $P = I^{2}R \\propto R$, giving $P_1 : P_2 = R_1 : R_2 = 2:1$.<br><b>Step 3:</b> For two bulbs of the same voltage rating connected in series across their rated voltage, the total power consumed is $P_{\\text{total}} = \\frac{P_{1,\\text{rated}} P_{2,\\text{rated}}}{P_{1,\\text{rated}} + P_{2,\\text{rated}}} = \\frac{60 \\times 120}{60 + 120} = 40\\text{ W}$."
+    },
+    {
+      "id": "Q26",
+      "type": "mcq",
+      "sourceChapter": "Units and Measurements",
+      "topic": "Propagation of Errors",
+      "q": "In an experiment to determine the resistivity $\\rho$ of a cylindrical wire of length $l$ and diameter $d$, its resistance $R$ is obtained from Ohm's law as $R = \\frac{V}{I}$. If the maximum percentage errors in measuring potential difference $V$, current $I$, diameter $d$, and length $l$ are $2\\%$, $1\\%$, $0.5\\%$, and $1\\%$ respectively, the maximum percentage error in the calculated value of $\\rho$ is:",
+      "imgUrl": "",
+      "options": [
+        "$3.5\\%$",
+        "$4.5\\%$",
+        "$6.0\\%$",
+        "$5.0\\%$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> Expressing resistivity in terms of all measured quantities gives $\\rho = \\frac{RA}{l} = \\frac{V}{I} \\cdot \\frac{\\pi d^{2}}{4l}$.<br><b>Step 2:</b> For maximum fractional error, all relative error contributions add up with the magnitudes of their exponents: $\\frac{\\Delta \\rho}{\\rho}\\% = \\frac{\\Delta V}{V}\\% + \\frac{\\Delta I}{I}\\% + 2\\frac{\\Delta d}{d}\\% + \\frac{\\Delta l}{l}\\%$.<br><b>Step 3:</b> Substituting the given values gives $\\frac{\\Delta \\rho}{\\rho}\\% = 2\\% + 1\\% + 2(0.5\\%) + 1\\% = 5.0\\%$."
+    },
+    {
+      "id": "Q27",
+      "type": "mcq",
+      "sourceChapter": "Kinematics",
+      "topic": "Motion Under Gravity",
+      "q": "A stone $A$ is dropped from rest from the top of a tower of height $100\\text{ m}$. At the exact same instant, another stone $B$ is projected vertically upwards from the ground along the same vertical line with a speed of $25\\text{ m/s}$. Taking $g = 10\\text{ m/s}^{2}$, the height above the ground at which the two stones meet and the velocity of stone $B$ at that instant are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$20\\text{ m}$ and $15\\text{ m/s}$ upwards",
+        "$80\\text{ m}$ and $15\\text{ m/s}$ downwards",
+        "$20\\text{ m}$ and $15\\text{ m/s}$ downwards",
+        "$20\\text{ m}$ and $25\\text{ m/s}$ downwards"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Since both stones experience the same downward acceleration $g$, their relative acceleration is zero and their relative speed of approach is constant at $u_{\\text{rel}} = 25\\text{ m/s}$, so they meet after $t = \\frac{H}{u_{\\text{rel}}} = \\frac{100}{25} = 4\\text{ s}$.<br><b>Step 2:</b> In $4\\text{ s}$, stone $A$ falls a distance $s_A = \\frac{1}{2}gt^{2} = \\frac{1}{2}(10)(4)^{2} = 80\\text{ m}$, so the meeting point is at a height $h = 100 - 80 = 20\\text{ m}$ above the ground.<br><b>Step 3:</b> Taking upwards as positive, the velocity of stone $B$ at $t = 4\\text{ s}$ is $v_B = u - gt = 25 - 10(4) = -15\\text{ m/s}$, i.e., $15\\text{ m/s}$ downwards."
+    },
+    {
+      "id": "Q28",
+      "type": "mcq",
+      "sourceChapter": "Electric Charges and Fields",
+      "topic": "Coulomb's Law in Dielectric Medium",
+      "q": "Two identical small charged pith balls, each of mass $m$ and density $\\rho = 1.5\\text{ g/cm}^{3}$, are suspended from the same point by two insulating silk threads of equal length. In air, the threads make an equilibrium angle $\\theta$ with each other. When the entire system is immersed in a non-conducting liquid of density $\\sigma = 0.9\\text{ g/cm}^{3}$, the equilibrium angle $\\theta$ between the threads remains unchanged. The dielectric constant $K$ of the liquid is:",
+      "imgUrl": "",
+      "options": [
+        "$2.5$",
+        "$1.5$",
+        "$2.0$",
+        "$3.0$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> In air, balancing horizontal and vertical forces on either ball gives $\\tan\\left(\\frac{\\theta}{2}\\right) = \\frac{F_e}{mg}$.<br><b>Step 2:</b> Inside the liquid of dielectric constant $K$ and density $\\sigma$, the electrostatic force drops to $F_e' = \\frac{F_e}{K}$ while buoyancy reduces the effective weight to $W_{\\text{eff}} = mg\\left(1 - \\frac{\\sigma}{\\rho}\\right)$, giving $\\tan\\left(\\frac{\\theta}{2}\\right) = \\frac{F_e}{Kmg(1 - \\sigma/\\rho)}$.<br><b>Step 3:</b> Since $\\theta$ remains unchanged, $K\\left(1 - \\frac{\\sigma}{\\rho}\\right) = 1 \\implies K = \\frac{\\rho}{\\rho - \\sigma} = \\frac{1.5}{1.5 - 0.9} = 2.5$."
+    },
+    {
+      "id": "Q29",
+      "type": "mcq",
+      "sourceChapter": "Electrostatic Potential and Capacitance",
+      "topic": "Equipotential Surfaces",
+      "q": "A set of parallel planar equipotential surfaces perpendicular to the $x$-$y$ plane is shown in the figure, with each line making an angle of $30^{\\circ}$ with the positive $x$-axis. The uniform electric field $\\vec{E}$ in this region is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20215%22%20width%3D%22360%22%20height%3D%22215%22%3E%3Crect%20width%3D%22360%22%20height%3D%22215%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23222222%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2240%22%20y1%3D%22180%22%20x2%3D%22340%22%20y2%3D%22180%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%2240%22%20y1%3D%22180%22%20x2%3D%2240%22%20y2%3D%2220%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%2295%22%20y1%3D%22180%22%20x2%3D%22216%22%20y2%3D%22110%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.2%22/%3E%3Cline%20x1%3D%22150%22%20y1%3D%22180%22%20x2%3D%22271%22%20y2%3D%22110%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.2%22/%3E%3Cline%20x1%3D%22205%22%20y1%3D%22180%22%20x2%3D%22326%22%20y2%3D%22110%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.2%22/%3E%3Cpath%20d%3D%22M%20122%20180%20A%2027%2027%200%200%200%20118.4%20166.5%22%20fill%3D%22none%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.4%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22180%22%20r%3D%222.8%22%20fill%3D%22%23222222%22/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22180%22%20r%3D%222.8%22%20fill%3D%22%23222222%22/%3E%3Ccircle%20cx%3D%22205%22%20cy%3D%22180%22%20r%3D%222.8%22%20fill%3D%22%23222222%22/%3E%3Ctext%20x%3D%2248%22%20y%3D%2226%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3Ey%20(cm)%3C/text%3E%3Ctext%20x%3D%22308%22%20y%3D%22200%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3Ex%20(cm)%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22196%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E0%3C/text%3E%3Ctext%20x%3D%2288%22%20y%3D%22198%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E10%3C/text%3E%3Ctext%20x%3D%22143%22%20y%3D%22198%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E20%3C/text%3E%3Ctext%20x%3D%22198%22%20y%3D%22198%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E30%3C/text%3E%3Ctext%20x%3D%22125%22%20y%3D%22175%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3E30%C2%B0%3C/text%3E%3Ctext%20x%3D%22204%22%20y%3D%22101%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231d4ed8%22%3E10%20V%3C/text%3E%3Ctext%20x%3D%22259%22%20y%3D%22101%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231d4ed8%22%3E20%20V%3C/text%3E%3Ctext%20x%3D%22314%22%20y%3D%22101%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231d4ed8%22%3E30%20V%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$100\\text{ V/m}$ at $120^{\\circ}$ with the $+x$-axis",
+        "$200\\text{ V/m}$ at $60^{\\circ}$ with the $+x$-axis",
+        "$100\\text{ V/m}$ at $60^{\\circ}$ with the $+x$-axis",
+        "$200\\text{ V/m}$ at $120^{\\circ}$ with the $+x$-axis"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> The perpendicular distance between two adjacent equipotential surfaces separated by $\\Delta x = 10\\text{ cm} = 0.1\\text{ m}$ along the $x$-axis is $d_{\\perp} = \\Delta x \\sin 30^{\\circ} = 0.1 \\times 0.5 = 0.05\\text{ m}$.<br><b>Step 2:</b> With a potential difference $\\Delta V = 10\\text{ V}$ between consecutive surfaces, the magnitude of the electric field is $E = \\frac{\\Delta V}{d_{\\perp}} = \\frac{10}{0.05} = 200\\text{ V/m}$.<br><b>Step 3:</b> The electric field is perpendicular to the equipotential surfaces and points from higher to lower potential (upwards and to the left), making an angle of $30^{\\circ} + 90^{\\circ} = 120^{\\circ}$ with the $+x$-axis."
+    },
+    {
+      "id": "Q30",
+      "type": "mcq",
+      "sourceChapter": "Current Electricity",
+      "topic": "Maximum Power Transfer",
+      "q": "A battery of emf $E$ and internal resistance $r$ dissipates the same power when connected across an external resistor of $4\\ \\Omega$ as when connected across an external resistor of $9\\ \\Omega$. If the maximum power that this battery can deliver to an external resistor is $24\\text{ W}$, the emf $E$ of the battery is:",
+      "imgUrl": "",
+      "options": [
+        "$24\\text{ V}$",
+        "$12\\text{ V}$",
+        "$18\\text{ V}$",
+        "$36\\text{ V}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> When a battery delivers the same power to two external resistances $R_1$ and $R_2$, equating $\\frac{E^{2}R_1}{(R_1 + r)^{2}} = \\frac{E^{2}R_2}{(R_2 + r)^{2}}$ yields $r = \\sqrt{R_1 R_2} = \\sqrt{4 \\times 9} = 6\\ \\Omega$.<br><b>Step 2:</b> By the maximum power transfer theorem, maximum power is delivered when the external resistance equals $r$, giving $P_{\\max} = \\frac{E^{2}}{4r}$.<br><b>Step 3:</b> Substituting $P_{\\max} = 24\\text{ W}$ and $r = 6\\ \\Omega$ gives $E^{2} = 4 \\times 6 \\times 24 = 576 \\implies E = 24\\text{ V}$."
     }
   ]
 }
