@@ -1,36 +1,164 @@
 {
-  "NEET_Mock_2026_1": [
+  "NEET_MOCK_2026_01": [
     {
       "id": "Q1",
       "type": "mcq",
-      "sourceChapter": "Kinematics",
-      "topic": "Motion in a Straight Line",
-      "q": "A particle is moving with uniform acceleration along a straight line. Its velocities at A & B are respectively $7 \\text{ m/s}$ & $17 \\text{ m/s}$. M is mid point of AB. If $t_1$ is the time taken to go from A to M and $t_2$ the time taken to go from M to B, the ratio $t_1 / t_2$ is equal to :-",
+      "sourceChapter": "Units and Measurements",
+      "topic": "Dimensional Analysis",
+      "q": "If energy $E$, velocity $v$, and force $F$ are chosen as fundamental physical quantities, the dimensional formula of surface tension is:",
       "imgUrl": "",
       "options": [
-        "3 : 2",
-        "3 : 1",
-        "2 : 1",
-        "2 : 3"
+        "$[E^{1} v^{0} F^{-2}]$",
+        "$[E^{-1} v^{2} F^{1}]$",
+        "$[E^{-1} v^{0} F^{2}]$",
+        "$[E^{1} v^{-2} F^{1}]$"
       ],
-      "correct": 0,
-      "sol": "<b>Step 1:</b> Let $M$ be the midpoint of $AB$ with total distance $2x$. The velocity at $M$ is given by $v_M = \\sqrt{\\frac{v_A^2 + v_B^2}{2}}$.<br><b>Step 2:</b> Substitute the given values: $v_M = \\sqrt{\\frac{7^2 + 17^2}{2}} = \\sqrt{\\frac{49 + 289}{2}} = \\sqrt{169} = 13 \\text{ m/s}$.<br><b>Step 3:</b> Using $v = u + at$, the ratio of times is $\\frac{t_1}{t_2} = \\frac{v_M - v_A}{v_B - v_M} = \\frac{13 - 7}{17 - 13} = \\frac{6}{4} = \\frac{3}{2}$."
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Surface tension is defined as force per unit length, so its dimensions are $[T] = \\frac{[F]}{[L]} = [M^{1} L^{0} T^{-2}]$.<br><b>Step 2:</b> Since energy $E = F \\cdot L$, we can express length in terms of the chosen fundamental quantities as $[L] = \\frac{[E]}{[F]}$.<br><b>Step 3:</b> Substituting $[L]$ into the expression for surface tension gives $[T] = \\frac{[F]}{[E]/[F]} = [E^{-1} v^{0} F^{2}]$."
     },
     {
       "id": "Q2",
       "type": "mcq",
-      "sourceChapter": "Kinematics",
-      "topic": "Relative Motion",
-      "q": "A person drops a stone from a building of height $20 \\text{ m}$. At the same instant the front end of a truck passes below the building moving with constant acceleration of $1 \\text{ m/s}^2$ and velocity of $2 \\text{ m/s}$ at that instant. Length of the truck if the stone just misses to hit its rear part is :-",
+      "sourceChapter": "Electric Charges and Fields",
+      "topic": "Gauss's Law",
+      "q": "A point charge $+q$ is placed at a distance $\\frac{d}{2}$ directly above the centre of a horizontal square of side $d$, and another point charge $-q$ is placed at a distance $\\frac{d}{2}$ directly below the centre of the same square. The magnitude of the net electric flux passing through the square is:",
       "imgUrl": "",
       "options": [
-        "$6 \\text{ m}$",
-        "$4 \\text{ m}$",
-        "$5 \\text{ m}$",
-        "$2 \\text{ m}$"
+        "$0$",
+        "$\\frac{q}{3\\varepsilon_0}$",
+        "$\\frac{q}{6\\varepsilon_0}$",
+        "$\\frac{2q}{3\\varepsilon_0}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Imagine a Gaussian cube of side $d$ centred at $+q$ such that the given square forms its bottom face. By symmetry and Gauss's law, the electric flux due to $+q$ through the square is $\\Phi_1 = \\frac{q}{6\\varepsilon_0}$ directed vertically downwards.<br><b>Step 2:</b> Similarly, imagining a cube of side $d$ centred at $-q$ with the square as its top face, the electric field lines due to $-q$ enter the negative charge, so its flux through the square is $\\Phi_2 = \\frac{q}{6\\varepsilon_0}$, also directed vertically downwards.<br><b>Step 3:</b> Since both flux contributions are in the same downward direction, the net flux magnitude is $\\Phi_{\\text{net}} = \\frac{q}{6\\varepsilon_0} + \\frac{q}{6\\varepsilon_0} = \\frac{q}{3\\varepsilon_0}$."
+    },
+    {
+      "id": "Q3",
+      "type": "mcq",
+      "sourceChapter": "Kinematics",
+      "topic": "Velocity-Time Graph",
+      "q": "The velocity-time ($v$-$t$) graph of a particle moving along a straight line is shown in the figure. The ratio of the total distance travelled to the magnitude of net displacement of the particle from $t = 0\\text{ s}$ to $t = 8\\text{ s}$ is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20220%22%20width%3D%22360%22%20height%3D%22220%22%3E%3Crect%20width%3D%22360%22%20height%3D%22220%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arrow%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23222222%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2250%22%20y1%3D%2240%22%20x2%3D%22170%22%20y2%3D%2240%22%20stroke%3D%22%23999999%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%22110%22%20y1%3D%2240%22%20x2%3D%22110%22%20y2%3D%22110%22%20stroke%3D%22%23999999%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%22170%22%20y1%3D%2240%22%20x2%3D%22170%22%20y2%3D%22110%22%20stroke%3D%22%23999999%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%22230%22%20y1%3D%22110%22%20x2%3D%22230%22%20y2%3D%22180%22%20stroke%3D%22%23999999%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%22180%22%20x2%3D%22230%22%20y2%3D%22180%22%20stroke%3D%22%23999999%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%22205%22%20x2%3D%2250%22%20y2%3D%2218%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23arrow)%22/%3E%3Cline%20x1%3D%2240%22%20y1%3D%22110%22%20x2%3D%22330%22%20y2%3D%22110%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23arrow)%22/%3E%3Cpolyline%20points%3D%2250,110%20110,40%20170,40%20230,180%20290,110%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%2240%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%2240%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22110%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22230%22%20cy%3D%22180%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22290%22%20cy%3D%22110%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ctext%20x%3D%2258%22%20y%3D%2222%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3Ev%20(m/s)%3C/text%3E%3Ctext%20x%3D%22318%22%20y%3D%22128%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3Et%20(s)%3C/text%3E%3Ctext%20x%3D%2218%22%20y%3D%2244%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E%2B10%3C/text%3E%3Ctext%20x%3D%2235%22%20y%3D%22124%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E0%3C/text%3E%3Ctext%20x%3D%2220%22%20y%3D%22184%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E-10%3C/text%3E%3Ctext%20x%3D%22106%22%20y%3D%22126%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E2%3C/text%3E%3Ctext%20x%3D%22166%22%20y%3D%22126%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E4%3C/text%3E%3Ctext%20x%3D%22204%22%20y%3D%22103%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E5%3C/text%3E%3Ctext%20x%3D%22226%22%20y%3D%22103%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E6%3C/text%3E%3Ctext%20x%3D%22286%22%20y%3D%22126%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E8%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$5:2$",
+        "$7:3$",
+        "$5:3$",
+        "$3:2$"
       ],
       "correct": 0,
-      "sol": "<b>Step 1:</b> Find the time taken for the stone to hit the ground using $h = \\frac{1}{2}gt^2$: $20 = \\frac{1}{2}(10)t^2$, which gives $t = 2 \\text{ s}$.<br><b>Step 2:</b> Calculate the distance traveled by the front of the truck in this time using $S = ut + \\frac{1}{2}at^2$: $S = 2(2) + \\frac{1}{2}(1)(2)^2 = 4 + 2 = 6 \\text{ m}$.<br><b>Step 3:</b> Since the stone just misses the rear part, the rear end must be exactly at the initial position of the front end. Thus, the length of the truck is $6 \\text{ m}$."
+      "sol": "<b>Step 1:</b> The area under the $v$-$t$ graph above the time axis ($t = 0\\text{ s}$ to $t = 5\\text{ s}$) forms a trapezium with parallel sides $5\\text{ s}$ and $2\\text{ s}$ and height $10\\text{ m/s}$, giving $A_1 = \\frac{1}{2}(5 + 2)(10) = +35\\text{ m}$.<br><b>Step 2:</b> The area below the time axis ($t = 5\\text{ s}$ to $t = 8\\text{ s}$) forms a triangle with base $3\\text{ s}$ and height $-10\\text{ m/s}$, giving $A_2 = \\frac{1}{2}(3)(-10) = -15\\text{ m}$.<br><b>Step 3:</b> Total distance is $|A_1| + |A_2| = 35 + 15 = 50\\text{ m}$, and net displacement is $A_1 + A_2 = 35 - 15 = 20\\text{ m}$; hence the required ratio is $\\frac{50}{20} = 5:2$."
+    },
+    {
+      "id": "Q4",
+      "type": "mcq",
+      "sourceChapter": "Electrostatic Potential and Capacitance",
+      "topic": "Dielectric in Parallel Plate Capacitor",
+      "q": "A parallel plate capacitor of capacitance $C$ is charged to a potential difference $V$ and then disconnected from the battery. A dielectric slab of dielectric constant $K = 4$ is now inserted to completely fill the space between the plates. What is the change in electrostatic potential energy ($\\Delta U = U_f - U_i$) stored in the capacitor?",
+      "imgUrl": "",
+      "options": [
+        "$+\\frac{3}{2}CV^{2}$",
+        "$-\\frac{3}{4}CV^{2}$",
+        "$+\\frac{3}{8}CV^{2}$",
+        "$-\\frac{3}{8}CV^{2}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> The initial energy stored in the capacitor is $U_i = \\frac{1}{2}CV^{2} = \\frac{Q^{2}}{2C}$, where $Q = CV$.<br><b>Step 2:</b> Since the battery is disconnected, the charge $Q$ remains conserved while the capacitance increases to $C' = KC = 4C$, so the final energy becomes $U_f = \\frac{Q^{2}}{2C'} = \\frac{U_i}{K} = \\frac{1}{8}CV^{2}$.<br><b>Step 3:</b> Therefore, the change in stored energy is $\\Delta U = U_f - U_i = \\frac{1}{8}CV^{2} - \\frac{1}{2}CV^{2} = -\\frac{3}{8}CV^{2}$."
+    },
+    {
+      "id": "Q5",
+      "type": "mcq",
+      "sourceChapter": "Current Electricity",
+      "topic": "Kirchhoff's Laws and Circuit Analysis",
+      "q": "In the electrical circuit shown in the figure, a cell of emf $12\\text{ V}$ and internal resistance $r = 1\\ \\Omega$ is connected across the resistor network. The potential difference $(V_A - V_B)$ between points $A$ and $B$ is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20235%22%20width%3D%22360%22%20height%3D%22235%22%3E%3Crect%20width%3D%22360%22%20height%3D%22235%22%20fill%3D%22%23ffffff%22/%3E%3Cpolyline%20points%3D%2270,95%20180,35%20290,95%20180,155%2070,95%22%20fill%3D%22none%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cpolyline%20points%3D%2270,95%2070,198%20150,198%22%20fill%3D%22none%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cpolyline%20points%3D%22159,198%20290,198%20290,95%22%20fill%3D%22none%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%22150%22%20y1%3D%22183%22%20x2%3D%22150%22%20y2%3D%22213%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22159%22%20y1%3D%22190%22%20x2%3D%22159%22%20y2%3D%22206%22%20stroke%3D%22%23222222%22%20stroke-width%3D%223.5%22/%3E%3Cg%20transform%3D%22translate(125,65)%20rotate(-28.6)%22%3E%3Crect%20x%3D%22-20%22%20y%3D%22-7%22%20width%3D%2240%22%20height%3D%2214%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate(235,65)%20rotate(28.6)%22%3E%3Crect%20x%3D%22-20%22%20y%3D%22-7%22%20width%3D%2240%22%20height%3D%2214%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate(125,125)%20rotate(28.6)%22%3E%3Crect%20x%3D%22-20%22%20y%3D%22-7%22%20width%3D%2240%22%20height%3D%2214%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate(235,125)%20rotate(-28.6)%22%3E%3Crect%20x%3D%22-20%22%20y%3D%22-7%22%20width%3D%2240%22%20height%3D%2214%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3C/g%3E%3Crect%20x%3D%22197%22%20y%3D%22191%22%20width%3D%2236%22%20height%3D%2214%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Ccircle%20cx%3D%2270%22%20cy%3D%2295%22%20r%3D%223.5%22%20fill%3D%22%23222222%22/%3E%3Ccircle%20cx%3D%22290%22%20cy%3D%2295%22%20r%3D%223.5%22%20fill%3D%22%23222222%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%2235%22%20r%3D%223.5%22%20fill%3D%22%23dc2626%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%22155%22%20r%3D%223.5%22%20fill%3D%22%23dc2626%22/%3E%3Ctext%20x%3D%2252%22%20y%3D%2299%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EP%3C/text%3E%3Ctext%20x%3D%22299%22%20y%3D%2299%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EQ%3C/text%3E%3Ctext%20x%3D%22175%22%20y%3D%2223%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EA%3C/text%3E%3Ctext%20x%3D%22175%22%20y%3D%22173%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EB%3C/text%3E%3Ctext%20x%3D%2295%22%20y%3D%2250%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E2%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22242%22%20y%3D%2250%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E4%20%CE%A9%3C/text%3E%3Ctext%20x%3D%2295%22%20y%3D%22148%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E4%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22242%22%20y%3D%22148%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E2%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22137%22%20y%3D%22190%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E%2B%3C/text%3E%3Ctext%20x%3D%22164%22%20y%3D%22190%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E-%3C/text%3E%3Ctext%20x%3D%22138%22%20y%3D%22226%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E12%20V%3C/text%3E%3Ctext%20x%3D%22194%22%20y%3D%22226%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3Er%20%3D%201%20%CE%A9%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$+4\\text{ V}$",
+        "$+3\\text{ V}$",
+        "$-3\\text{ V}$",
+        "$+6\\text{ V}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Both the upper branch ($PAQ$) and the lower branch ($PBQ$) have a resistance of $2 + 4 = 6\\ \\Omega$ each, so their parallel equivalent resistance is $R_{\\text{ext}} = \\frac{6 \\times 6}{6 + 6} = 3\\ \\Omega$.<br><b>Step 2:</b> Including the internal resistance $r = 1\\ \\Omega$, the total current drawn from the $12\\text{ V}$ cell is $I = \\frac{12}{3 + 1} = 3\\text{ A}$, which splits equally into the two identical branches as $I_1 = I_2 = 1.5\\text{ A}$.<br><b>Step 3:</b> Using $V_P - V_A = I_1(2\\ \\Omega) = 3\\text{ V}$ and $V_P - V_B = I_2(4\\ \\Omega) = 6\\text{ V}$, subtracting the first equation from the second gives $V_A - V_B = 6 - 3 = +3\\text{ V}$."
+    },
+    {
+      "id": "Q6",
+      "type": "mcq",
+      "sourceChapter": "Units and Measurements",
+      "topic": "Screw Gauge",
+      "q": "A screw gauge has a pitch of $0.5\\text{ mm}$ and $50$ divisions on its circular scale. When its jaws are brought in contact with nothing between them, the zero of the circular scale lies $4$ divisions below the reference line (positive zero error). While measuring the diameter of a wire, the main scale reads $2.5\\text{ mm}$ and the $28\\text{th}$ division of the circular scale coincides with the reference line. The correct diameter of the wire is:",
+      "imgUrl": "",
+      "options": [
+        "$2.82\\text{ mm}$",
+        "$2.78\\text{ mm}$",
+        "$2.74\\text{ mm}$",
+        "$2.64\\text{ mm}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> The least count of the screw gauge is $\\text{LC} = \\frac{\\text{Pitch}}{\\text{Number of circular divisions}} = \\frac{0.5\\text{ mm}}{50} = 0.01\\text{ mm}$.<br><b>Step 2:</b> The positive zero error is $e = +4 \\times 0.01\\text{ mm} = +0.04\\text{ mm}$, and the observed reading is $2.5\\text{ mm} + (28 \\times 0.01\\text{ mm}) = 2.78\\text{ mm}$.<br><b>Step 3:</b> The corrected diameter is $\\text{Observed Reading} - e = 2.78\\text{ mm} - 0.04\\text{ mm} = 2.74\\text{ mm}$."
+    },
+    {
+      "id": "Q7",
+      "type": "mcq",
+      "sourceChapter": "Kinematics",
+      "topic": "Projectile Motion",
+      "q": "A projectile is launched from level ground with an initial speed $u$ at an angle $\\theta$ above the horizontal. If its speed at the maximum height is $\\sqrt{\\frac{2}{5}}$ times its speed at half of the maximum height, the angle of projection $\\theta$ is:",
+      "imgUrl": "",
+      "options": [
+        "$30^{\\circ}$",
+        "$45^{\\circ}$",
+        "$60^{\\circ}$",
+        "$75^{\\circ}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> At the maximum height $H = \\frac{u^{2}\\sin^{2}\\theta}{2g}$, the speed is purely horizontal: $v_{\\text{top}} = u\\cos\\theta$.<br><b>Step 2:</b> At half the maximum height ($y = \\frac{H}{2}$), $v_y^{2} = u^{2}\\sin^{2}\\theta - 2g\\left(\\frac{H}{2}\\right) = \\frac{1}{2}u^{2}\\sin^{2}\\theta$, so the speed squared is $v_{H/2}^{2} = u^{2}\\cos^{2}\\theta + \\frac{1}{2}u^{2}\\sin^{2}\\theta$.<br><b>Step 3:</b> Given $v_{\\text{top}}^{2} = \\frac{2}{5}v_{H/2}^{2}$, we get $5\\cos^{2}\\theta = 2\\cos^{2}\\theta + \\sin^{2}\\theta \\implies \\tan^{2}\\theta = 3 \\implies \\theta = 60^{\\circ}$."
+    },
+    {
+      "id": "Q8",
+      "type": "mcq",
+      "sourceChapter": "Electric Charges and Fields",
+      "topic": "Equilibrium of System of Charges",
+      "q": "Two free point charges $+9q$ and $-q$ are located on the $x$-axis at $x = 0$ and $x = d$, respectively. For the entire system of three charges to remain in electrostatic equilibrium, a third point charge $Q$ must be placed at:",
+      "imgUrl": "",
+      "options": [
+        "$x = \\frac{3d}{2}$ with $Q = +\\frac{9}{4}q$",
+        "$x = \\frac{3d}{2}$ with $Q = -\\frac{9}{4}q$",
+        "$x = \\frac{3d}{4}$ with $Q = +\\frac{9}{16}q$",
+        "$x = 2d$ with $Q = +\\frac{9}{4}q$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> For the third charge $Q$ to experience zero net force, it must lie outside the line segment on the side of the smaller magnitude charge ($x > d$) where $\\frac{k(9q)}{x^{2}} = \\frac{kq}{(x - d)^{2}}$, yielding $\\frac{3}{x} = \\frac{1}{x - d} \\implies x = \\frac{3d}{2}$.<br><b>Step 2:</b> For the charge $-q$ at $x = d$ to be in equilibrium, $Q$ must be positive to attract $-q$ towards $+x$, balancing the leftward attraction from $+9q$.<br><b>Step 3:</b> Equating forces on $-q$ gives $\\frac{k(9q)(q)}{d^{2}} = \\frac{k(Q)(q)}{(d/2)^{2}} \\implies 9q = 4Q \\implies Q = +\\frac{9}{4}q$."
+    },
+    {
+      "id": "Q9",
+      "type": "mcq",
+      "sourceChapter": "Electrostatic Potential and Capacitance",
+      "topic": "Electric Field from Potential",
+      "q": "In a region of space, the electrostatic potential varies with position as $V(x, y, z) = (2x - 4xy + y + 6yz)\\text{ V}$, where $x$, $y$, and $z$ are in metres. The magnitude of the electric force acting on a point charge of $2\\text{ C}$ placed at $(1\\text{ m}, 1\\text{ m}, 1\\text{ m})$ is:",
+      "imgUrl": "",
+      "options": [
+        "$7\\text{ N}$",
+        "$10\\text{ N}$",
+        "$12\\text{ N}$",
+        "$14\\text{ N}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> Using $\\vec{E} = -\\left(\\frac{\\partial V}{\\partial x}\\hat{i} + \\frac{\\partial V}{\\partial y}\\hat{j} + \\frac{\\partial V}{\\partial z}\\hat{k}\\right)$, we compute $E_x = -(2 - 4y)$, $E_y = -(-4x + 1 + 6z)$, and $E_z = -6y$.<br><b>Step 2:</b> Evaluating at $(1, 1, 1)$ gives $E_x = +2\\text{ V/m}$, $E_y = -3\\text{ V/m}$, and $E_z = -6\\text{ V/m}$, so $|\\vec{E}| = \\sqrt{2^{2} + (-3)^{2} + (-6)^{2}} = \\sqrt{49} = 7\\text{ N/C}$.<br><b>Step 3:</b> The magnitude of the electric force on the $2\\text{ C}$ charge is $F = q|\\vec{E}| = 2 \\times 7 = 14\\text{ N}$."
+    },
+    {
+      "id": "Q10",
+      "type": "mcq",
+      "sourceChapter": "Current Electricity",
+      "topic": "Meter Bridge",
+      "q": "In a meter bridge experiment, an unknown resistance $R$ is connected in the left gap and a known resistance $S = 20\\ \\Omega$ is connected in the right gap, yielding a null point at $60\\text{ cm}$ from the left end. If another $20\\ \\Omega$ resistor is connected in parallel with $S$, the null point shifts by:",
+      "imgUrl": "",
+      "options": [
+        "$15\\text{ cm}$ towards the right end",
+        "$15\\text{ cm}$ towards the left end",
+        "$20\\text{ cm}$ towards the right end",
+        "$25\\text{ cm}$ towards the left end"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> From the balanced meter bridge condition initially, $\\frac{R}{20} = \\frac{60}{100 - 60} = \\frac{60}{40} = \\frac{3}{2}$, which gives $R = 30\\ \\Omega$.<br><b>Step 2:</b> Connecting a $20\\ \\Omega$ resistor in parallel with $S = 20\\ \\Omega$ reduces the right-gap resistance to $S' = \\frac{20 \\times 20}{20 + 20} = 10\\ \\Omega$.<br><b>Step 3:</b> For the new balance length $l'$, $\\frac{l'}{100 - l'} = \\frac{30}{10} = 3 \\implies l' = 75\\text{ cm}$, so the null point shifts by $75 - 60 = 15\\text{ cm}$ towards the right end."
     }
   ]
 }
