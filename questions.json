@@ -479,6 +479,246 @@
       ],
       "correct": 0,
       "sol": "<b>Step 1:</b> When a battery delivers the same power to two external resistances $R_1$ and $R_2$, equating $\\frac{E^{2}R_1}{(R_1 + r)^{2}} = \\frac{E^{2}R_2}{(R_2 + r)^{2}}$ yields $r = \\sqrt{R_1 R_2} = \\sqrt{4 \\times 9} = 6\\ \\Omega$.<br><b>Step 2:</b> By the maximum power transfer theorem, maximum power is delivered when the external resistance equals $r$, giving $P_{\\max} = \\frac{E^{2}}{4r}$.<br><b>Step 3:</b> Substituting $P_{\\max} = 24\\text{ W}$ and $r = 6\\ \\Omega$ gives $E^{2} = 4 \\times 6 \\times 24 = 576 \\implies E = 24\\text{ V}$."
+    },
+    {
+      "id": "Q31",
+      "type": "mcq",
+      "sourceChapter": "Units and Measurements",
+      "topic": "Significant Figures",
+      "q": "The mass of an empty container is measured to be $2.4\\text{ kg}$. Two small metal blocks of masses $25.36\\text{ g}$ and $12.14\\text{ g}$ are placed inside it. The total mass of the container with the blocks and the difference in masses of the two blocks, expressed to the appropriate number of significant figures, are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$2.44\\text{ kg}$ and $13.2\\text{ g}$",
+        "$2.4\\text{ kg}$ and $13.22\\text{ g}$",
+        "$2.4375\\text{ kg}$ and $13.22\\text{ g}$",
+        "$2.4\\text{ kg}$ and $13.2\\text{ g}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Converting the block masses to kilograms gives $0.02536\\text{ kg}$ and $0.01214\\text{ kg}$, so the exact total mass is $2.4 + 0.02536 + 0.01214 = 2.4375\\text{ kg}$.<br><b>Step 2:</b> In addition or subtraction, the final result must be rounded to the least number of decimal places among the terms; since $2.4\\text{ kg}$ has only $1$ decimal place, the total mass rounds to $2.4\\text{ kg}$.<br><b>Step 3:</b> For the difference in masses, $25.36\\text{ g} - 12.14\\text{ g} = 13.22\\text{ g}$, and since both quantities have $2$ decimal places, it is retained as $13.22\\text{ g}$."
+    },
+    {
+      "id": "Q32",
+      "type": "mcq",
+      "sourceChapter": "Kinematics",
+      "topic": "Acceleration-Position Graph",
+      "q": "A particle starts from rest at $x = 0$ and moves along the positive $x$-axis with its acceleration $a$ varying with position $x$ as shown in the figure. The speed of the particle at $x = 12\\text{ m}$ is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20220%22%20width%3D%22360%22%20height%3D%22220%22%3E%3Crect%20width%3D%22360%22%20height%3D%22220%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23222222%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%22135%22%20y1%3D%2240%22%20x2%3D%22135%22%20y2%3D%22110%22%20stroke%3D%22%23999999%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%22295%22%20y1%3D%22110%22%20x2%3D%22295%22%20y2%3D%22180%22%20stroke%3D%22%23999999%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%2255%22%20y1%3D%22180%22%20x2%3D%22295%22%20y2%3D%22180%22%20stroke%3D%22%23999999%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%2255%22%20y1%3D%22205%22%20x2%3D%2255%22%20y2%3D%2218%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%2245%22%20y1%3D%22110%22%20x2%3D%22335%22%20y2%3D%22110%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpolyline%20points%3D%2255,40%20135,40%20295,180%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2240%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22135%22%20cy%3D%2240%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22215%22%20cy%3D%22110%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22295%22%20cy%3D%22180%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ctext%20x%3D%2264%22%20y%3D%2224%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3Ea%20(m/s%C2%B2)%3C/text%3E%3Ctext%20x%3D%22312%22%20y%3D%22128%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3Ex%20(m)%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%2244%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E%2B8%3C/text%3E%3Ctext%20x%3D%2240%22%20y%3D%22124%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E0%3C/text%3E%3Ctext%20x%3D%2227%22%20y%3D%22184%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E-8%3C/text%3E%3Ctext%20x%3D%22131%22%20y%3D%22126%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E4%3C/text%3E%3Ctext%20x%3D%22218%22%20y%3D%22102%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E8%3C/text%3E%3Ctext%20x%3D%22288%22%20y%3D%22102%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E12%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$4\\sqrt{2}\\text{ m/s}$",
+        "$8\\sqrt{2}\\text{ m/s}$",
+        "$8\\text{ m/s}$",
+        "$16\\text{ m/s}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Using $a = v\\frac{dv}{dx}$, integrating from $x = 0$ (where $u = 0$) to $x = 12\\text{ m}$ gives $\\frac{v^{2} - u^{2}}{2} = \\int_{0}^{12} a\\,dx$, which equals the signed area under the $a$-$x$ graph.<br><b>Step 2:</b> The signed areas of the three segments are $A_1 = 4 \\times 8 = +32\\text{ m}^{2}\\text{s}^{-2}$ (from $0$ to $4\\text{ m}$), $A_2 = \\frac{1}{2}(4)(8) = +16\\text{ m}^{2}\\text{s}^{-2}$ (from $4$ to $8\\text{ m}$), and $A_3 = \\frac{1}{2}(4)(-8) = -16\\text{ m}^{2}\\text{s}^{-2}$ (from $8$ to $12\\text{ m}$), giving net area $32 + 16 - 16 = 32\\text{ m}^{2}\\text{s}^{-2}$.<br><b>Step 3:</b> Substituting into $\\frac{v^{2}}{2} = 32$ gives $v^{2} = 64 \\implies v = 8\\text{ m/s}$."
+    },
+    {
+      "id": "Q33",
+      "type": "mcq",
+      "sourceChapter": "Electric Charges and Fields",
+      "topic": "Motion of Charged Particle in Electric Field",
+      "q": "A proton and an $\\alpha$-particle, having the same initial kinetic energy, enter perpendicularly into a uniform transverse electric field between two parallel plates of length $L$ and emerge without striking the plates. Neglecting gravity, the ratio of the transverse deflection of the proton to that of the $\\alpha$-particle ($y_p : y_\\alpha$) upon leaving the field is:",
+      "imgUrl": "",
+      "options": [
+        "$1:2$",
+        "$2:1$",
+        "$1:4$",
+        "$1:1$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> A particle of charge $q$, mass $m$, and initial speed $v_0$ spends time $t = \\frac{L}{v_0}$ inside the field and undergoes a transverse acceleration $a_y = \\frac{qE}{m}$.<br><b>Step 2:</b> Its transverse deflection upon emerging is $y = \\frac{1}{2}a_y t^{2} = \\frac{1}{2}\\left(\\frac{qE}{m}\\right)\\left(\\frac{L}{v_0}\\right)^{2} = \\frac{qEL^{2}}{4\\left(\\frac{1}{2}mv_0^{2}\\right)} = \\frac{qEL^{2}}{4K}$.<br><b>Step 3:</b> Since $E$, $L$, and initial kinetic energy $K$ are identical for both particles, $y \\propto q$ (independent of mass), yielding $y_p : y_\\alpha = q_p : q_\\alpha = e : 2e = 1:2$."
+    },
+    {
+      "id": "Q34",
+      "type": "mcq",
+      "sourceChapter": "Electrostatic Potential and Capacitance",
+      "topic": "Composite Dielectric Capacitor",
+      "q": "A parallel plate capacitor of plate area $A$ and separation $d$ is completely filled with three dielectric slabs of dielectric constants $K_1 = 5$, $K_2 = 3$, and $K_3 = 6$ as shown in the figure. If the capacitance of the empty capacitor is $C_0 = \\frac{\\varepsilon_0 A}{d}$, the equivalent capacitance of the filled capacitor is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20215%22%20width%3D%22360%22%20height%3D%22215%22%3E%3Crect%20width%3D%22360%22%20height%3D%22215%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23444444%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%22170%22%20y1%3D%2240%22%20x2%3D%22170%22%20y2%3D%2215%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%22170%22%20y1%3D%22176%22%20x2%3D%22170%22%20y2%3D%22200%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%2215%22%20r%3D%223.5%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%22200%22%20r%3D%223.5%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Crect%20x%3D%2270%22%20y%3D%2240%22%20width%3D%22200%22%20height%3D%228%22%20fill%3D%22%23334155%22/%3E%3Crect%20x%3D%2270%22%20y%3D%22168%22%20width%3D%22200%22%20height%3D%228%22%20fill%3D%22%23334155%22/%3E%3Crect%20x%3D%2270%22%20y%3D%2248%22%20width%3D%22100%22%20height%3D%22120%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.6%22/%3E%3Crect%20x%3D%22170%22%20y%3D%2248%22%20width%3D%22100%22%20height%3D%2260%22%20fill%3D%22%23fef3c7%22%20stroke%3D%22%23d97706%22%20stroke-width%3D%221.6%22/%3E%3Crect%20x%3D%22170%22%20y%3D%22108%22%20width%3D%22100%22%20height%3D%2260%22%20fill%3D%22%23dcfce7%22%20stroke%3D%22%2316a34a%22%20stroke-width%3D%221.6%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2252%22%20x2%3D%2250%22%20y2%3D%22164%22%20stroke%3D%22%23444444%22%20stroke-width%3D%221.2%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22290%22%20y1%3D%2252%22%20x2%3D%22290%22%20y2%3D%22104%22%20stroke%3D%22%23444444%22%20stroke-width%3D%221.2%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22290%22%20y1%3D%22112%22%20x2%3D%22290%22%20y2%3D%22164%22%20stroke%3D%22%23444444%22%20stroke-width%3D%221.2%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22270%22%20y1%3D%22108%22%20x2%3D%22298%22%20y2%3D%22108%22%20stroke%3D%22%23888888%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%223,3%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%22112%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3EK%3Ctspan%20dy%3D%223%22%20font-size%3D%229%22%3E1%3C/tspan%3E%3Ctspan%20dy%3D%22-3%22%3E%20%3D%205%3C/tspan%3E%3C/text%3E%3Ctext%20x%3D%22220%22%20y%3D%2282%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%2392400e%22%3EK%3Ctspan%20dy%3D%223%22%20font-size%3D%229%22%3E2%3C/tspan%3E%3Ctspan%20dy%3D%22-3%22%3E%20%3D%203%3C/tspan%3E%3C/text%3E%3Ctext%20x%3D%22220%22%20y%3D%22142%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23166534%22%3EK%3Ctspan%20dy%3D%223%22%20font-size%3D%229%22%3E3%3C/tspan%3E%3Ctspan%20dy%3D%22-3%22%3E%20%3D%206%3C/tspan%3E%3C/text%3E%3Ctext%20x%3D%22120%22%20y%3D%2231%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23333333%22%3EA/2%3C/text%3E%3Ctext%20x%3D%22220%22%20y%3D%2231%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23333333%22%3EA/2%3C/text%3E%3Ctext%20x%3D%2234%22%20y%3D%22112%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-style%3D%22italic%22%20font-weight%3D%22bold%22%20fill%3D%22%23333333%22%3Ed%3C/text%3E%3Ctext%20x%3D%22301%22%20y%3D%2282%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23333333%22%3Ed/2%3C/text%3E%3Ctext%20x%3D%22301%22%20y%3D%22142%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23333333%22%3Ed/2%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$\\frac{7}{2}C_0$",
+        "$\\frac{9}{2}C_0$",
+        "$7C_0$",
+        "$5C_0$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> The left section (area $\\frac{A}{2}$, thickness $d$) acts as a capacitor $C_1 = \\frac{K_1 \\varepsilon_0 (A/2)}{d} = \\frac{5}{2}C_0$, connected in parallel with the right section.<br><b>Step 2:</b> The right section consists of two capacitors in series, each of area $\\frac{A}{2}$ and thickness $\\frac{d}{2}$, giving $C_2 = \\frac{K_2 \\varepsilon_0 (A/2)}{d/2} = 3C_0$ and $C_3 = \\frac{K_3 \\varepsilon_0 (A/2)}{d/2} = 6C_0$; their series equivalent is $C_{23} = \\frac{3C_0 \\times 6C_0}{3C_0 + 6C_0} = 2C_0$.<br><b>Step 3:</b> Adding the parallel branches yields $C_{\\text{eq}} = C_1 + C_{23} = \\frac{5}{2}C_0 + 2C_0 = \\frac{9}{2}C_0$."
+    },
+    {
+      "id": "Q35",
+      "type": "mcq",
+      "sourceChapter": "Current Electricity",
+      "topic": "Stretching of Conductor",
+      "q": "A uniform cylindrical metallic wire of resistance $16\\ \\Omega$ is stretched uniformly so that its length increases by $25\\%$, keeping its volume and temperature constant. The new resistance of the wire is:",
+      "imgUrl": "",
+      "options": [
+        "$20\\ \\Omega$",
+        "$24\\ \\Omega$",
+        "$32\\ \\Omega$",
+        "$25\\ \\Omega$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> Since the volume $V = Al$ of the wire remains constant during stretching, its resistance can be written as $R = \\rho\\frac{l}{A} = \\rho\\frac{l^{2}}{V}$, so $R \\propto l^{2}$.<br><b>Step 2:</b> A $25\\%$ increase in length gives the new length $l' = l + 0.25l = \\frac{5}{4}l$ (note that the small-error approximation $\\frac{\\Delta R}{R} \\approx 2\\frac{\\Delta l}{l}$ is inaccurate for a large $25\\%$ change).<br><b>Step 3:</b> Therefore, the new resistance is $R' = R\\left(\\frac{l'}{l}\\right)^{2} = 16 \\times \\left(\\frac{5}{4}\\right)^{2} = 16 \\times \\frac{25}{16} = 25\\ \\Omega$."
+    },
+    {
+      "id": "Q36",
+      "type": "mcq",
+      "sourceChapter": "Kinematics",
+      "topic": "Non-Uniform Circular Motion",
+      "q": "A particle moves along a horizontal circular path of radius $R = 36\\text{ m}$ starting from rest with a constant tangential acceleration $a_t = 3\\text{ m/s}^{2}$. The time elapsed when the magnitude of its net acceleration becomes $5\\text{ m/s}^{2}$, and the distance travelled along the circular path up to that instant, are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$4\\text{ s}$ and $24\\text{ m}$",
+        "$4\\text{ s}$ and $48\\text{ m}$",
+        "$2\\text{ s}$ and $12\\text{ m}$",
+        "$3\\text{ s}$ and $18\\text{ m}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> The magnitude of net acceleration is $a_{\\text{net}} = \\sqrt{a_t^{2} + a_c^{2}}$, so $5 = \\sqrt{3^{2} + a_c^{2}} \\implies a_c = 4\\text{ m/s}^{2}$.<br><b>Step 2:</b> Using $a_c = \\frac{v^{2}}{R} = 4\\text{ m/s}^{2}$ with $R = 36\\text{ m}$ gives $v^{2} = 144 \\implies v = 12\\text{ m/s}$; since $v = u + a_t t$ with $u = 0$, the elapsed time is $t = \\frac{12}{3} = 4\\text{ s}$.<br><b>Step 3:</b> The distance travelled along the circular track is $s = \\frac{1}{2}a_t t^{2} = \\frac{1}{2}(3)(4)^{2} = 24\\text{ m}$."
+    },
+    {
+      "id": "Q37",
+      "type": "mcq",
+      "sourceChapter": "Electric Charges and Fields",
+      "topic": "Electric Field of Uniformly Charged Ring",
+      "q": "A thin non-conducting ring of radius $R$ carries a total charge $Q$ distributed uniformly over its circumference. The ratio of the magnitude of the electric field on the axis of the ring at a distance $x_1 = \\frac{R}{\\sqrt{2}}$ from its centre to that at a distance $x_2 = \\sqrt{2}R$ from its centre ($E_1 : E_2$) is:",
+      "imgUrl": "",
+      "options": [
+        "$2:1$",
+        "$\\sqrt{2}:1$",
+        "$1:\\sqrt{2}$",
+        "$2\\sqrt{2}:1$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> The axial electric field at a distance $x$ from the centre of a uniformly charged ring is $E(x) = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qx}{(R^{2} + x^{2})^{3/2}}$.<br><b>Step 2:</b> Taking the ratio at $x_1 = \\frac{R}{\\sqrt{2}}$ and $x_2 = \\sqrt{2}R$ gives $\\frac{E_1}{E_2} = \\frac{x_1}{x_2}\\left(\\frac{R^{2} + x_2^{2}}{R^{2} + x_1^{2}}\\right)^{3/2}$.<br><b>Step 3:</b> Substituting $\\frac{x_1}{x_2} = \\frac{1}{2}$ and $\\frac{R^{2} + 2R^{2}}{R^{2} + R^{2}/2} = 2$ yields $\\frac{E_1}{E_2} = \\frac{1}{2} \\times 2^{3/2} = \\sqrt{2}:1$."
+    },
+    {
+      "id": "Q38",
+      "type": "mcq",
+      "sourceChapter": "Electrostatic Potential and Capacitance",
+      "topic": "Coalescing of Charged Drops",
+      "q": "Twenty-seven identical spherical mercury drops are each charged to the same potential of $10\\text{ V}$. If all $27$ drops coalesce to form a single large spherical drop, the electrostatic potential of the large drop and the ratio of the electrostatic self-energy of the large drop to the total initial electrostatic self-energy of the $27$ small drops are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$90\\text{ V}$ and $243:1$",
+        "$30\\text{ V}$ and $9:1$",
+        "$90\\text{ V}$ and $9:1$",
+        "$270\\text{ V}$ and $27:1$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> By conservation of volume for $n = 27$ identical drops of radius $r$ and charge $q$, the large drop has radius $R = n^{1/3}r = 3r$ and total charge $Q = nq = 27q$.<br><b>Step 2:</b> The potential of the large drop is $V_{\\text{big}} = \\frac{kQ}{R} = n^{2/3}\\left(\\frac{kq}{r}\\right) = 27^{2/3} \\times 10\\text{ V} = 90\\text{ V}$.<br><b>Step 3:</b> The total initial self-energy of the $n$ drops is $U_i = n\\left(\\frac{1}{2}qV_1\\right)$ while the final self-energy is $U_f = \\frac{1}{2}QV_{\\text{big}} = \\frac{1}{2}(nq)(n^{2/3}V_1)$, so $\\frac{U_f}{U_i} = n^{2/3} = 9:1$."
+    },
+    {
+      "id": "Q39",
+      "type": "mcq",
+      "sourceChapter": "Current Electricity",
+      "topic": "Steady-State RC Circuit",
+      "q": "In the circuit shown in the figure, the $18\\text{ V}$ battery has negligible internal resistance. In the steady state, the charge stored on the $4\\ \\mu\\text{F}$ capacitor is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20215%22%20width%3D%22360%22%20height%3D%22215%22%3E%3Crect%20width%3D%22360%22%20height%3D%22215%22%20fill%3D%22%23ffffff%22/%3E%3Cpolyline%20points%3D%2255,104%2055,45%20305,45%20305,175%2055,175%2055,114%22%20fill%3D%22none%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%22180%22%20y1%3D%2245%22%20x2%3D%22180%22%20y2%3D%22126%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%22180%22%20y1%3D%22136%22%20x2%3D%22180%22%20y2%3D%22175%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%2240%22%20y1%3D%22104%22%20x2%3D%2270%22%20y2%3D%22104%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%2247%22%20y1%3D%22114%22%20x2%3D%2263%22%20y2%3D%22114%22%20stroke%3D%22%23222222%22%20stroke-width%3D%223.5%22/%3E%3Cline%20x1%3D%22166%22%20y1%3D%22126%22%20x2%3D%22194%22%20y2%3D%22126%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22166%22%20y1%3D%22136%22%20x2%3D%22194%22%20y2%3D%22136%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%2296%22%20y%3D%2238%22%20width%3D%2244%22%20height%3D%2214%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Crect%20x%3D%22220%22%20y%3D%2238%22%20width%3D%2244%22%20height%3D%2214%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Crect%20x%3D%22298%22%20y%3D%2288%22%20width%3D%2214%22%20height%3D%2244%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Crect%20x%3D%22173%22%20y%3D%2264%22%20width%3D%2214%22%20height%3D%2240%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%2245%22%20r%3D%223.5%22%20fill%3D%22%23222222%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%22175%22%20r%3D%223.5%22%20fill%3D%22%23222222%22/%3E%3Ctext%20x%3D%228%22%20y%3D%22114%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E18%20V%3C/text%3E%3Ctext%20x%3D%2267%22%20y%3D%2299%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E%2B%3C/text%3E%3Ctext%20x%3D%2268%22%20y%3D%22127%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E-%3C/text%3E%3Ctext%20x%3D%22107%22%20y%3D%2229%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E3%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22231%22%20y%3D%2229%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E2%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22318%22%20y%3D%22114%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E4%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22194%22%20y%3D%2288%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E6%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22198%22%20y%3D%22136%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3E4%20%C2%B5F%3C/text%3E%3Ctext%20x%3D%22175%22%20y%3D%2233%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EA%3C/text%3E%3Ctext%20x%3D%22175%22%20y%3D%22193%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EC%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$36\\ \\mu\\text{C}$",
+        "$72\\ \\mu\\text{C}$",
+        "$32\\ \\mu\\text{C}$",
+        "$48\\ \\mu\\text{C}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> In the steady state, the fully charged $4\\ \\mu\\text{F}$ capacitor acts as an open circuit, so zero current flows through the middle branch $AC$ and there is no potential drop across the $6\\ \\Omega$ resistor.<br><b>Step 2:</b> Current flows only around the outer loop of total resistance $R_{\\text{eq}} = 3 + 2 + 4 = 9\\ \\Omega$, giving $I = \\frac{18\\text{ V}}{9\\ \\Omega} = 2\\text{ A}$.<br><b>Step 3:</b> The potential difference across the capacitor equals $V_{AC} = I(2 + 4) = 2 \\times 6 = 12\\text{ V}$, so the stored charge is $q = CV_{AC} = 4\\ \\mu\\text{F} \\times 12\\text{ V} = 48\\ \\mu\\text{C}$."
+    },
+    {
+      "id": "Q40",
+      "type": "mcq",
+      "sourceChapter": "Current Electricity",
+      "topic": "Temperature Dependence of Resistance",
+      "q": "Two resistors of resistances $R_1$ and $R_2$ at $0^{\\circ}\\text{C}$ have temperature coefficients of resistance $\\alpha_1 = +4 \\times 10^{-3}\\ ^{\\circ}\\text{C}^{-1}$ and $\\alpha_2 = -2 \\times 10^{-3}\\ ^{\\circ}\\text{C}^{-1}$, respectively. If they are connected in series to form an equivalent resistance of $30\\ \\Omega$ that remains independent of temperature, the values of $R_1$ and $R_2$ at $0^{\\circ}\\text{C}$ are:",
+      "imgUrl": "",
+      "options": [
+        "$R_1 = 10\\ \\Omega,\\ R_2 = 20\\ \\Omega$",
+        "$R_1 = 20\\ \\Omega,\\ R_2 = 10\\ \\Omega$",
+        "$R_1 = 15\\ \\Omega,\\ R_2 = 15\\ \\Omega$",
+        "$R_1 = 12\\ \\Omega,\\ R_2 = 18\\ \\Omega$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> At temperature $T$, the series resistance is $R_s(T) = R_1(1 + \\alpha_1 T) + R_2(1 + \\alpha_2 T) = (R_1 + R_2) + (R_1 \\alpha_1 + R_2 \\alpha_2)T$.<br><b>Step 2:</b> For $R_s(T)$ to be independent of temperature, the coefficient of $T$ must vanish: $R_1 \\alpha_1 + R_2 \\alpha_2 = 0 \\implies 4R_1 - 2R_2 = 0 \\implies R_2 = 2R_1$.<br><b>Step 3:</b> Using $R_1 + R_2 = 30\\ \\Omega$ gives $R_1 + 2R_1 = 30\\ \\Omega \\implies R_1 = 10\\ \\Omega$ and $R_2 = 20\\ \\Omega$."
+    },
+    {
+      "id": "Q41",
+      "type": "mcq",
+      "sourceChapter": "Units and Measurements",
+      "topic": "Dimensional Analysis of Physical Constants",
+      "q": "If $\\varepsilon_0$ is the permittivity of free space, $E$ is the electric field intensity, and $c$ is the speed of light in vacuum, the quantity $\\varepsilon_0 E^{2} c$ has the same dimensions as:",
+      "imgUrl": "",
+      "options": [
+        "Energy density",
+        "Power per unit area",
+        "Momentum per unit volume",
+        "Electric flux per unit time"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> The electrostatic energy density in vacuum is $u = \\frac{1}{2}\\varepsilon_0 E^{2}$, so $[\\varepsilon_0 E^{2}] = \\frac{[\\text{Energy}]}{[\\text{Volume}]} = \\frac{[M L^{2} T^{-2}]}{[L^{3}]} = [M L^{-1} T^{-2}]$.<br><b>Step 2:</b> Multiplying by the dimensions of speed $[c] = [L T^{-1}]$ gives $[\\varepsilon_0 E^{2} c] = [M L^{-1} T^{-2}][L T^{-1}] = [M L^{0} T^{-3}]$.<br><b>Step 3:</b> Power per unit area (intensity) has dimensions $\\frac{[P]}{[A]} = \\frac{[M L^{2} T^{-3}]}{[L^{2}]} = [M L^{0} T^{-3}]$, which matches $[\\varepsilon_0 E^{2} c]$."
+    },
+    {
+      "id": "Q42",
+      "type": "mcq",
+      "sourceChapter": "Kinematics",
+      "topic": "Relative Motion in 2D",
+      "q": "A man walking along a straight horizontal road at a speed of $3\\text{ km/h}$ observes raindrops falling vertically downwards. When he increases his speed to $6\\text{ km/h}$ in the same direction, the raindrops appear to strike him at an angle of $30^{\\circ}$ with the vertical. The actual speed of the raindrops with respect to the ground is:",
+      "imgUrl": "",
+      "options": [
+        "$6\\text{ km/h}$",
+        "$3\\sqrt{2}\\text{ km/h}$",
+        "$3\\sqrt{3}\\text{ km/h}$",
+        "$2\\sqrt{3}\\text{ km/h}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Let the velocity of rain relative to the ground be $\\vec{v}_r = v_x\\hat{i} - v_y\\hat{j}$ (with $+\\hat{i}$ along the man's velocity). Since rain appears vertical when $\\vec{v}_{m1} = 3\\hat{i}\\text{ km/h}$, the horizontal component vanishes: $v_x - 3 = 0 \\implies v_x = 3\\text{ km/h}$.<br><b>Step 2:</b> When $\\vec{v}_{m2} = 6\\hat{i}\\text{ km/h}$, the relative velocity is $\\vec{v}_{rm2} = (3 - 6)\\hat{i} - v_y\\hat{j} = -3\\hat{i} - v_y\\hat{j}$; since this makes $30^{\\circ}$ with the vertical, $\\tan 30^{\\circ} = \\frac{3}{v_y} \\implies v_y = 3\\sqrt{3}\\text{ km/h}$.<br><b>Step 3:</b> Therefore, the actual speed of the raindrops is $v_r = \\sqrt{v_x^{2} + v_y^{2}} = \\sqrt{3^{2} + (3\\sqrt{3})^{2}} = \\sqrt{36} = 6\\text{ km/h}$."
+    },
+    {
+      "id": "Q43",
+      "type": "mcq",
+      "sourceChapter": "Electric Charges and Fields",
+      "topic": "Electric Field due to Infinite Charged Sheets",
+      "q": "Three infinitely large parallel non-conducting thin sheets carry uniform surface charge densities $+2\\sigma$, $-3\\sigma$, and $+\\sigma$ respectively, as shown in the figure (where $+\\hat{i}$ is along the $+x$-direction). The net electric field in Region II and Region III are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20205%22%20width%3D%22360%22%20height%3D%22205%22%3E%3Crect%20width%3D%22360%22%20height%3D%22205%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23222222%22/%3E%3C/marker%3E%3C/defs%3E%3Cpolygon%20points%3D%2278,48%20102,28%20102,148%2078,168%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Cpolygon%20points%3D%22168,48%20192,28%20192,148%20168,168%22%20fill%3D%22%23fee2e2%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.8%22/%3E%3Cpolygon%20points%3D%22258,48%20282,28%20282,148%20258,168%22%20fill%3D%22%23dcfce7%22%20stroke%3D%22%2316a34a%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%22125%22%20y1%3D%22188%22%20x2%3D%22225%22%20y2%3D%22188%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23arr)%22/%3E%3Ctext%20x%3D%2295%22%20y%3D%2221%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%231d4ed8%22%3E%2B2%CF%83%3C/text%3E%3Ctext%20x%3D%22185%22%20y%3D%2221%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3E-3%CF%83%3C/text%3E%3Ctext%20x%3D%22275%22%20y%3D%2221%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%2316a34a%22%3E%2B%CF%83%3C/text%3E%3Ctext%20x%3D%2242%22%20y%3D%22105%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20fill%3D%22%23333333%22%3EI%3C/text%3E%3Ctext%20x%3D%22135%22%20y%3D%22105%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20fill%3D%22%23333333%22%3EII%3C/text%3E%3Ctext%20x%3D%22225%22%20y%3D%22105%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20fill%3D%22%23333333%22%3EIII%3C/text%3E%3Ctext%20x%3D%22315%22%20y%3D%22105%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20fill%3D%22%23333333%22%3EIV%3C/text%3E%3Ctext%20x%3D%22234%22%20y%3D%22192%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23222222%22%3E%2Bx%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$+\\frac{2\\sigma}{\\varepsilon_0}\\hat{i}$ and $+\\frac{\\sigma}{\\varepsilon_0}\\hat{i}$",
+        "$+\\frac{\\sigma}{\\varepsilon_0}\\hat{i}$ and $-\\frac{2\\sigma}{\\varepsilon_0}\\hat{i}$",
+        "$+\\frac{2\\sigma}{\\varepsilon_0}\\hat{i}$ and $-\\frac{\\sigma}{\\varepsilon_0}\\hat{i}$",
+        "$-\\frac{2\\sigma}{\\varepsilon_0}\\hat{i}$ and $+\\frac{\\sigma}{\\varepsilon_0}\\hat{i}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> An infinite non-conducting sheet of surface charge density $\\sigma'$ produces a uniform field of magnitude $\\frac{|\\sigma'|}{2\\varepsilon_0}$ directed away from a positive sheet and towards a negative sheet.<br><b>Step 2:</b> In Region II (right of $+2\\sigma$, left of $-3\\sigma$ and $+\\sigma$), superimposing the three fields gives $\\vec{E}_{\\text{II}} = \\left(+\\frac{2\\sigma}{2\\varepsilon_0} + \\frac{3\\sigma}{2\\varepsilon_0} - \\frac{\\sigma}{2\\varepsilon_0}\\right)\\hat{i} = +\\frac{2\\sigma}{\\varepsilon_0}\\hat{i}$.<br><b>Step 3:</b> In Region III (right of $+2\\sigma$ and $-3\\sigma$, left of $+\\sigma$), superimposing the three fields gives $\\vec{E}_{\\text{III}} = \\left(+\\frac{2\\sigma}{2\\varepsilon_0} - \\frac{3\\sigma}{2\\varepsilon_0} - \\frac{\\sigma}{2\\varepsilon_0}\\right)\\hat{i} = -\\frac{\\sigma}{\\varepsilon_0}\\hat{i}$."
+    },
+    {
+      "id": "Q44",
+      "type": "mcq",
+      "sourceChapter": "Electrostatic Potential and Capacitance",
+      "topic": "Potential Energy of System of Charges",
+      "q": "Three point charges $+q$, $+2q$, and $-4q$ are located at the vertices of an equilateral triangle of side $a$. The work done by an external agent in slowly increasing the side length of the triangle from $a$ to $2a$ is:",
+      "imgUrl": "",
+      "options": [
+        "$-\\frac{5q^{2}}{4\\pi\\varepsilon_0 a}$",
+        "$+\\frac{5q^{2}}{2\\pi\\varepsilon_0 a}$",
+        "$-\\frac{5q^{2}}{2\\pi\\varepsilon_0 a}$",
+        "$+\\frac{5q^{2}}{4\\pi\\varepsilon_0 a}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> The initial electrostatic potential energy of the three-charge system is $U_i = \\frac{1}{4\\pi\\varepsilon_0 a}\\left[(q)(2q) + (2q)(-4q) + (-4q)(q)\\right] = \\frac{q^{2}}{4\\pi\\varepsilon_0 a}(2 - 8 - 4) = -\\frac{10q^{2}}{4\\pi\\varepsilon_0 a}$.<br><b>Step 2:</b> When the side length is doubled to $2a$, the final electrostatic potential energy becomes $U_f = -\\frac{10q^{2}}{4\\pi\\varepsilon_0 (2a)} = -\\frac{5q^{2}}{4\\pi\\varepsilon_0 a}$.<br><b>Step 3:</b> For a slow quasi-static process ($\\Delta K = 0$), the work done by the external agent is $W_{\\text{ext}} = U_f - U_i = -\\frac{5q^{2}}{4\\pi\\varepsilon_0 a} - \\left(-\\frac{10q^{2}}{4\\pi\\varepsilon_0 a}\\right) = +\\frac{5q^{2}}{4\\pi\\varepsilon_0 a}$."
+    },
+    {
+      "id": "Q45",
+      "type": "mcq",
+      "sourceChapter": "Current Electricity",
+      "topic": "Kirchhoff's Laws and Nodal Analysis",
+      "q": "In the electrical circuit shown in the figure, both cells have negligible internal resistance. The magnitude and direction of the current flowing through the $2\\ \\Omega$ resistor in the middle branch $AB$ are:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20215%22%20width%3D%22360%22%20height%3D%22215%22%3E%3Crect%20width%3D%22360%22%20height%3D%22215%22%20fill%3D%22%23ffffff%22/%3E%3Cpolyline%20points%3D%2265,105%2065,45%20295,45%20295,105%22%20fill%3D%22none%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cpolyline%20points%3D%2265,115%2065,175%20295,175%20295,115%22%20fill%3D%22none%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%22180%22%20y1%3D%2245%22%20x2%3D%22180%22%20y2%3D%22175%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%22105%22%20x2%3D%2280%22%20y2%3D%22105%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%2257%22%20y1%3D%22115%22%20x2%3D%2273%22%20y2%3D%22115%22%20stroke%3D%22%23222222%22%20stroke-width%3D%223.5%22/%3E%3Cline%20x1%3D%22287%22%20y1%3D%22105%22%20x2%3D%22303%22%20y2%3D%22105%22%20stroke%3D%22%23222222%22%20stroke-width%3D%223.5%22/%3E%3Cline%20x1%3D%22280%22%20y1%3D%22115%22%20x2%3D%22310%22%20y2%3D%22115%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22100%22%20y%3D%2238%22%20width%3D%2244%22%20height%3D%2214%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Crect%20x%3D%22216%22%20y%3D%2238%22%20width%3D%2244%22%20height%3D%2214%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Crect%20x%3D%22173%22%20y%3D%2288%22%20width%3D%2214%22%20height%3D%2244%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%2245%22%20r%3D%223.5%22%20fill%3D%22%23dc2626%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%22175%22%20r%3D%223.5%22%20fill%3D%22%23dc2626%22/%3E%3Ctext%20x%3D%22180%22%20y%3D%2232%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EA%3C/text%3E%3Ctext%20x%3D%22180%22%20y%3D%22195%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EB%3C/text%3E%3Ctext%20x%3D%22122%22%20y%3D%2229%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E3%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22238%22%20y%3D%2229%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E6%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22196%22%20y%3D%22114%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E2%20%CE%A9%3C/text%3E%3Ctext%20x%3D%2214%22%20y%3D%22114%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E12%20V%3C/text%3E%3Ctext%20x%3D%22318%22%20y%3D%22114%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E6%20V%3C/text%3E%3Ctext%20x%3D%2283%22%20y%3D%22101%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E%2B%3C/text%3E%3Ctext%20x%3D%2284%22%20y%3D%22127%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E-%3C/text%3E%3Ctext%20x%3D%22270%22%20y%3D%22102%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E-%3C/text%3E%3Ctext%20x%3D%22268%22%20y%3D%22128%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E%2B%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$1.5\\text{ A}$ from $B$ to $A$",
+        "$1.5\\text{ A}$ from $A$ to $B$",
+        "$2.5\\text{ A}$ from $A$ to $B$",
+        "$3.0\\text{ A}$ from $A$ to $B$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Take the bottom wire at node $B$ as the reference potential ($V_B = 0\\text{ V}$) and let the potential at node $A$ be $V_A$. Due to the polarities of the two cells, the upper terminal of the left cell is at $+12\\text{ V}$ while the upper terminal of the right cell is at $-6\\text{ V}$.<br><b>Step 2:</b> Applying Kirchhoff's current law (nodal analysis) at node $A$ gives $\\frac{V_A - 12}{3} + \\frac{V_A - 0}{2} + \\frac{V_A - (-6)}{6} = 0$; multiplying through by $6$ yields $2(V_A - 12) + 3V_A + (V_A + 6) = 0 \\implies 6V_A = 18 \\implies V_A = +3\\text{ V}$.<br><b>Step 3:</b> Since $V_A = +3\\text{ V} > V_B = 0\\text{ V}$, the current through the $2\\ \\Omega$ resistor flows from $A$ to $B$ with magnitude $I = \\frac{V_A - V_B}{2} = \\frac{3}{2} = 1.5\\text{ A}$."
     }
   ]
 }
