@@ -720,5 +720,727 @@
       "correct": 1,
       "sol": "<b>Step 1:</b> Take the bottom wire at node $B$ as the reference potential ($V_B = 0\\text{ V}$) and let the potential at node $A$ be $V_A$. Due to the polarities of the two cells, the upper terminal of the left cell is at $+12\\text{ V}$ while the upper terminal of the right cell is at $-6\\text{ V}$.<br><b>Step 2:</b> Applying Kirchhoff's current law (nodal analysis) at node $A$ gives $\\frac{V_A - 12}{3} + \\frac{V_A - 0}{2} + \\frac{V_A - (-6)}{6} = 0$; multiplying through by $6$ yields $2(V_A - 12) + 3V_A + (V_A + 6) = 0 \\implies 6V_A = 18 \\implies V_A = +3\\text{ V}$.<br><b>Step 3:</b> Since $V_A = +3\\text{ V} > V_B = 0\\text{ V}$, the current through the $2\\ \\Omega$ resistor flows from $A$ to $B$ with magnitude $I = \\frac{V_A - V_B}{2} = \\frac{3}{2} = 1.5\\text{ A}$."
     }
+  ],
+  "NEET_MOCK_2026_02": [
+    {
+      "id": "Q1",
+      "type": "mcq",
+      "sourceChapter": "Laws of Motion",
+      "topic": "Block-on-Block Friction",
+      "q": "Two blocks of masses $m_1 = 2\\text{ kg}$ and $m_2 = 4\\text{ kg}$ are placed one over the other on a smooth horizontal floor as shown in the figure. The coefficients of static and kinetic friction between the two blocks are $\\mu_s = 0.5$ and $\\mu_k = 0.4$, respectively. If a horizontal force $F = 36\\text{ N}$ is applied to the lower block, the accelerations of the $2\\text{ kg}$ block and the $4\\text{ kg}$ block are respectively: (Take $g = 10\\text{ m/s}^{2}$)",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20190%22%20width%3D%22360%22%20height%3D%22190%22%3E%3Crect%20width%3D%22360%22%20height%3D%22190%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2225%22%20y1%3D%22155%22%20x2%3D%22335%22%20y2%3D%22155%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22100%22%20y%3D%22105%22%20width%3D%22120%22%20height%3D%2250%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22125%22%20y%3D%2263%22%20width%3D%2270%22%20height%3D%2242%22%20fill%3D%22%23fef3c7%22%20stroke%3D%22%23d97706%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22220%22%20y1%3D%22130%22%20x2%3D%22305%22%20y2%3D%22130%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.4%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%2276%22%20y1%3D%22105%22%20x2%3D%2296%22%20y2%3D%22105%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.2%22%20stroke-dasharray%3D%223,2%22/%3E%3Ctext%20x%3D%22160%22%20y%3D%2289%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%2392400e%22%3E2%20kg%3C/text%3E%3Ctext%20x%3D%22160%22%20y%3D%22135%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3E4%20kg%3C/text%3E%3Ctext%20x%3D%22262%22%20y%3D%22120%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EF%20%3D%2036%20N%3C/text%3E%3Ctext%20x%3D%2216%22%20y%3D%2296%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E%CE%BC%3Ctspan%20dy%3D%223%22%20font-size%3D%228%22%3Es%3C/tspan%3E%3Ctspan%20dy%3D%22-3%22%3E%20%3D%200.5%3C/tspan%3E%3C/text%3E%3Ctext%20x%3D%2216%22%20y%3D%22114%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E%CE%BC%3Ctspan%20dy%3D%223%22%20font-size%3D%228%22%3Ek%3C/tspan%3E%3Ctspan%20dy%3D%22-3%22%3E%20%3D%200.4%3C/tspan%3E%3C/text%3E%3Ctext%20x%3D%22180%22%20y%3D%22176%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23475569%22%3ESmooth%20horizontal%20floor%20(%CE%BC%20%3D%200)%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$6\\text{ m/s}^{2}$ and $6\\text{ m/s}^{2}$",
+        "$5\\text{ m/s}^{2}$ and $6.5\\text{ m/s}^{2}$",
+        "$4\\text{ m/s}^{2}$ and $7\\text{ m/s}^{2}$",
+        "$4\\text{ m/s}^{2}$ and $9\\text{ m/s}^{2}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> The maximum static friction between the blocks is $f_{s,\\max} = \\mu_s m_1 g = 0.5 \\times 2 \\times 10 = 10\\text{ N}$, which can give the upper block a maximum common acceleration $a_{\\max} = \\frac{10}{2} = 5\\text{ m/s}^{2}$; the maximum force for moving together is therefore $F_{\\max} = (m_1 + m_2)a_{\\max} = 6 \\times 5 = 30\\text{ N}$.<br><b>Step 2:</b> Since the applied force $F = 36\\text{ N} > 30\\text{ N}$, relative slipping occurs between the blocks and kinetic friction acts: $f_k = \\mu_k m_1 g = 0.4 \\times 2 \\times 10 = 8\\text{ N}$.<br><b>Step 3:</b> The accelerations are $a_1 = \\frac{f_k}{m_1} = \\frac{8}{2} = 4\\text{ m/s}^{2}$ for the upper block and $a_2 = \\frac{F - f_k}{m_2} = \\frac{36 - 8}{4} = 7\\text{ m/s}^{2}$ for the lower block."
+    },
+    {
+      "id": "Q2",
+      "type": "mcq",
+      "sourceChapter": "Moving Charges and Magnetism",
+      "topic": "Biot-Savart Law",
+      "q": "A long wire carrying a steady current $I$ is bent into a planar hairpin shape consisting of two semi-infinite parallel straight sections joined smoothly to a semicircular arc of radius $R$ centred at $O$, as shown in the figure. The net magnetic field at the centre $O$ is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20190%22%20width%3D%22360%22%20height%3D%22190%22%3E%3Crect%20width%3D%22360%22%20height%3D%22190%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2228%22%20y1%3D%2240%22%20x2%3D%2254%22%20y2%3D%2240%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.4%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%2228%22%20y1%3D%22150%22%20x2%3D%2254%22%20y2%3D%22150%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.4%22%20stroke-dasharray%3D%224,4%22/%3E%3Cpath%20d%3D%22M%2054%2040%20L%20210%2040%20A%2055%2055%200%200%201%20210%20150%20L%2054%20150%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.6%22/%3E%3Cline%20x1%3D%22120%22%20y1%3D%2240%22%20x2%3D%22144%22%20y2%3D%2240%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.4%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22265%22%20y1%3D%2284%22%20x2%3D%22265%22%20y2%3D%22106%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.4%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22144%22%20y1%3D%22150%22%20x2%3D%22120%22%20y2%3D%22150%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.4%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22210%22%20y1%3D%2240%22%20x2%3D%22210%22%20y2%3D%22150%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.3%22%20stroke-dasharray%3D%224,3%22/%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%2295%22%20r%3D%223.5%22%20fill%3D%22%23dc2626%22/%3E%3Ctext%20x%3D%22193%22%20y%3D%22100%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EO%3C/text%3E%3Ctext%20x%3D%22218%22%20y%3D%2272%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23334155%22%3ER%3C/text%3E%3Ctext%20x%3D%22132%22%20y%3D%2228%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3EI%3C/text%3E%3Ctext%20x%3D%22280%22%20y%3D%2299%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3EI%3C/text%3E%3Ctext%20x%3D%22132%22%20y%3D%22170%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3EI%3C/text%3E%3Ctext%20x%3D%2214%22%20y%3D%2245%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3E%E2%88%9E%3C/text%3E%3Ctext%20x%3D%2214%22%20y%3D%22155%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3E%E2%88%9E%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$\\frac{\\mu_0 I}{4\\pi R}(\\pi + 4)$, into the plane",
+        "$\\frac{\\mu_0 I}{4\\pi R}(\\pi + 2)$, into the plane",
+        "$\\frac{\\mu_0 I}{4\\pi R}(\\pi + 2)$, out of the plane",
+        "$\\frac{\\mu_0 I}{4\\pi R}(\\pi + 1)$, into the plane"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Each semi-infinite straight wire lies at a perpendicular distance $R$ from $O$ with end angles $\\theta_1 = 90^{\\circ}$ and $\\theta_2 = 0^{\\circ}$, contributing $B_1 = B_3 = \\frac{\\mu_0 I}{4\\pi R}(\\sin 90^{\\circ} + \\sin 0^{\\circ}) = \\frac{\\mu_0 I}{4\\pi R}$ directed into the plane by the right-hand rule.<br><b>Step 2:</b> The clockwise semicircular arc of radius $R$ produces a magnetic field $B_2 = \\frac{\\mu_0 I}{4R} = \\frac{\\mu_0 I \\pi}{4\\pi R}$ at $O$, also directed into the plane.<br><b>Step 3:</b> Summing all three co-directional contributions yields $B_{\\text{net}} = B_1 + B_2 + B_3 = \\frac{\\mu_0 I}{4\\pi R}(\\pi + 2)$, directed into the plane."
+    },
+    {
+      "id": "Q3",
+      "type": "mcq",
+      "sourceChapter": "Work, Energy, and Power",
+      "topic": "Vertical Circular Motion",
+      "q": "A small bob of mass $m$ is attached to one end of a light inextensible string of length $L$ whose other end is fixed at a pivot $O$. If the bob is given a horizontal velocity $u = \\sqrt{4gL}$ at the lowest point of its circular path, the height above the lowest point at which the string just becomes slack is:",
+      "imgUrl": "",
+      "options": [
+        "$\\frac{5}{3}L$",
+        "$\\frac{4}{3}L$",
+        "$\\frac{3}{2}L$",
+        "$\\frac{7}{4}L$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Let the string become slack at a height $h = L + L\\cos\\phi$ above the lowest point, where $\\phi$ is the angle made by the string with the upward vertical; at this instant tension $T = 0$, so $mg\\cos\\phi = \\frac{mv^{2}}{L} \\implies v^{2} = gL\\cos\\phi$.<br><b>Step 2:</b> By conservation of mechanical energy between the lowest point and this position, $v^{2} = u^{2} - 2gh = 4gL - 2gL(1 + \\cos\\phi) = 2gL(1 - \\cos\\phi)$.<br><b>Step 3:</b> Equating the two expressions for $v^{2}$ gives $gL\\cos\\phi = 2gL - 2gL\\cos\\phi \\implies \\cos\\phi = \\frac{2}{3}$, so $h = L\\left(1 + \\frac{2}{3}\\right) = \\frac{5}{3}L$."
+    },
+    {
+      "id": "Q4",
+      "type": "mcq",
+      "sourceChapter": "Gravitation",
+      "topic": "Variation of Acceleration Due to Gravity",
+      "q": "Assuming the Earth to be a uniform sphere of radius $R$, the height $h$ above the Earth's surface at which the acceleration due to gravity is equal to its value at a depth $d = \\frac{R}{2}$ below the Earth's surface is:",
+      "imgUrl": "",
+      "options": [
+        "$\\frac{R}{4}$",
+        "$\\frac{R}{2}$",
+        "$(\\sqrt{2} - 1)R$",
+        "$(\\sqrt{2} + 1)R$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> At a depth $d = \\frac{R}{2}$ below the Earth's surface, the acceleration due to gravity is $g_d = g\\left(1 - \\frac{d}{R}\\right) = g\\left(1 - \\frac{1}{2}\\right) = \\frac{g}{2}$.<br><b>Step 2:</b> Since $d = \\frac{R}{2}$ is large compared to $R$, we must use the exact altitude formula $g_h = \\frac{g}{\\left(1 + \\frac{h}{R}\\right)^{2}}$ rather than the small-height approximation.<br><b>Step 3:</b> Equating $g_h = g_d$ gives $\\frac{1}{\\left(1 + \\frac{h}{R}\\right)^{2}} = \\frac{1}{2} \\implies 1 + \\frac{h}{R} = \\sqrt{2} \\implies h = (\\sqrt{2} - 1)R$."
+    },
+    {
+      "id": "Q5",
+      "type": "mcq",
+      "sourceChapter": "Magnetism and Matter",
+      "topic": "Magnetic Dipole in Uniform Field",
+      "q": "A short bar magnet of magnetic dipole moment $M = 4\\text{ A}\\cdot\\text{m}^{2}$ is placed in a uniform magnetic field of magnitude $B = 0.5\\text{ T}$. The work done by an external agent in slowly rotating the magnet from its position of stable equilibrium to an orientation of $120^{\\circ}$ with the field, and the magnitude of the torque required to hold it in that final position, are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$1\\text{ J}$ and $\\sqrt{3}\\text{ N}\\cdot\\text{m}$",
+        "$3\\text{ J}$ and $1\\text{ N}\\cdot\\text{m}$",
+        "$2\\text{ J}$ and $\\sqrt{3}\\text{ N}\\cdot\\text{m}$",
+        "$3\\text{ J}$ and $\\sqrt{3}\\text{ N}\\cdot\\text{m}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> Here $MB = (4\\text{ A}\\cdot\\text{m}^{2})(0.5\\text{ T}) = 2\\text{ J}$, and stable equilibrium corresponds to $\\theta_1 = 0^{\\circ}$ while the final angle is $\\theta_2 = 120^{\\circ}$.<br><b>Step 2:</b> The work done by the external agent is $W = MB(\\cos\\theta_1 - \\cos\\theta_2) = 2\\left(\\cos 0^{\\circ} - \\cos 120^{\\circ}\\right) = 2\\left(1 - \\left(-\\frac{1}{2}\\right)\\right) = 3\\text{ J}$.<br><b>Step 3:</b> The magnitude of the torque required to hold the magnet at $120^{\\circ}$ is $\\tau = MB\\sin 120^{\\circ} = 2 \\times \\frac{\\sqrt{3}}{2} = \\sqrt{3}\\text{ N}\\cdot\\text{m}$."
+    },
+    {
+      "id": "Q6",
+      "type": "mcq",
+      "sourceChapter": "Laws of Motion",
+      "topic": "Pulley on Rough Inclined Plane",
+      "q": "A block of mass $m_1 = 5\\text{ kg}$ placed on a rough plane inclined at $37^{\\circ}$ to the horizontal ($\\mu = 0.25$) is connected by a light inextensible string passing over a smooth massless pulley to a hanging block of mass $m_2 = 10\\text{ kg}$, as shown in the figure. Taking $g = 10\\text{ m/s}^{2}$, $\\sin 37^{\\circ} = \\frac{3}{5}$, and $\\cos 37^{\\circ} = \\frac{4}{5}$, the tension in the string after the system is released from rest is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20220%22%20width%3D%22360%22%20height%3D%22220%22%3E%3Crect%20width%3D%22360%22%20height%3D%22220%22%20fill%3D%22%23ffffff%22/%3E%3Cpolygon%20points%3D%2235,202%20235,202%20235,52%22%20fill%3D%22%23f1f5f9%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%2220%22%20y1%3D%22202%22%20x2%3D%22320%22%20y2%3D%22202%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22235%22%20y1%3D%2252%22%20x2%3D%22257%22%20y2%3D%2233%22%20stroke%3D%22%23334155%22%20stroke-width%3D%223%22/%3E%3Cline%20x1%3D%22144.2%22%20y1%3D%22102.6%22%20x2%3D%22249.8%22%20y2%3D%2223.4%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22269%22%20y1%3D%2233%22%20x2%3D%22269%22%20y2%3D%22120%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22257%22%20cy%3D%2233%22%20r%3D%2212%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22257%22%20cy%3D%2233%22%20r%3D%222.5%22%20fill%3D%22%23334155%22/%3E%3Cg%20transform%3D%22translate(126.6,115.8)%20rotate(-36.87)%22%3E%3Crect%20x%3D%22-22%22%20y%3D%22-14%22%20width%3D%2244%22%20height%3D%2228%22%20fill%3D%22%23fef3c7%22%20stroke%3D%22%23d97706%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%220%22%20y%3D%225%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%2392400e%22%3E5%20kg%3C/text%3E%3C/g%3E%3Crect%20x%3D%22246%22%20y%3D%22120%22%20width%3D%2246%22%20height%3D%2234%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22269%22%20y%3D%22141%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3E10%20kg%3C/text%3E%3Cpath%20d%3D%22M%2073%20202%20A%2038%2038%200%200%200%2065.4%20179.2%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%2278%22%20y%3D%22194%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231d4ed8%22%3E37%C2%B0%3C/text%3E%3Ctext%20x%3D%22165%22%20y%3D%22138%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E%CE%BC%20%3D%200.25%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$50\\text{ N}$",
+        "$60\\text{ N}$",
+        "$70\\text{ N}$",
+        "$80\\text{ N}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> For the $5\\text{ kg}$ block, the component of weight down the incline is $m_1 g\\sin 37^{\\circ} = 5 \\times 10 \\times \\frac{3}{5} = 30\\text{ N}$, the normal reaction is $N = m_1 g\\cos 37^{\\circ} = 5 \\times 10 \\times \\frac{4}{5} = 40\\text{ N}$, and the limiting friction is $f = \\mu N = 0.25 \\times 40 = 10\\text{ N}$.<br><b>Step 2:</b> Since $m_2 g = 100\\text{ N} > 30 + 10 = 40\\text{ N}$, the $10\\text{ kg}$ block accelerates downwards while the $5\\text{ kg}$ block moves up the incline with common acceleration $a = \\frac{100 - 30 - 10}{10 + 5} = \\frac{60}{15} = 4\\text{ m/s}^{2}$.<br><b>Step 3:</b> Applying Newton's second law to the hanging $10\\text{ kg}$ block gives $m_2 g - T = m_2 a \\implies T = 10(10 - 4) = 60\\text{ N}$."
+    },
+    {
+      "id": "Q7",
+      "type": "mcq",
+      "sourceChapter": "Moving Charges and Magnetism",
+      "topic": "Moving Coil Galvanometer",
+      "q": "A moving coil galvanometer of coil resistance $R_g = 45\\ \\Omega$ gives a full-scale deflection for a current $I_g = 2\\text{ mA}$. To convert this galvanometer into an ammeter of range $0\\text{--}20\\text{ mA}$ and separately into a voltmeter of range $0\\text{--}10\\text{ V}$, the required shunt resistance $S$ and series resistance $R_s$ are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$S = 5\\ \\Omega$ and $R_s = 4955\\ \\Omega$",
+        "$S = 4.5\\ \\Omega$ and $R_s = 5000\\ \\Omega$",
+        "$S = 5\\ \\Omega$ and $R_s = 5045\\ \\Omega$",
+        "$S = 4.5\\ \\Omega$ and $R_s = 4955\\ \\Omega$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> To convert the galvanometer into an ammeter of range $I = 20\\text{ mA}$, a shunt $S$ is connected in parallel such that $I_g R_g = (I - I_g)S$.<br><b>Step 2:</b> Substituting the values gives $S = \\frac{I_g R_g}{I - I_g} = \\frac{2 \\times 45}{20 - 2} = \\frac{90}{18} = 5\\ \\Omega$.<br><b>Step 3:</b> To convert it into a voltmeter of range $V = 10\\text{ V}$, a high resistance $R_s$ is connected in series: $R_s = \\frac{V}{I_g} - R_g = \\frac{10}{2 \\times 10^{-3}} - 45 = 5000 - 45 = 4955\\ \\Omega$."
+    },
+    {
+      "id": "Q8",
+      "type": "mcq",
+      "sourceChapter": "Work, Energy, and Power",
+      "topic": "Work-Energy Theorem with Spring and Friction",
+      "q": "A block of mass $m = 2\\text{ kg}$ resting on a rough horizontal surface ($\\mu_k = 0.25$) is pressed against a horizontal massless spring of force constant $k = 200\\text{ N/m}$ (fixed at the other end), compressing it by $0.5\\text{ m}$, and is then released from rest. Assuming the block is not attached to the spring and $g = 10\\text{ m/s}^{2}$, the distance moved by the block after leaving the spring at its natural length before coming to rest is:",
+      "imgUrl": "",
+      "options": [
+        "$5.0\\text{ m}$",
+        "$4.0\\text{ m}$",
+        "$4.5\\text{ m}$",
+        "$5.5\\text{ m}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> The initial elastic potential energy stored in the compressed spring is $U_s = \\frac{1}{2}kx^{2} = \\frac{1}{2}(200)(0.5)^{2} = 25\\text{ J}$, and the kinetic friction opposing motion throughout the rough surface is $f_k = \\mu_k mg = 0.25 \\times 2 \\times 10 = 5\\text{ N}$.<br><b>Step 2:</b> Let $s$ be the distance travelled after separating from the spring at its natural length; the total distance moved from release is $(0.5 + s)\\text{ m}$.<br><b>Step 3:</b> By the work-energy theorem ($\\Delta K = 0$), $U_s - f_k(0.5 + s) = 0 \\implies 25 = 5(0.5 + s) \\implies 0.5 + s = 5.0\\text{ m} \\implies s = 4.5\\text{ m}$."
+    },
+    {
+      "id": "Q9",
+      "type": "mcq",
+      "sourceChapter": "Gravitation",
+      "topic": "Escape Velocity and Energy Conservation",
+      "q": "A body is projected vertically upwards from the surface of the Earth with a speed equal to $3v_e$, where $v_e = 11.2\\text{ km/s}$ is the escape velocity from the Earth's surface. Neglecting air resistance and the gravitational influence of other celestial bodies, the speed of the body when it reaches infinitely far away from the Earth is:",
+      "imgUrl": "",
+      "options": [
+        "$22.4\\text{ km/s}$",
+        "$11.2\\sqrt{2}\\text{ km/s}$",
+        "$11.2\\sqrt{10}\\text{ km/s}$",
+        "$22.4\\sqrt{2}\\text{ km/s}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> By conservation of mechanical energy between the Earth's surface and infinity, $\\frac{1}{2}m(3v_e)^{2} - \\frac{GMm}{R} = \\frac{1}{2}mv_{\\infty}^{2} + 0$.<br><b>Step 2:</b> Since escape velocity satisfies $\\frac{1}{2}mv_e^{2} = \\frac{GMm}{R}$, substituting this relation gives $v_{\\infty}^{2} = 9v_e^{2} - v_e^{2} = 8v_e^{2}$.<br><b>Step 3:</b> Taking the square root yields $v_{\\infty} = 2\\sqrt{2}\\,v_e = 2\\sqrt{2} \\times 11.2 = 22.4\\sqrt{2}\\text{ km/s}$."
+    },
+    {
+      "id": "Q10",
+      "type": "mcq",
+      "sourceChapter": "Magnetism and Matter",
+      "topic": "Magnetic Properties of Materials",
+      "q": "Material $X$ has a small negative magnetic susceptibility ($\\chi_X = -1.5 \\times 10^{-5}$) that is independent of temperature, whereas material $Y$ has a small positive magnetic susceptibility ($\\chi_Y = +4.0 \\times 10^{-4}$) at $300\\text{ K}$ and obeys Curie's law. Which of the following statements is correct?",
+      "imgUrl": "",
+      "options": [
+        "$X$ is diamagnetic with relative permeability $\\mu_r < 1$, and $\\chi_Y$ increases to $+6.0 \\times 10^{-4}$ when cooled to $200\\text{ K}$",
+        "$X$ is paramagnetic with relative permeability $\\mu_r < 1$, and $\\chi_Y$ decreases to $+2.67 \\times 10^{-4}$ when cooled to $200\\text{ K}$",
+        "$X$ is diamagnetic with relative permeability $\\mu_r > 1$, and $\\chi_Y$ increases to $+6.0 \\times 10^{-4}$ when cooled to $200\\text{ K}$",
+        "$X$ is diamagnetic with relative permeability $\\mu_r < 1$, and $\\chi_Y$ decreases to $+2.0 \\times 10^{-4}$ when cooled to $200\\text{ K}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> A small, negative, temperature-independent susceptibility identifies material $X$ as diamagnetic, and its relative permeability is $\\mu_r = 1 + \\chi_X < 1$.<br><b>Step 2:</b> A small positive susceptibility obeying Curie's law ($\\chi \\propto \\frac{1}{T}$) identifies material $Y$ as paramagnetic.<br><b>Step 3:</b> When $Y$ is cooled from $T_1 = 300\\text{ K}$ to $T_2 = 200\\text{ K}$, its susceptibility becomes $\\chi_2 = \\chi_1\\left(\\frac{T_1}{T_2}\\right) = (4.0 \\times 10^{-4})\\left(\\frac{300}{200}\\right) = +6.0 \\times 10^{-4}$."
+    },
+    {
+      "id": "Q11",
+      "type": "mcq",
+      "sourceChapter": "Laws of Motion",
+      "topic": "Spring-String System",
+      "q": "Two blocks $A$ ($2\\text{ kg}$) and $B$ ($3\\text{ kg}$) are suspended in vertical equilibrium from a rigid ceiling as shown in the figure, where the upper connection is an ideal light string and the lower connection is a massless spring. Taking $g = 10\\text{ m/s}^{2}$, the magnitudes and directions of the accelerations of blocks $A$ and $B$ immediately after the upper string is cut are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20280%20225%22%20width%3D%22280%22%20height%3D%22225%22%3E%3Crect%20width%3D%22280%22%20height%3D%22225%22%20fill%3D%22%23ffffff%22/%3E%3Cline%20x1%3D%2270%22%20y1%3D%2224%22%20x2%3D%22210%22%20y2%3D%2224%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%2280%22%20y1%3D%2224%22%20x2%3D%2288%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22100%22%20y1%3D%2224%22%20x2%3D%22108%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22120%22%20y1%3D%2224%22%20x2%3D%22128%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22140%22%20y1%3D%2224%22%20x2%3D%22148%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22160%22%20y1%3D%2224%22%20x2%3D%22168%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22180%22%20y1%3D%2224%22%20x2%3D%22188%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22200%22%20y1%3D%2224%22%20x2%3D%22208%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22140%22%20y1%3D%2224%22%20x2%3D%22140%22%20y2%3D%2266%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.2%22/%3E%3Crect%20x%3D%22110%22%20y%3D%2266%22%20width%3D%2260%22%20height%3D%2236%22%20fill%3D%22%23fef3c7%22%20stroke%3D%22%23d97706%22%20stroke-width%3D%222%22/%3E%3Cpolyline%20points%3D%22140,102%20140,110%20129,115%20151,123%20129,131%20151,139%20129,147%20151,155%20140,159%20140,165%22%20fill%3D%22none%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22110%22%20y%3D%22165%22%20width%3D%2260%22%20height%3D%2236%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22152%22%20y%3D%2249%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EString%3C/text%3E%3Ctext%20x%3D%22160%22%20y%3D%22138%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3ESpring%3C/text%3E%3Ctext%20x%3D%22140%22%20y%3D%2289%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%2392400e%22%3E2%20kg%3C/text%3E%3Ctext%20x%3D%22140%22%20y%3D%22188%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3E3%20kg%3C/text%3E%3Ctext%20x%3D%2294%22%20y%3D%2289%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EA%3C/text%3E%3Ctext%20x%3D%2294%22%20y%3D%22188%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EB%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$10\\text{ m/s}^{2}$ downwards and $10\\text{ m/s}^{2}$ downwards",
+        "$25\\text{ m/s}^{2}$ downwards and $0$",
+        "$15\\text{ m/s}^{2}$ downwards and $0$",
+        "$25\\text{ m/s}^{2}$ downwards and $10\\text{ m/s}^{2}$ downwards"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Before the string is cut, block $B$ is in vertical equilibrium, so the upward spring force balancing its weight is $F_s = m_B g = 3 \\times 10 = 30\\text{ N}$.<br><b>Step 2:</b> Immediately after the upper string is cut, the string tension drops instantaneously to zero, whereas the spring extension—and hence the spring force $F_s = 30\\text{ N}$—cannot change instantaneously.<br><b>Step 3:</b> Therefore, block $B$ still experiences zero net force ($a_B = \\frac{30 - 30}{3} = 0$), while block $A$ is pulled downwards by both its weight and the spring force, giving $a_A = \\frac{m_A g + F_s}{m_A} = \\frac{20 + 30}{2} = 25\\text{ m/s}^{2}$ downwards."
+    },
+    {
+      "id": "Q12",
+      "type": "mcq",
+      "sourceChapter": "Moving Charges and Magnetism",
+      "topic": "Motion of Charged Particles in Magnetic Field",
+      "q": "A proton ($p$), a deuteron ($d$), and an $\\alpha$-particle are accelerated from rest through the same potential difference $V$ and then enter perpendicularly into a uniform magnetic field $\\vec{B}$. The ratio of the radii of their circular paths ($r_p : r_d : r_\\alpha$) and the ratio of their angular frequencies of revolution ($\\omega_p : \\omega_d : \\omega_\\alpha$) are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$1 : \\sqrt{2} : \\sqrt{2}$ and $2 : 1 : 1$",
+        "$1 : \\sqrt{2} : 1$ and $1 : 2 : 2$",
+        "$1 : 2 : 2$ and $2 : 1 : 1$",
+        "$1 : \\sqrt{2} : \\sqrt{2}$ and $1 : 2 : 2$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> A particle of mass $m$ and charge $q$ accelerated through potential difference $V$ acquires kinetic energy $K = qV$, so its radius in a perpendicular magnetic field $B$ is $r = \\frac{\\sqrt{2mK}}{qB} = \\frac{1}{B}\\sqrt{\\frac{2mV}{q}} \\propto \\sqrt{\\frac{m}{q}}$.<br><b>Step 2:</b> Taking proton mass as $m$ and charge as $e$, we have $(m, q)$ as $(m, e)$ for $p$, $(2m, e)$ for $d$, and $(4m, 2e)$ for $\\alpha$, yielding $r_p : r_d : r_\\alpha = \\sqrt{\\frac{1}{1}} : \\sqrt{\\frac{2}{1}} : \\sqrt{\\frac{4}{2}} = 1 : \\sqrt{2} : \\sqrt{2}$.<br><b>Step 3:</b> The angular frequency is $\\omega = \\frac{qB}{m} \\propto \\frac{q}{m}$, which gives $\\omega_p : \\omega_d : \\omega_\\alpha = \\frac{1}{1} : \\frac{1}{2} : \\frac{2}{4} = 2 : 1 : 1$."
+    },
+    {
+      "id": "Q13",
+      "type": "mcq",
+      "sourceChapter": "Work, Energy, and Power",
+      "topic": "Inelastic Collision in 1D",
+      "q": "Two smooth spheres of masses $2\\text{ kg}$ and $4\\text{ kg}$ move towards each other along the same straight line with speeds $6\\text{ m/s}$ and $3\\text{ m/s}$, respectively. If they undergo a head-on collision with a coefficient of restitution $e = \\frac{1}{3}$, the loss in kinetic energy during the collision is:",
+      "imgUrl": "",
+      "options": [
+        "$6\\text{ J}$",
+        "$24\\text{ J}$",
+        "$48\\text{ J}$",
+        "$54\\text{ J}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Taking the initial velocity of the $2\\text{ kg}$ sphere as positive ($u_1 = +6\\text{ m/s}$ and $u_2 = -3\\text{ m/s}$), the relative speed of approach is $|u_1 - u_2| = 6 - (-3) = 9\\text{ m/s}$.<br><b>Step 2:</b> The reduced mass of the two-sphere system is $\\mu = \\frac{m_1 m_2}{m_1 + m_2} = \\frac{2 \\times 4}{2 + 4} = \\frac{4}{3}\\text{ kg}$.<br><b>Step 3:</b> The kinetic energy lost in a 1D collision is $\\Delta K = \\frac{1}{2}\\mu(1 - e^{2})(u_1 - u_2)^{2} = \\frac{1}{2}\\left(\\frac{4}{3}\\right)\\left(1 - \\frac{1}{9}\\right)(9)^{2} = \\frac{2}{3} \\times \\frac{8}{9} \\times 81 = 48\\text{ J}$."
+    },
+    {
+      "id": "Q14",
+      "type": "mcq",
+      "sourceChapter": "Gravitation",
+      "topic": "Energy of Orbiting Satellites",
+      "q": "A satellite of mass $m$ revolves around the Earth (radius $R$, surface gravitational acceleration $g$) in a circular orbit of radius $2R$. The minimum energy required to transfer the satellite to a higher circular orbit of radius $4R$, and the corresponding change in its kinetic energy ($\\Delta K = K_f - K_i$), are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$\\frac{mgR}{8}$ and $+\\frac{mgR}{8}$",
+        "$\\frac{mgR}{4}$ and $-\\frac{mgR}{8}$",
+        "$\\frac{mgR}{4}$ and $-\\frac{mgR}{4}$",
+        "$\\frac{mgR}{8}$ and $-\\frac{mgR}{8}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> For a satellite in a circular orbit of radius $r$, the total mechanical energy is $E = -\\frac{GMm}{2r}$ and the kinetic energy is $K = +\\frac{GMm}{2r}$, where $GM = gR^{2}$.<br><b>Step 2:</b> The minimum energy required to shift the orbit from $r_1 = 2R$ to $r_2 = 4R$ is $\\Delta E = E_f - E_i = -\\frac{GMm}{8R} - \\left(-\\frac{GMm}{4R}\\right) = +\\frac{GMm}{8R} = \\frac{mgR}{8}$.<br><b>Step 3:</b> Since the orbital speed decreases at a larger radius, the change in kinetic energy is $\\Delta K = K_f - K_i = \\frac{GMm}{8R} - \\frac{GMm}{4R} = -\\frac{GMm}{8R} = -\\frac{mgR}{8}$."
+    },
+    {
+      "id": "Q15",
+      "type": "mcq",
+      "sourceChapter": "Magnetism and Matter",
+      "topic": "Magnetic Field of Short Bar Magnets",
+      "q": "Two identical short bar magnets, each of magnetic dipole moment $M$, are placed in the same plane with their axes perpendicular to each other and their centres each at a distance $d$ from a common point $P$, as shown in the figure. The magnitude of the net magnetic field at point $P$ is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20195%22%20width%3D%22360%22%20height%3D%22195%22%3E%3Crect%20width%3D%22360%22%20height%3D%22195%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23475569%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2228%22%20y1%3D%2295%22%20x2%3D%22332%22%20y2%3D%2295%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.3%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%2280%22%20y1%3D%22110%22%20x2%3D%2280%22%20y2%3D%22168%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,3%22/%3E%3Cline%20x1%3D%22180%22%20y1%3D%22100%22%20x2%3D%22180%22%20y2%3D%22168%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,3%22/%3E%3Cline%20x1%3D%22280%22%20y1%3D%22126%22%20x2%3D%22280%22%20y2%3D%22168%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,3%22/%3E%3Crect%20x%3D%2252%22%20y%3D%2283%22%20width%3D%2228%22%20height%3D%2224%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Crect%20x%3D%2280%22%20y%3D%2283%22%20width%3D%2228%22%20height%3D%2224%22%20fill%3D%22%23fee2e2%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.8%22/%3E%3Crect%20x%3D%22268%22%20y%3D%2267%22%20width%3D%2224%22%20height%3D%2228%22%20fill%3D%22%23fee2e2%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.8%22/%3E%3Crect%20x%3D%22268%22%20y%3D%2295%22%20width%3D%2224%22%20height%3D%2228%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%2295%22%20r%3D%223.8%22%20fill%3D%22%23dc2626%22/%3E%3Cline%20x1%3D%2284%22%20y1%3D%22160%22%20x2%3D%22176%22%20y2%3D%22160%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.3%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22184%22%20y1%3D%22160%22%20x2%3D%22276%22%20y2%3D%22160%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.3%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Ctext%20x%3D%2266%22%20y%3D%2299%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3ES%3C/text%3E%3Ctext%20x%3D%2294%22%20y%3D%2299%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23991b1b%22%3EN%3C/text%3E%3Ctext%20x%3D%22280%22%20y%3D%2285%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23991b1b%22%3EN%3C/text%3E%3Ctext%20x%3D%22280%22%20y%3D%22113%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3ES%3C/text%3E%3Ctext%20x%3D%22180%22%20y%3D%2282%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EP%3C/text%3E%3Ctext%20x%3D%2280%22%20y%3D%2252%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EMagnet%201%20(M)%3C/text%3E%3Ctext%20x%3D%22280%22%20y%3D%2252%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EMagnet%202%20(M)%3C/text%3E%3Ctext%20x%3D%22130%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-style%3D%22italic%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3Ed%3C/text%3E%3Ctext%20x%3D%22230%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-style%3D%22italic%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3Ed%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$\\frac{3\\mu_0 M}{4\\pi d^{3}}$",
+        "$\\frac{\\sqrt{5}\\mu_0 M}{4\\pi d^{3}}$",
+        "$\\frac{\\mu_0 M}{4\\pi d^{3}}$",
+        "$\\frac{\\sqrt{3}\\mu_0 M}{4\\pi d^{3}}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Point $P$ lies on the axial line of Magnet 1, so the magnetic field produced by Magnet 1 at $P$ has magnitude $B_1 = \\frac{\\mu_0}{4\\pi}\\frac{2M}{d^{3}}$ directed horizontally to the right (along its dipole moment).<br><b>Step 2:</b> Point $P$ lies on the equatorial line of Magnet 2, so the magnetic field produced by Magnet 2 at $P$ has magnitude $B_2 = \\frac{\\mu_0}{4\\pi}\\frac{M}{d^{3}}$ directed vertically downwards (antiparallel to its dipole moment).<br><b>Step 3:</b> Since $\\vec{B}_1$ and $\\vec{B}_2$ are mutually perpendicular, the net field magnitude at $P$ is $B_{\\text{net}} = \\sqrt{B_1^{2} + B_2^{2}} = \\frac{\\mu_0 M}{4\\pi d^{3}}\\sqrt{2^{2} + 1^{2}} = \\frac{\\sqrt{5}\\mu_0 M}{4\\pi d^{3}}$."
+    },
+    {
+      "id": "Q16",
+      "type": "mcq",
+      "sourceChapter": "Laws of Motion",
+      "topic": "Banking of Roads",
+      "q": "A circular curved road of radius $R = 80\\text{ m}$ is banked at an angle of $45^{\\circ}$ with the horizontal. If the coefficient of static friction between the tyres of a car and the road is $\\mu_s = \\frac{1}{3}$ and $g = 10\\text{ m/s}^{2}$, the minimum and maximum safe speeds with which the car can negotiate the curve without skidding are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$10\\text{ m/s}$ and $40\\text{ m/s}$",
+        "$20\\text{ m/s}$ and $20\\sqrt{2}\\text{ m/s}$",
+        "$20\\sqrt{2}\\text{ m/s}$ and $40\\text{ m/s}$",
+        "$20\\text{ m/s}$ and $40\\text{ m/s}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> On a banked road of angle $\\theta$, the safe speed range is bounded by $v_{\\min} = \\sqrt{Rg\\frac{\\tan\\theta - \\mu_s}{1 + \\mu_s\\tan\\theta}}$ (friction acting up the incline) and $v_{\\max} = \\sqrt{Rg\\frac{\\tan\\theta + \\mu_s}{1 - \\mu_s\\tan\\theta}}$ (friction acting down the incline).<br><b>Step 2:</b> With $Rg = 80 \\times 10 = 800\\text{ m}^{2}\\text{/s}^{2}$, $\\tan 45^{\\circ} = 1$, and $\\mu_s = \\frac{1}{3}$, the minimum speed is $v_{\\min} = \\sqrt{800 \\times \\frac{1 - 1/3}{1 + 1/3}} = \\sqrt{800 \\times \\frac{1}{2}} = 20\\text{ m/s}$.<br><b>Step 3:</b> Similarly, the maximum safe speed is $v_{\\max} = \\sqrt{800 \\times \\frac{1 + 1/3}{1 - 1/3}} = \\sqrt{800 \\times 2} = 40\\text{ m/s}$."
+    },
+    {
+      "id": "Q17",
+      "type": "mcq",
+      "sourceChapter": "Moving Charges and Magnetism",
+      "topic": "Force Between Current-Carrying Conductors",
+      "q": "A square conducting loop $PQRS$ of side $10\\text{ cm}$ carrying a clockwise current $I_2 = 2\\text{ A}$ is placed coplanar with a very long straight wire carrying a steady upward current $I_1 = 15\\text{ A}$, such that the nearest side $PQ$ is at a distance of $5\\text{ cm}$ from the wire as shown in the figure. The net magnetic force acting on the square loop is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20215%22%20width%3D%22360%22%20height%3D%22215%22%3E%3Crect%20width%3D%22360%22%20height%3D%22215%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arrR%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3Cmarker%20id%3D%22arrG%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23475569%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2290%22%20y1%3D%2218%22%20x2%3D%2290%22%20y2%3D%22198%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.6%22/%3E%3Cline%20x1%3D%2290%22%20y1%3D%22126%22%20x2%20%3D%2290%22%20y2%3D%2286%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.4%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2246%22%20width%3D%22116%22%20height%3D%22116%22%20fill%3D%22%23f8fafc%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.2%22/%3E%3Cline%20x1%3D%22160%22%20y1%3D%22118%22%20x2%3D%22160%22%20y2%3D%2290%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.2%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Cline%20x1%3D%22204%22%20y1%3D%2246%22%20x2%3D%22232%22%20y2%3D%2246%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.2%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Cline%20x1%3D%22276%22%20y1%3D%2290%22%20x2%3D%22276%22%20y2%3D%22118%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.2%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Cline%20x1%3D%22232%22%20y1%3D%22162%22%20x2%3D%22204%22%20y2%3D%22162%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.2%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Cline%20x1%3D%22160%22%20y1%3D%22166%22%20x2%3D%22160%22%20y2%3D%22198%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,3%22/%3E%3Cline%20x1%3D%22276%22%20y1%3D%22166%22%20x2%3D%22276%22%20y2%3D%22198%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,3%22/%3E%3Cline%20x1%3D%2294%22%20y1%3D%22190%22%20x2%3D%22156%22%20y2%3D%22190%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.3%22%20marker-start%3D%22url(%23arrG)%22%20marker-end%3D%22url(%23arrG)%22/%3E%3Cline%20x1%3D%22164%22%20y1%3D%22190%22%20x2%3D%22272%22%20y2%3D%22190%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.3%22%20marker-start%3D%22url(%23arrG)%22%20marker-end%3D%22url(%23arrG)%22/%3E%3Ctext%20x%3D%2248%22%20y%3D%22110%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EI%3Ctspan%20dy%3D%223%22%20font-size%3D%229%22%3E1%3C/tspan%3E%3Ctspan%20dy%3D%22-3%22%3E%20%3D%2015%20A%3C/tspan%3E%3C/text%3E%3Ctext%20x%3D%22218%22%20y%3D%22108%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EI%3Ctspan%20dy%3D%223%22%20font-size%3D%229%22%3E2%3C/tspan%3E%3Ctspan%20dy%3D%22-3%22%3E%20%3D%202%20A%3C/tspan%3E%3C/text%3E%3Ctext%20x%3D%22146%22%20y%3D%22166%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EP%3C/text%3E%3Ctext%20x%3D%22145%22%20y%3D%2242%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EQ%3C/text%3E%3Ctext%20x%3D%22282%22%20y%3D%2242%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3ER%3C/text%3E%3Ctext%20x%3D%22282%22%20y%3D%22166%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3ES%3C/text%3E%3Ctext%20x%3D%22125%22%20y%3D%22183%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E5%20cm%3C/text%3E%3Ctext%20x%3D%22218%22%20y%3D%22183%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E10%20cm%3C/text%3E%3Ctext%20x%3D%22288%22%20y%3D%22108%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E10%20cm%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$8\\ \\mu\\text{N}$, towards the long wire",
+        "$8\\ \\mu\\text{N}$, away from the long wire",
+        "$16\\ \\mu\\text{N}$, towards the long wire",
+        "$4\\ \\mu\\text{N}$, away from the long wire"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> By symmetry, the magnetic forces on the horizontal sides $QR$ and $SP$ are equal in magnitude and opposite in direction, so they cancel out completely.<br><b>Step 2:</b> Side $PQ$ carries a parallel upward current at $d = 0.05\\text{ m}$ and is attracted towards the wire with force $F_{PQ} = \\frac{\\mu_0 I_1 I_2 a}{2\\pi d} = \\frac{(2 \\times 10^{-7})(15)(2)(0.10)}{0.05} = 12\\ \\mu\\text{N}$, while side $RS$ carries an antiparallel downward current at $d + a = 0.15\\text{ m}$ and is repelled with force $F_{RS} = \\frac{(2 \\times 10^{-7})(15)(2)(0.10)}{0.15} = 4\\ \\mu\\text{N}$.<br><b>Step 3:</b> The net magnetic force on the loop is $F_{\\text{net}} = F_{PQ} - F_{RS} = 12 - 4 = 8\\ \\mu\\text{N}$, directed towards the long straight wire."
+    },
+    {
+      "id": "Q18",
+      "type": "mcq",
+      "sourceChapter": "Work, Energy, and Power",
+      "topic": "Potential Energy and Equilibrium",
+      "q": "The potential energy of a particle of mass $2\\text{ kg}$ constrained to move along the $x$-axis is given by $U(x) = \\left(\\frac{x^{4}}{4} - \\frac{x^{2}}{2}\\right)\\text{ J}$, where $x$ is in metres. If the total mechanical energy of the particle is $2\\text{ J}$, its maximum speed during the motion is:",
+      "imgUrl": "",
+      "options": [
+        "$\\sqrt{2}\\text{ m/s}$",
+        "$1.5\\text{ m/s}$",
+        "$2.25\\text{ m/s}$",
+        "$3.0\\text{ m/s}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Maximum speed corresponds to maximum kinetic energy and hence minimum potential energy; setting $\\frac{dU}{dx} = x^{3} - x = 0$ gives equilibrium positions at $x = 0$ and $x = \\pm 1\\text{ m}$.<br><b>Step 2:</b> Checking $\\frac{d^{2}U}{dx^{2}} = 3x^{2} - 1$ shows minima at $x = \\pm 1\\text{ m}$ (where $\\frac{d^{2}U}{dx^{2}} = +2 > 0$), giving $U_{\\min} = \\frac{1}{4} - \\frac{1}{2} = -0.25\\text{ J}$.<br><b>Step 3:</b> Therefore $K_{\\max} = E - U_{\\min} = 2 - (-0.25) = 2.25\\text{ J}$, so $\\frac{1}{2}(2)v_{\\max}^{2} = 2.25 \\implies v_{\\max} = 1.5\\text{ m/s}$."
+    },
+    {
+      "id": "Q19",
+      "type": "mcq",
+      "sourceChapter": "Gravitation",
+      "topic": "Kepler's Laws of Planetary Motion",
+      "q": "A satellite revolves around a planet in an elliptical orbit such that its closest distance (perigee) and farthest distance (apogee) from the planet's centre are $R$ and $7R$, respectively. If a circular orbit of radius $R$ around the same planet has a time period $T_0$, the time period of the elliptical orbit and the ratio of the satellite's maximum speed to its minimum speed are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$4T_0$ and $7:1$",
+        "$8T_0$ and $49:1$",
+        "$8T_0$ and $7:1$",
+        "$16\\sqrt{2}\\,T_0$ and $7:1$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> The semi-major axis of the elliptical orbit is $a = \\frac{r_{\\min} + r_{\\max}}{2} = \\frac{R + 7R}{2} = 4R$.<br><b>Step 2:</b> By Kepler's third law ($T^{2} \\propto a^{3}$), comparing the elliptical orbit with the circular orbit of radius $R$ gives $\\frac{T}{T_0} = \\left(\\frac{4R}{R}\\right)^{3/2} = 8 \\implies T = 8T_0$.<br><b>Step 3:</b> By conservation of angular momentum (Kepler's second law), $mv_{\\max}r_{\\min} = mv_{\\min}r_{\\max}$, so $\\frac{v_{\\max}}{v_{\\min}} = \\frac{r_{\\max}}{r_{\\min}} = \\frac{7R}{R} = 7:1$."
+    },
+    {
+      "id": "Q20",
+      "type": "mcq",
+      "sourceChapter": "Magnetism and Matter",
+      "topic": "Magnetisation and Magnetic Intensity",
+      "q": "A closely wound long solenoid has $1000\\text{ turns/m}$ and carries a steady current of $2\\text{ A}$. Its core is completely filled with a magnetic material of relative permeability $\\mu_r = 401$. The magnetic intensity $H$ inside the solenoid and the magnetisation $M$ of the core material are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$H = 8.02 \\times 10^{5}\\text{ A/m}$ and $M = 8.0 \\times 10^{5}\\text{ A/m}$",
+        "$H = 2.0 \\times 10^{3}\\text{ A/m}$ and $M = 8.02 \\times 10^{5}\\text{ A/m}$",
+        "$H = 4.0 \\times 10^{3}\\text{ A/m}$ and $M = 1.6 \\times 10^{6}\\text{ A/m}$",
+        "$H = 2.0 \\times 10^{3}\\text{ A/m}$ and $M = 8.0 \\times 10^{5}\\text{ A/m}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> The magnetic intensity $H$ inside a long solenoid depends only on the free current and turn density: $H = nI = 1000 \\times 2 = 2.0 \\times 10^{3}\\text{ A/m}$.<br><b>Step 2:</b> The magnetic susceptibility of the core material is related to its relative permeability by $\\chi = \\mu_r - 1 = 401 - 1 = 400$.<br><b>Step 3:</b> The magnetisation of the core is therefore $M = \\chi H = 400 \\times (2.0 \\times 10^{3}) = 8.0 \\times 10^{5}\\text{ A/m}$."
+    },
+    {
+      "id": "Q21",
+      "type": "mcq",
+      "sourceChapter": "Laws of Motion",
+      "topic": "Pseudo Force on Smooth Wedge",
+      "q": "A small block of mass $m = 4\\text{ kg}$ rests on the smooth inclined face of a triangular wedge of mass $M = 12\\text{ kg}$ and angle of inclination $37^{\\circ}$, which is placed on a smooth horizontal floor as shown in the figure. Taking $g = 10\\text{ m/s}^{2}$, $\\sin 37^{\\circ} = \\frac{3}{5}$, and $\\cos 37^{\\circ} = \\frac{4}{5}$, the horizontal force $F$ that must be applied to the wedge so that the block remains stationary relative to the wedge, and the normal reaction between the block and the wedge, are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20340%20205%22%20width%3D%22340%22%20height%3D%22205%22%3E%3Crect%20width%3D%22340%22%20height%3D%22205%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2220%22%20y1%3D%22175%22%20x2%3D%22320%22%20y2%3D%22175%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Cpolygon%20points%3D%22100,175%20260,175%20100,55%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22translate(187.8,104.6)%20rotate(36.87)%22%3E%3Crect%20x%3D%22-20%22%20y%3D%22-13%22%20width%3D%2240%22%20height%3D%2226%22%20fill%3D%22%23fef3c7%22%20stroke%3D%22%23d97706%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%220%22%20y%3D%224%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%2392400e%22%3E4%20kg%3C/text%3E%3C/g%3E%3Cline%20x1%3D%2228%22%20y1%3D%22130%22%20x2%3D%2296%22%20y2%3D%22130%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.4%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpath%20d%3D%22M%20222%20175%20A%2038%2038%200%200%201%20229.6%20152.2%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%2258%22%20y%3D%22119%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3EF%3C/text%3E%3Ctext%20x%3D%22144%22%20y%3D%22146%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3EM%20%3D%2012%20kg%3C/text%3E%3Ctext%20x%3D%22202%22%20y%3D%22168%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231d4ed8%22%3E37%C2%B0%3C/text%3E%3Ctext%20x%3D%22170%22%20y%3D%22195%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23475569%22%3ESmooth%20horizontal%20floor%20(%CE%BC%20%3D%200)%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$90\\text{ N}$ and $32\\text{ N}$",
+        "$120\\text{ N}$ and $32\\text{ N}$",
+        "$120\\text{ N}$ and $50\\text{ N}$",
+        "$90\\text{ N}$ and $50\\text{ N}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> For the block to stay stationary relative to the smooth wedge accelerating horizontally with $a$, resolving the normal reaction $N$ horizontally and vertically gives $N\\sin 37^{\\circ} = ma$ and $N\\cos 37^{\\circ} = mg$.<br><b>Step 2:</b> Dividing the two equations yields $a = g\\tan 37^{\\circ} = 10 \\times \\frac{3}{4} = 7.5\\text{ m/s}^{2}$, so the required horizontal force on the combined system is $F = (M + m)a = (12 + 4)(7.5) = 120\\text{ N}$.<br><b>Step 3:</b> From the vertical equilibrium equation of the block, the normal reaction is $N = \\frac{mg}{\\cos 37^{\\circ}} = \\frac{4 \\times 10}{4/5} = 50\\text{ N}$."
+    },
+    {
+      "id": "Q22",
+      "type": "mcq",
+      "sourceChapter": "Moving Charges and Magnetism",
+      "topic": "Ampere's Circuital Law",
+      "q": "A long straight hollow cylindrical conductor of inner radius $R$ and outer radius $2R$ carries a steady current $I$ distributed uniformly over its cross-sectional wall. The ratio of the magnitude of the magnetic field at a radial distance $\\frac{3R}{2}$ from the axis to that at a radial distance $3R$ from the axis ($B_1 : B_2$) is:",
+      "imgUrl": "",
+      "options": [
+        "$5:6$",
+        "$5:12$",
+        "$3:4$",
+        "$5:9$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> The total cross-sectional area of the conducting wall is $A = \\pi\\left[(2R)^{2} - R^{2}\\right] = 3\\pi R^{2}$, and for an Amperian loop of radius $r_1 = \\frac{3R}{2}$, the enclosed conducting area is $A_1 = \\pi\\left[\\left(\\frac{3R}{2}\\right)^{2} - R^{2}\\right] = \\frac{5}{4}\\pi R^{2}$, giving enclosed current $I_1 = I\\frac{A_1}{A} = \\frac{5}{12}I$.<br><b>Step 2:</b> Applying Ampere's circuital law at $r_1 = \\frac{3R}{2}$ gives $B_1 = \\frac{\\mu_0 I_1}{2\\pi r_1} = \\frac{\\mu_0 (5I/12)}{2\\pi(3R/2)} = \\frac{5\\mu_0 I}{36\\pi R}$, while outside the pipe at $r_2 = 3R$ (enclosing total current $I$) the field is $B_2 = \\frac{\\mu_0 I}{2\\pi(3R)} = \\frac{6\\mu_0 I}{36\\pi R}$.<br><b>Step 3:</b> Taking the ratio of the two magnitudes yields $\\frac{B_1}{B_2} = \\frac{5}{6}$."
+    },
+    {
+      "id": "Q23",
+      "type": "mcq",
+      "sourceChapter": "Work, Energy, and Power",
+      "topic": "Motion Under Constant Power",
+      "q": "A particle of mass $2\\text{ kg}$ starts from rest at $t = 0$ and moves along a straight line under the action of a single force delivering a constant power of $9\\text{ W}$. The distance travelled by the particle between $t = 1\\text{ s}$ and $t = 4\\text{ s}$ is:",
+      "imgUrl": "",
+      "options": [
+        "$13.5\\text{ m}$",
+        "$14\\text{ m}$",
+        "$16\\text{ m}$",
+        "$18\\text{ m}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Since the particle starts from rest under constant power $P = 9\\text{ W}$, its kinetic energy at time $t$ is $\\frac{1}{2}mv^{2} = Pt \\implies \\frac{1}{2}(2)v^{2} = 9t \\implies v = 3t^{1/2}\\text{ m/s}$.<br><b>Step 2:</b> Integrating $v = \\frac{dx}{dt}$ from $t = 1\\text{ s}$ to $t = 4\\text{ s}$ gives $\\Delta x = \\int_{1}^{4} 3t^{1/2}\\,dt = \\left[2t^{3/2}\\right]_{1}^{4}$.<br><b>Step 3:</b> Evaluating the limits yields $\\Delta x = 2\\left(4^{3/2} - 1^{3/2}\\right) = 2(8 - 1) = 14\\text{ m}$."
+    },
+    {
+      "id": "Q24",
+      "type": "mcq",
+      "sourceChapter": "Gravitation",
+      "topic": "Gravitational Potential and Minimum Projection Speed",
+      "q": "Two planets of masses $M$ and $4M$ having radii $R$ and $2R$, respectively, are separated by a centre-to-centre distance of $6R$. The minimum speed with which a particle must be projected from the surface of the smaller planet along the line joining their centres so that it just reaches the surface of the larger planet is:",
+      "imgUrl": "",
+      "options": [
+        "$\\sqrt{\\frac{2GM}{5R}}$",
+        "$\\sqrt{\\frac{GM}{5R}}$",
+        "$\\sqrt{\\frac{6GM}{5R}}$",
+        "$\\sqrt{\\frac{3GM}{5R}}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> The particle only needs to reach the null point $N$ (where net gravitational field is zero) at distance $x$ from the centre of mass $M$: $\\frac{GM}{x^{2}} = \\frac{G(4M)}{(6R - x)^{2}} \\implies \\frac{1}{x} = \\frac{2}{6R - x} \\implies x = 2R$ (which lies outside both planets).<br><b>Step 2:</b> The gravitational potential at the surface of the smaller planet is $V_1 = -\\frac{GM}{R} - \\frac{4GM}{5R} = -\\frac{9GM}{5R}$, whereas at the null point $N$ it is $V_N = -\\frac{GM}{2R} - \\frac{4GM}{4R} = -\\frac{3GM}{2R}$.<br><b>Step 3:</b> By conservation of mechanical energy ($\\frac{1}{2}mv_{\\min}^{2} = m(V_N - V_1)$), we get $\\frac{1}{2}v_{\\min}^{2} = \\frac{GM}{R}\\left(\\frac{9}{5} - \\frac{3}{2}\\right) = \\frac{3GM}{10R} \\implies v_{\\min} = \\sqrt{\\frac{3GM}{5R}}$."
+    },
+    {
+      "id": "Q25",
+      "type": "mcq",
+      "sourceChapter": "Magnetism and Matter",
+      "topic": "Magnetic Dipole Moment of Bent Magnet",
+      "q": "A thin uniform magnetised steel wire of length $L$ and magnetic dipole moment $M$ is bent into the shape of a circular arc subtending an angle of $120^{\\circ}$ at its centre. The new magnetic dipole moment of the bent wire is:",
+      "imgUrl": "",
+      "options": [
+        "$\\frac{3M}{2\\pi}$",
+        "$\\frac{3\\sqrt{3}M}{2\\pi}$",
+        "$\\frac{3M}{\\pi}$",
+        "$\\frac{\\sqrt{3}M}{\\pi}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Let $m_p$ be the pole strength of the wire, so its initial magnetic dipole moment is $M = m_p L$.<br><b>Step 2:</b> When bent into a circular arc of radius $R$ subtending $\\theta = 120^{\\circ} = \\frac{2\\pi}{3}\\text{ rad}$, the arc length gives $L = R\\left(\\frac{2\\pi}{3}\\right) \\implies R = \\frac{3L}{2\\pi}$, and the straight-line separation between the two poles is the chord length $d = 2R\\sin\\left(\\frac{\\theta}{2}\\right) = 2R\\sin 60^{\\circ} = \\sqrt{3}R = \\frac{3\\sqrt{3}L}{2\\pi}$.<br><b>Step 3:</b> Therefore, the new magnetic dipole moment is $M' = m_p d = \\frac{3\\sqrt{3}}{2\\pi}(m_p L) = \\frac{3\\sqrt{3}M}{2\\pi}$."
+    },
+    {
+      "id": "Q26",
+      "type": "mcq",
+      "sourceChapter": "Laws of Motion",
+      "topic": "Movable Pulley Constraint",
+      "q": "In the system shown in the figure, block $A$ of mass $3\\text{ kg}$ rests on a smooth horizontal table and is connected by a light inextensible string passing over a fixed pulley and a movable pulley (both smooth and massless) to a rigid ceiling, while block $B$ of mass $8\\text{ kg}$ hangs from the movable pulley. Taking $g = 10\\text{ m/s}^{2}$, the downward acceleration of block $B$ and the tension $T$ in the string after the system is released from rest are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20320%20220%22%20width%3D%22320%22%20height%3D%22220%22%3E%3Crect%20width%3D%22320%22%20height%3D%22220%22%20fill%3D%22%23ffffff%22/%3E%3Cline%20x1%3D%22195%22%20y1%3D%2222%22%20x2%3D%22275%22%20y2%3D%2222%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%22203%22%20y1%3D%2222%22%20x2%3D%22211%22%20y2%3D%2213%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22219%22%20y1%3D%2222%22%20x2%3D%22227%22%20y2%3D%2213%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22235%22%20y1%3D%2222%22%20x2%3D%22243%22%20y2%3D%2213%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22251%22%20y1%3D%2222%22%20x2%3D%22259%22%20y2%3D%2213%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22267%22%20y1%3D%2222%22%20x2%3D%22275%22%20y2%3D%2213%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Crect%20x%3D%2220%22%20y1%3D%22110%22%20y%3D%22110%22%20width%3D%22165%22%20height%3D%2298%22%20fill%3D%22%23f1f5f9%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22185%22%20y1%3D%22110%22%20x2%3D%22197%22%20y2%3D%22103%22%20stroke%3D%22%23334155%22%20stroke-width%3D%223%22/%3E%3Cline%20x1%3D%22108%22%20y1%3D%2293%22%20x2%3D%22197%22%20y2%3D%2293%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22207%22%20y1%3D%22103%22%20x2%3D%22207%22%20y2%3D%22145%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22235%22%20y1%3D%22145%22%20x2%3D%22235%22%20y2%3D%2222%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22221%22%20y1%3D%22145%22%20x2%3D%22221%22%20y2%3D%22174%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.2%22/%3E%3Ccircle%20cx%3D%22197%22%20cy%3D%22103%22%20r%3D%2210%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22197%22%20cy%3D%22103%22%20r%3D%222.2%22%20fill%3D%22%23334155%22/%3E%3Ccircle%20cx%3D%22221%22%20cy%3D%22145%22%20r%3D%2214%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22221%22%20cy%3D%22145%22%20r%3D%222.5%22%20fill%3D%22%23334155%22/%3E%3Crect%20x%3D%2252%22%20y%3D%2276%22%20width%3D%2256%22%20height%3D%2234%22%20fill%3D%22%23fef3c7%22%20stroke%3D%22%23d97706%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22195%22%20y%3D%22174%22%20width%3D%2252%22%20height%3D%2234%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2268%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EA%3C/text%3E%3Ctext%20x%3D%2280%22%20y%3D%2298%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%2392400e%22%3E3%20kg%3C/text%3E%3Ctext%20x%3D%22260%22%20y%3D%22196%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EB%3C/text%3E%3Ctext%20x%3D%22221%22%20y%3D%22196%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3E8%20kg%3C/text%3E%3Ctext%20x%3D%22102%22%20y%3D%22160%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23475569%22%3ESmooth%20table%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$4\\text{ m/s}^{2}$ and $24\\text{ N}$",
+        "$8\\text{ m/s}^{2}$ and $24\\text{ N}$",
+        "$4\\text{ m/s}^{2}$ and $48\\text{ N}$",
+        "$2\\text{ m/s}^{2}$ and $12\\text{ N}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Because the string passes around the movable pulley carrying block $B$, when $B$ descends by $y$, block $A$ moves horizontally by $x = 2y$, giving the acceleration constraint $a_A = 2a_B$.<br><b>Step 2:</b> Applying Newton's second law to block $A$ gives $T = m_A a_A = 3(2a_B) = 6a_B$, and for block $B$ (supported by two vertical segments of the string), $m_B g - 2T = m_B a_B \\implies 80 - 2T = 8a_B$.<br><b>Step 3:</b> Substituting $T = 6a_B$ into the second equation gives $80 - 12a_B = 8a_B \\implies 20a_B = 80 \\implies a_B = 4\\text{ m/s}^{2}$, and hence $T = 6(4) = 24\\text{ N}$."
+    },
+    {
+      "id": "Q27",
+      "type": "mcq",
+      "sourceChapter": "Moving Charges and Magnetism",
+      "topic": "Torque on Current-Carrying Coil",
+      "q": "A rectangular coil of $50$ turns and dimensions $20\\text{ cm} \\times 10\\text{ cm}$ carries a steady current of $4\\text{ A}$ in a uniform magnetic field of $0.5\\text{ T}$. If the plane of the coil makes an angle of $30^{\\circ}$ with the direction of the magnetic field, the magnitude of the torque acting on the coil is:",
+      "imgUrl": "",
+      "options": [
+        "$1.0\\text{ N}\\cdot\\text{m}$",
+        "$2.0\\text{ N}\\cdot\\text{m}$",
+        "$\\frac{\\sqrt{3}}{2}\\text{ N}\\cdot\\text{m}$",
+        "$\\sqrt{3}\\text{ N}\\cdot\\text{m}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> The area of the rectangular coil is $A = 0.20\\text{ m} \\times 0.10\\text{ m} = 0.02\\text{ m}^{2}$, so its magnetic dipole moment is $M = NIA = 50 \\times 4 \\times 0.02 = 4\\text{ A}\\cdot\\text{m}^{2}$.<br><b>Step 2:</b> Since the plane of the coil makes an angle of $30^{\\circ}$ with $\\vec{B}$, the angle between the area vector (normal to the plane) and $\\vec{B}$ is $\\theta = 90^{\\circ} - 30^{\\circ} = 60^{\\circ}$.<br><b>Step 3:</b> The magnitude of the torque is $\\tau = MB\\sin\\theta = 4 \\times 0.5 \\times \\sin 60^{\\circ} = 2 \\times \\frac{\\sqrt{3}}{2} = \\sqrt{3}\\text{ N}\\cdot\\text{m}$."
+    },
+    {
+      "id": "Q28",
+      "type": "mcq",
+      "sourceChapter": "Work, Energy, and Power",
+      "topic": "Elastic Collision in 2D",
+      "q": "A smooth billiard ball of mass $m$ moving with a speed of $10\\text{ m/s}$ collides elastically (obliquely) with an identical ball initially at rest. Immediately after the collision, the first ball is deflected at an angle of $37^{\\circ}$ from its original direction of motion. Taking $\\sin 37^{\\circ} = \\frac{3}{5}$ and $\\cos 37^{\\circ} = \\frac{4}{5}$, the speeds of the first ball and the second ball after the collision are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$6\\text{ m/s}$ and $8\\text{ m/s}$",
+        "$8\\text{ m/s}$ and $6\\text{ m/s}$",
+        "$5\\sqrt{2}\\text{ m/s}$ and $5\\sqrt{2}\\text{ m/s}$",
+        "$8\\text{ m/s}$ and $8\\text{ m/s}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> In a 2D oblique elastic collision between two identical masses where one is initially at rest, momentum conservation ($\\vec{u} = \\vec{v}_1 + \\vec{v}_2$) and kinetic energy conservation ($u^{2} = v_1^{2} + v_2^{2}$) imply that the final velocity vectors are mutually perpendicular ($\\vec{v}_1 \\perp \\vec{v}_2$).<br><b>Step 2:</b> Consequently, $\\vec{v}_1$, $\\vec{v}_2$, and $\\vec{u}$ form a right-angled triangle with hypotenuse $u = 10\\text{ m/s}$ and angle $\\theta_1 = 37^{\\circ}$ between $\\vec{v}_1$ and $\\vec{u}$.<br><b>Step 3:</b> Therefore, $v_1 = u\\cos 37^{\\circ} = 10 \\times \\frac{4}{5} = 8\\text{ m/s}$ and $v_2 = u\\sin 37^{\\circ} = 10 \\times \\frac{3}{5} = 6\\text{ m/s}$."
+    },
+    {
+      "id": "Q29",
+      "type": "mcq",
+      "sourceChapter": "Gravitation",
+      "topic": "Orbital Motion of Three-Body System",
+      "q": "Three identical particles, each of mass $m$, are located at the vertices of an equilateral triangle of side $a$ and revolve in the circumcircle of the triangle with constant speed $v$ solely under their mutual gravitational attraction, as shown in the figure. The speed $v$ of each particle is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20260%20220%22%20width%3D%22260%22%20height%3D%22220%22%3E%3Crect%20width%3D%22260%22%20height%3D%22220%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22115%22%20r%3D%2272%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.5%22%20stroke-dasharray%3D%225,4%22/%3E%3Cpolygon%20points%3D%22130,43%20192.4,151%2067.6,151%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22130%22%20y1%3D%2243%22%20x2%3D%22168%22%20y2%3D%2243%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22192.4%22%20y1%3D%22151%22%20x2%3D%22173.4%22%20y2%3D%22183.9%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%2267.6%22%20y1%3D%22151%22%20x2%3D%2248.6%22%20y2%3D%22118.1%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22%20marker-end%3D%22url(%23arr)%22/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22115%22%20r%3D%222.5%22%20fill%3D%22%23334155%22/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%2243%22%20r%3D%225.5%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22192.4%22%20cy%3D%22151%22%20r%3D%225.5%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%2267.6%22%20cy%3D%22151%22%20r%3D%225.5%22%20fill%3D%22%231d4ed8%22/%3E%3Ctext%20x%3D%22114%22%20y%3D%2236%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%231e3a8a%22%3Em%3C/text%3E%3Ctext%20x%3D%22203%22%20y%3D%22155%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%231e3a8a%22%3Em%3C/text%3E%3Ctext%20x%3D%2246%22%20y%3D%22159%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%231e3a8a%22%3Em%3C/text%3E%3Ctext%20x%3D%22154%22%20y%3D%2234%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3Ev%3C/text%3E%3Ctext%20x%3D%22186%22%20y%3D%22193%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3Ev%3C/text%3E%3Ctext%20x%3D%2236%22%20y%3D%22126%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3Ev%3C/text%3E%3Ctext%20x%3D%22130%22%20y%3D%22168%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23334155%22%3Ea%3C/text%3E%3Ctext%20x%3D%22136%22%20y%3D%22119%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EO%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$\\sqrt{\\frac{\\sqrt{3}Gm}{a}}$",
+        "$\\sqrt{\\frac{Gm}{\\sqrt{3}a}}$",
+        "$\\sqrt{\\frac{3Gm}{a}}$",
+        "$\\sqrt{\\frac{Gm}{a}}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> Each particle experiences two equal gravitational forces of magnitude $F = \\frac{Gm^{2}}{a^{2}}$ inclined at $60^{\\circ}$ to each other, giving a resultant centripetal force $F_{\\text{net}} = 2F\\cos 30^{\\circ} = \\frac{\\sqrt{3}Gm^{2}}{a^{2}}$ directed towards the centre $O$.<br><b>Step 2:</b> The radius of the circumcircle of an equilateral triangle of side $a$ is $R = \\frac{a}{\\sqrt{3}}$.<br><b>Step 3:</b> Equating the net gravitational force to the required centripetal force gives $\\frac{\\sqrt{3}Gm^{2}}{a^{2}} = \\frac{mv^{2}}{a/\\sqrt{3}} = \\frac{\\sqrt{3}mv^{2}}{a} \\implies v = \\sqrt{\\frac{Gm}{a}}$."
+    },
+    {
+      "id": "Q30",
+      "type": "mcq",
+      "sourceChapter": "Magnetism and Matter",
+      "topic": "Ferromagnetism and Superconductors",
+      "q": "Consider the following two statements:<br><b>Statement I:</b> Above the Curie temperature, the domain structure of a ferromagnetic material disintegrates and it behaves like a paramagnetic material.<br><b>Statement II:</b> For a superconductor exhibiting perfect diamagnetism (Meissner effect), the magnetic susceptibility is $\\chi = +1$ and the relative permeability is $\\mu_r = 0$.<br>In the light of the above statements, choose the correct option:",
+      "imgUrl": "",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct, but Statement II is incorrect",
+        "Statement I is incorrect, but Statement II is correct"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Heating a ferromagnetic material above its Curie temperature supplies enough thermal energy to destroy the alignment of magnetic domains, causing a phase transition to paramagnetic behaviour; thus Statement I is correct.<br><b>Step 2:</b> A superconductor expels all magnetic field lines from its interior ($B = 0$), which requires $\\mu_r = 0$.<br><b>Step 3:</b> Since $\\mu_r = 1 + \\chi$, having $\\mu_r = 0$ corresponds to $\\chi = -1$ (not $+1$), so Statement II is incorrect."
+    },
+    {
+      "id": "Q31",
+      "type": "mcq",
+      "sourceChapter": "Laws of Motion",
+      "topic": "Impulse-Momentum Theorem",
+      "q": "A particle of mass $2\\text{ kg}$ is initially moving along the $+x$-axis with a velocity of $5\\text{ m/s}$. A force $F$ acts on the particle along the $x$-axis and varies with time $t$ as shown in the figure. The velocity of the particle at $t = 8\\text{ s}$ is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20220%22%20width%3D%22360%22%20height%3D%22220%22%3E%3Crect%20width%3D%22360%22%20height%3D%22220%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23222222%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2255%22%20y1%3D%2255%22%20x2%3D%22115%22%20y2%3D%2255%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%22115%22%20y1%3D%2255%22%20x2%3D%22115%22%20y2%3D%2295%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%2255%22%20y1%3D%22175%22%20x2%3D%22235%22%20y2%3D%22175%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%22235%22%20y1%3D%2295%22%20x2%3D%22235%22%20y2%3D%22175%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%2255%22%20y1%3D%22205%22%20x2%3D%2255%22%20y2%3D%2218%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%2245%22%20y1%3D%2295%22%20x2%3D%22335%22%20y2%3D%2295%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpolyline%20points%3D%2255,95%20115,55%20175,95%20235,175%20295,95%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2295%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22115%22%20cy%3D%2255%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22175%22%20cy%3D%2295%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22235%22%20cy%3D%22175%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22295%22%20cy%3D%2295%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ctext%20x%3D%2264%22%20y%3D%2224%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EF%20(N)%3C/text%3E%3Ctext%20x%3D%22315%22%20y%3D%22114%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3Et%20(s)%3C/text%3E%3Ctext%20x%3D%2227%22%20y%3D%2259%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E%2B8%3C/text%3E%3Ctext%20x%3D%2240%22%20y%3D%22109%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E0%3C/text%3E%3Ctext%20x%3D%2222%22%20y%3D%22179%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E-16%3C/text%3E%3Ctext%20x%3D%22111%22%20y%3D%22111%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E2%3C/text%3E%3Ctext%20x%3D%22179%22%20y%3D%2288%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E4%3C/text%3E%3Ctext%20x%3D%22231%22%20y%3D%2288%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E6%3C/text%3E%3Ctext%20x%3D%22291%22%20y%3D%2288%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E8%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$3\\text{ m/s}$ along the $+x$-axis",
+        "$3\\text{ m/s}$ along the $-x$-axis",
+        "$8\\text{ m/s}$ along the $-x$-axis",
+        "$13\\text{ m/s}$ along the $+x$-axis"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> The net impulse $J$ imparted to the particle from $t = 0$ to $t = 8\\text{ s}$ equals the signed area under the $F$-$t$ graph: $A_1 = \\frac{1}{2}(4)(+8) = +16\\text{ N}\\cdot\\text{s}$ and $A_2 = \\frac{1}{2}(4)(-16) = -32\\text{ N}\\cdot\\text{s}$.<br><b>Step 2:</b> Thus, the net impulse is $J = A_1 + A_2 = 16 - 32 = -16\\text{ N}\\cdot\\text{s}$, while the initial momentum is $p_i = mu = 2 \\times (+5) = +10\\text{ kg}\\cdot\\text{m/s}$.<br><b>Step 3:</b> By the impulse-momentum theorem, $p_f = p_i + J = 10 - 16 = -6\\text{ kg}\\cdot\\text{m/s}$, so the final velocity is $v_f = \\frac{p_f}{m} = \\frac{-6}{2} = -3\\text{ m/s}$, i.e., $3\\text{ m/s}$ along the $-x$-axis."
+    },
+    {
+      "id": "Q32",
+      "type": "mcq",
+      "sourceChapter": "Moving Charges and Magnetism",
+      "topic": "Helical Motion in Uniform Magnetic Field",
+      "q": "A proton enters a uniform magnetic field of magnitude $B = 0.2\\text{ T}$ with a speed $v = 4 \\times 10^{5}\\text{ m/s}$ at an angle of $60^{\\circ}$ with the direction of the magnetic field. Taking the specific charge of a proton as $\\frac{e}{m} = 1.0 \\times 10^{8}\\text{ C/kg}$, the ratio of the pitch $p$ of the resulting helical path to its radius $R$, and the value of the pitch $p$, are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$\\frac{2\\pi}{\\sqrt{3}}$ and $2\\pi\\text{ cm}$",
+        "$2\\pi\\sqrt{3}$ and $2\\pi\\text{ cm}$",
+        "$\\frac{2\\pi}{\\sqrt{3}}$ and $2\\sqrt{3}\\pi\\text{ cm}$",
+        "$\\frac{\\pi}{\\sqrt{3}}$ and $\\pi\\text{ cm}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Resolving the velocity along and perpendicular to $\\vec{B}$ gives $v_\\parallel = v\\cos 60^{\\circ} = 2 \\times 10^{5}\\text{ m/s}$ and $v_\\perp = v\\sin 60^{\\circ} = 2\\sqrt{3} \\times 10^{5}\\text{ m/s}$.<br><b>Step 2:</b> Since the time period of revolution is $T = \\frac{2\\pi}{(e/m)B} = \\frac{2\\pi}{(1.0 \\times 10^{8})(0.2)} = \\pi \\times 10^{-7}\\text{ s}$, the pitch is $p = v_\\parallel T = (2 \\times 10^{5})(\\pi \\times 10^{-7}) = 2\\pi \\times 10^{-2}\\text{ m} = 2\\pi\\text{ cm}$.<br><b>Step 3:</b> The radius is $R = \\frac{v_\\perp}{(e/m)B} = \\frac{2\\sqrt{3} \\times 10^{5}}{2 \\times 10^{7}} = \\sqrt{3}\\text{ cm}$, so the required ratio is $\\frac{p}{R} = \\frac{2\\pi}{\\sqrt{3}}$."
+    },
+    {
+      "id": "Q33",
+      "type": "mcq",
+      "sourceChapter": "Work, Energy, and Power",
+      "topic": "Conservation of Mechanical Energy for a Chain",
+      "q": "A uniform flexible chain of length $L = 1.8\\text{ m}$ lies on a smooth horizontal table such that one-third of its length hangs vertically over the smooth edge of the table. If the chain is released from rest and $g = 10\\text{ m/s}^{2}$, its speed at the instant it completely leaves the table is:",
+      "imgUrl": "",
+      "options": [
+        "$2\\text{ m/s}$",
+        "$3\\sqrt{2}\\text{ m/s}$",
+        "$4\\text{ m/s}$",
+        "$6\\text{ m/s}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Taking the table surface as the zero reference for gravitational potential energy, initially one-third of the chain ($m_1 = \\frac{M}{3}$, length $0.6\\text{ m}$) hangs with its centre of mass at depth $0.3\\text{ m}$, giving $U_i = -\\left(\\frac{M}{3}\\right)(10)(0.3) = -M\\text{ J}$.<br><b>Step 2:</b> At the instant the chain completely leaves the table, the entire mass $M$ hangs vertically with its centre of mass at depth $\\frac{L}{2} = 0.9\\text{ m}$, giving $U_f = -M(10)(0.9) = -9M\\text{ J}$.<br><b>Step 3:</b> Equating the gain in kinetic energy to the loss in potential energy yields $\\frac{1}{2}Mv^{2} = U_i - U_f = (-M) - (-9M) = 8M \\implies v^{2} = 16 \\implies v = 4\\text{ m/s}$."
+    },
+    {
+      "id": "Q34",
+      "type": "mcq",
+      "sourceChapter": "Gravitation",
+      "topic": "Maximum Height of Vertically Projected Body",
+      "q": "A particle is projected vertically upwards from the surface of the Earth (radius $R$) with a velocity $v = \\frac{2}{3}v_e$, where $v_e$ is the escape velocity from the Earth's surface. Neglecting air resistance, the maximum height $h$ above the Earth's surface reached by the particle is:",
+      "imgUrl": "",
+      "options": [
+        "$\\frac{4}{9}R$",
+        "$\\frac{9}{5}R$",
+        "$\\frac{5}{4}R$",
+        "$\\frac{4}{5}R$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> Using $v_e^{2} = \\frac{2GM}{R}$, the initial kinetic energy of the particle at the Earth's surface is $K_i = \\frac{1}{2}m\\left(\\frac{4}{9}v_e^{2}\\right) = \\frac{4}{9}\\frac{GMm}{R}$, so its total initial mechanical energy is $E_i = \\frac{4}{9}\\frac{GMm}{R} - \\frac{GMm}{R} = -\\frac{5}{9}\\frac{GMm}{R}$.<br><b>Step 2:</b> At the maximum height $h$ above the surface, the velocity vanishes and the total mechanical energy is purely potential: $E_f = -\\frac{GMm}{R + h}$.<br><b>Step 3:</b> By conservation of mechanical energy, $-\\frac{5}{9}\\frac{GMm}{R} = -\\frac{GMm}{R + h} \\implies R + h = \\frac{9}{5}R \\implies h = \\frac{4}{5}R$."
+    },
+    {
+      "id": "Q35",
+      "type": "mcq",
+      "sourceChapter": "Magnetism and Matter",
+      "topic": "Cutting and Combining Bar Magnets",
+      "q": "A uniform thin bar magnet of magnetic dipole moment $M$ is first cut longitudinally (parallel to its magnetic axis) into two identical halves. One of these halves is then cut transversely (perpendicular to its magnetic axis) into two equal pieces, and these two smaller pieces are joined together at right angles with their south poles touching. The magnitude of the net magnetic dipole moment of this L-shaped combination is:",
+      "imgUrl": "",
+      "options": [
+        "$\\frac{M}{\\sqrt{2}}$",
+        "$\\frac{M}{2\\sqrt{2}}$",
+        "$\\frac{M}{4}$",
+        "$\\frac{M}{2}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Cutting the magnet longitudinally into two equal halves reduces the pole strength to $\\frac{m}{2}$ while keeping the length $L$ unchanged, so each half has magnetic dipole moment $\\frac{M}{2}$.<br><b>Step 2:</b> Cutting one half transversely into two equal pieces halves its length to $\\frac{L}{2}$ while keeping its pole strength $\\frac{m}{2}$ unchanged, giving each smaller piece a dipole moment $M' = \\frac{M}{4}$.<br><b>Step 3:</b> When the two smaller pieces are placed perpendicular to each other with their south poles touching, their dipole vectors are at $90^{\\circ}$, so $M_{\\text{net}} = \\sqrt{\\left(\\frac{M}{4}\\right)^{2} + \\left(\\frac{M}{4}\\right)^{2}} = \\frac{\\sqrt{2}M}{4} = \\frac{M}{2\\sqrt{2}}$."
+    },
+    {
+      "id": "Q36",
+      "type": "mcq",
+      "sourceChapter": "Laws of Motion",
+      "topic": "Atwood Machine in Accelerating Elevator",
+      "q": "Two blocks of masses $m_1 = 2\\text{ kg}$ and $m_2 = 4\\text{ kg}$ are connected by a light inextensible string passing over a smooth massless pulley fixed to the ceiling of an elevator. If the elevator accelerates vertically upwards at $a_0 = 2\\text{ m/s}^{2}$ and $g = 10\\text{ m/s}^{2}$, the tension in the string and the reaction force exerted by the ceiling on the pulley clamp are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$32\\text{ N}$ and $72\\text{ N}$",
+        "$24\\text{ N}$ and $48\\text{ N}$",
+        "$32\\text{ N}$ and $64\\text{ N}$",
+        "$28\\text{ N}$ and $56\\text{ N}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> In the accelerating elevator frame moving upwards at $a_0 = 2\\text{ m/s}^{2}$, the effective gravitational acceleration acting downwards is $g_{\\text{eff}} = g + a_0 = 10 + 2 = 12\\text{ m/s}^{2}$.<br><b>Step 2:</b> For an Atwood machine in this frame, the tension in the string is $T = \\frac{2m_1 m_2}{m_1 + m_2}g_{\\text{eff}} = \\frac{2(2)(4)}{2 + 4} \\times 12 = \\frac{16}{6} \\times 12 = 32\\text{ N}$.<br><b>Step 3:</b> Since the pulley is massless, balancing forces on the pulley gives the reaction force from the ceiling clamp as $R = 2T = 2 \\times 32 = 64\\text{ N}$."
+    },
+    {
+      "id": "Q37",
+      "type": "mcq",
+      "sourceChapter": "Moving Charges and Magnetism",
+      "topic": "Magnetic Force on Curved Current-Carrying Wire",
+      "q": "A rigid wire $PQRS$ carrying a steady current $I = 5\\text{ A}$ lies in the plane of the paper and consists of straight segments $PQ = 20\\text{ cm}$ and $RS = 20\\text{ cm}$ joined by a semicircular arc $QR$ of radius $R = 10\\text{ cm}$, as shown in the figure. A uniform magnetic field $B = 0.4\\text{ T}$ is directed perpendicularly into the plane of the paper. The magnitude and direction of the net magnetic force acting on the wire $PQRS$ are:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20190%22%20width%3D%22360%22%20height%3D%22190%22%3E%3Crect%20width%3D%22360%22%20height%3D%22190%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arrR%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Ccircle%20cx%3D%2245%22%20cy%3D%2236%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%2241%22%20y1%3D%2232%22%20x2%3D%2249%22%20y2%3D%2240%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%2249%22%20y1%3D%2232%22%20x2%3D%2241%22%20y2%3D%2240%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22125%22%20cy%3D%2236%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22121%22%20y1%3D%2232%22%20x2%3D%22129%22%20y2%3D%2240%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22129%22%20y1%3D%2232%22%20x2%3D%22121%22%20y2%3D%2240%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22205%22%20cy%3D%2236%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22201%22%20y1%3D%2232%22%20x2%3D%22209%22%20y2%3D%2240%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22209%22%20y1%3D%2232%22%20x2%3D%22201%22%20y2%3D%2240%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22315%22%20cy%3D%2236%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22311%22%20y1%3D%2232%22%20x2%3D%22319%22%20y2%3D%2240%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22319%22%20y1%3D%2232%22%20x2%3D%22311%22%20y2%3D%2240%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%2245%22%20cy%3D%2288%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%2241%22%20y1%3D%2284%22%20x2%3D%2249%22%20y2%3D%2292%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%2249%22%20y1%3D%2284%22%20x2%3D%2241%22%20y2%3D%2292%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22315%22%20cy%3D%2288%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22311%22%20y1%3D%2284%22%20x2%3D%22319%22%20y2%3D%2292%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22319%22%20y1%3D%2284%22%20x2%3D%22311%22%20y2%3D%2292%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%22168%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22166%22%20y1%3D%22164%22%20x2%3D%22174%22%20y2%3D%22172%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22174%22%20y1%3D%22164%22%20x2%3D%22166%22%20y2%3D%22172%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M%2035%20130%20L%20125%20130%20A%2045%2045%200%200%201%20215%20130%20L%20305%20130%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.8%22/%3E%3Cline%20x1%3D%22170%22%20y1%3D%22130%22%20x2%3D%22170%22%20y2%3D%2285%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.3%22%20stroke-dasharray%3D%224,3%22/%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%22130%22%20r%3D%222.5%22%20fill%3D%22%23475569%22/%3E%3Cline%20x1%3D%2265%22%20y1%3D%22130%22%20x2%3D%2292%22%20y2%3D%22130%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.4%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Cline%20x1%3D%22245%22%20y1%3D%22130%22%20x2%3D%22272%22%20y2%3D%22130%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.4%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%22130%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22125%22%20cy%3D%22130%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22215%22%20cy%3D%22130%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22305%22%20cy%3D%22130%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%22117%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EI%20%3D%205%20A%3C/text%3E%3Ctext%20x%3D%22170%22%20y%3D%2275%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3ER%20%3D%2010%20cm%3C/text%3E%3Ctext%20x%3D%2280%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E20%20cm%3C/text%3E%3Ctext%20x%3D%22260%22%20y%3D%22152%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E20%20cm%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22148%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EP%3C/text%3E%3Ctext%20x%3D%22120%22%20y%3D%22148%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EQ%3C/text%3E%3Ctext%20x%3D%22211%22%20y%3D%22148%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3ER%3C/text%3E%3Ctext%20x%3D%22303%22%20y%3D%22148%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3ES%3C/text%3E%3Ctext%20x%3D%22264%22%20y%3D%2241%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23475569%22%3EB%20%3D%200.4%20T%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$1.2\\text{ N}$, vertically upwards",
+        "$(0.8 + 0.2\\pi)\\text{ N}$, vertically upwards",
+        "$1.2\\text{ N}$, vertically downwards",
+        "$0.8\\text{ N}$, vertically upwards"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> In a uniform magnetic field $\\vec{B}$, the net magnetic force on any current-carrying wire depends only on the straight displacement vector $\\vec{L}_{\\text{eff}}$ joining the entry end $P$ to the exit end $S$: $\\vec{F} = I(\\vec{L}_{\\text{eff}} \\times \\vec{B})$.<br><b>Step 2:</b> Here the effective length from $P$ to $S$ is $L_{\\text{eff}} = PQ + 2R + RS = 20 + 20 + 20 = 60\\text{ cm} = 0.60\\text{ m}$ directed horizontally to the right.<br><b>Step 3:</b> The force magnitude is $F = IL_{\\text{eff}}B = 5 \\times 0.60 \\times 0.4 = 1.2\\text{ N}$, and by the right-hand rule ($\\hat{i} \\times (-\\hat{k}) = +\\hat{j}$), it is directed vertically upwards in the plane of the paper."
+    },
+    {
+      "id": "Q38",
+      "type": "mcq",
+      "sourceChapter": "Work, Energy, and Power",
+      "topic": "Ballistic Pendulum",
+      "q": "A bullet of mass $20\\text{ g}$ moving horizontally with speed $v_0$ strikes and gets embedded inside a wooden block of mass $980\\text{ g}$ suspended vertically from a light inextensible string of length $1.6\\text{ m}$. If the combined block-bullet system swings upwards and comes to instantaneous rest when the string makes an angle of $60^{\\circ}$ with the downward vertical, taking $g = 10\\text{ m/s}^{2}$, the initial speed $v_0$ of the bullet is:",
+      "imgUrl": "",
+      "options": [
+        "$20\\sqrt{2}\\text{ m/s}$",
+        "$100\\text{ m/s}$",
+        "$200\\sqrt{2}\\text{ m/s}$",
+        "$200\\text{ m/s}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> The vertical height risen by the combined block-bullet system is $h = L(1 - \\cos 60^{\\circ}) = 1.6\\left(1 - \\frac{1}{2}\\right) = 0.8\\text{ m}$.<br><b>Step 2:</b> Applying conservation of mechanical energy during the upward swing after impact gives the common speed just after collision as $V = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 0.8} = 4\\text{ m/s}$.<br><b>Step 3:</b> By conservation of linear momentum during the instantaneous completely inelastic impact, $mv_0 = (m + M)V \\implies v_0 = \\left(\\frac{20 + 980}{20}\\right)(4) = 50 \\times 4 = 200\\text{ m/s}$."
+    },
+    {
+      "id": "Q39",
+      "type": "mcq",
+      "sourceChapter": "Gravitation",
+      "topic": "Gravitational Field and Potential of Concentric Shells",
+      "q": "Two thin uniform concentric spherical shells of masses $M$ (radius $R$) and $2M$ (radius $2R$) are arranged as shown in the figure. At a point $P$ located at a distance $\\frac{3R}{2}$ from the common centre $O$, the magnitude of the net gravitational field $E_P$ and the net gravitational potential $V_P$ are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20280%20215%22%20width%3D%22280%22%20height%3D%22215%22%3E%3Crect%20width%3D%22280%22%20height%3D%22215%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23475569%22/%3E%3C/marker%3E%3C/defs%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22108%22%20r%3D%2276%22%20fill%3D%22%23f0fdfa%22%20fill-opacity%3D%220.6%22%20stroke%3D%22%230f766e%22%20stroke-width%3D%222.2%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22108%22%20r%3D%2238%22%20fill%3D%22%23dbeafe%22%20fill-opacity%3D%220.7%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.2%22/%3E%3Cline%20x1%3D%22140%22%20y1%3D%22108%22%20x2%3D%22114%22%20y2%3D%2282%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.4%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22140%22%20y1%3D%22108%22%20x2%3D%2288%22%20y2%3D%22160%22%20stroke%3D%22%230f766e%22%20stroke-width%3D%221.4%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22140%22%20y1%3D%22108%22%20x2%3D%22194%22%20y2%3D%22108%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%224,3%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22108%22%20r%3D%223%22%20fill%3D%22%23222222%22/%3E%3Ccircle%20cx%3D%22197%22%20cy%3D%22108%22%20r%3D%223.8%22%20fill%3D%22%23dc2626%22/%3E%3Ctext%20x%3D%22146%22%20y%3D%2299%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EO%3C/text%3E%3Ctext%20x%3D%22197%22%20y%3D%2297%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EP%3C/text%3E%3Ctext%20x%3D%22117%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%231d4ed8%22%3ER%3C/text%3E%3Ctext%20x%3D%22101%22%20y%3D%22134%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%230f766e%22%3E2R%3C/text%3E%3Ctext%20x%3D%22168%22%20y%3D%22123%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3E3R/2%3C/text%3E%3Ctext%20x%3D%22140%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231d4ed8%22%3EM%3C/text%3E%3Ctext%20x%3D%22140%22%20y%3D%2226%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%230f766e%22%3E2M%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$\\frac{4GM}{9R^{2}}$ and $-\\frac{5GM}{3R}$",
+        "$\\frac{4GM}{9R^{2}}$ and $-\\frac{2GM}{3R}$",
+        "$\\frac{4GM}{3R^{2}}$ and $-\\frac{2GM}{R}$",
+        "$\\frac{4GM}{9R^{2}}$ and $-\\frac{2GM}{R}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Point $P$ ($r = \\frac{3R}{2}$) lies outside the inner shell ($R$) and inside the outer shell ($2R$). Since the gravitational field inside a uniform spherical shell is zero, only the inner shell contributes: $E_P = \\frac{GM}{(3R/2)^{2}} = \\frac{4GM}{9R^{2}}$.<br><b>Step 2:</b> The gravitational potential inside a uniform spherical shell is constant and equal to its surface potential, so the outer shell contributes $V_2 = -\\frac{G(2M)}{2R} = -\\frac{GM}{R}$, while the inner shell contributes $V_1 = -\\frac{GM}{3R/2} = -\\frac{2GM}{3R}$.<br><b>Step 3:</b> Adding the two scalar potentials gives $V_P = V_1 + V_2 = -\\frac{2GM}{3R} - \\frac{GM}{R} = -\\frac{5GM}{3R}$."
+    },
+    {
+      "id": "Q40",
+      "type": "mcq",
+      "sourceChapter": "Magnetism and Matter",
+      "topic": "Bar Magnet as an Equivalent Solenoid",
+      "q": "A closely wound solenoid of $500$ turns and cross-sectional area $4 \\times 10^{-4}\\text{ m}^{2}$ carries a steady current of $5\\text{ A}$. Treating the solenoid as an equivalent short bar magnet, its magnetic dipole moment and the magnitude of its magnetic field on its axial line at a distance of $0.5\\text{ m}$ from its centre are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$1.0\\text{ A}\\cdot\\text{m}^{2}$ and $0.8\\ \\mu\\text{T}$",
+        "$2.0\\text{ A}\\cdot\\text{m}^{2}$ and $3.2\\ \\mu\\text{T}$",
+        "$1.0\\text{ A}\\cdot\\text{m}^{2}$ and $1.6\\ \\mu\\text{T}$",
+        "$0.5\\text{ A}\\cdot\\text{m}^{2}$ and $0.8\\ \\mu\\text{T}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> The equivalent magnetic dipole moment of the current-carrying solenoid is $M = NIA = 500 \\times 5 \\times (4 \\times 10^{-4}) = 1.0\\text{ A}\\cdot\\text{m}^{2}$.<br><b>Step 2:</b> At a far axial point ($r = 0.5\\text{ m}$), the magnetic field behaves like that of a short bar magnet: $B_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2M}{r^{3}}$.<br><b>Step 3:</b> Substituting $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ T}\\cdot\\text{m/A}$, $M = 1.0\\text{ A}\\cdot\\text{m}^{2}$, and $r^{3} = (0.5)^{3} = \\frac{1}{8}\\text{ m}^{3}$ gives $B_{\\text{axial}} = 10^{-7} \\times \\frac{2 \\times 1.0}{1/8} = 16 \\times 10^{-7}\\text{ T} = 1.6\\ \\mu\\text{T}$."
+    },
+    {
+      "id": "Q41",
+      "type": "mcq",
+      "sourceChapter": "Laws of Motion",
+      "topic": "Conical Pendulum",
+      "q": "A small bob of mass $m = 0.5\\text{ kg}$ is suspended from a fixed ceiling by a light inextensible string of length $L = 0.8\\text{ m}$ and revolves as a conical pendulum in a horizontal circle with constant angular speed $\\omega$, as shown in the figure. If the breaking tension of the string is $10\\text{ N}$ and $g = 10\\text{ m/s}^{2}$, the maximum possible angular speed $\\omega_{\\max}$ of the bob and the angle $\\theta$ made by the string with the vertical just before breaking are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20280%20220%22%20width%3D%22280%22%20height%3D%22220%22%3E%3Crect%20width%3D%22280%22%20height%3D%22220%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2285%22%20y1%3D%2224%22%20x2%3D%22195%22%20y2%3D%2224%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%2295%22%20y1%3D%2224%22%20x2%3D%22103%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22115%22%20y1%3D%2224%22%20x2%3D%22123%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22135%22%20y1%3D%2224%22%20x2%3D%22143%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22155%22%20y1%3D%2224%22%20x2%3D%22163%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22175%22%20y1%3D%2224%22%20x2%3D%22183%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22140%22%20y1%3D%2224%22%20x2%3D%22140%22%20y2%3D%22172%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%224,3%22/%3E%3Cellipse%20cx%3D%22140%22%20cy%3D%22165%22%20rx%3D%2278%22%20ry%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.6%22%20stroke-dasharray%3D%225,4%22/%3E%3Cline%20x1%3D%22140%22%20y1%3D%22165%22%20x2%3D%22218%22%20y2%3D%22165%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.3%22%20stroke-dasharray%3D%223,3%22/%3E%3Cline%20x1%3D%22140%22%20y1%3D%2224%22%20x2%3D%22218%22%20y2%3D%22165%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.2%22/%3E%3Cpath%20d%3D%22M%20140%2058%20A%2034%2034%200%200%200%20156.5%2053.8%22%20fill%3D%22none%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M%20118%20186%20A%2078%2022%200%200%200%20162%20186%22%20fill%3D%22none%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23arr)%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%2224%22%20r%3D%223%22%20fill%3D%22%23334155%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22165%22%20r%3D%222.5%22%20fill%3D%22%23475569%22/%3E%3Ccircle%20cx%3D%22218%22%20cy%3D%22165%22%20r%3D%227%22%20fill%3D%22%23dc2626%22/%3E%3Ctext%20x%3D%22148%22%20y%3D%2274%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3E%CE%B8%3C/text%3E%3Ctext%20x%3D%22187%22%20y%3D%2290%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%231d4ed8%22%3EL%3C/text%3E%3Ctext%20x%3D%22177%22%20y%3D%22159%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-style%3D%22italic%22%20font-weight%3D%22bold%22%20fill%3D%22%23475569%22%3Er%3C/text%3E%3Ctext%20x%3D%22232%22%20y%3D%22170%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3Em%3C/text%3E%3Ctext%20x%3D%22140%22%20y%3D%22206%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3E%CF%89%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$5\\text{ rad/s}$ and $30^{\\circ}$",
+        "$5\\text{ rad/s}$ and $60^{\\circ}$",
+        "$2.5\\text{ rad/s}$ and $60^{\\circ}$",
+        "$5\\sqrt{2}\\text{ rad/s}$ and $45^{\\circ}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> For a conical pendulum revolving in a horizontal circle of radius $r = L\\sin\\theta$, the horizontal component of tension provides the centripetal force: $T\\sin\\theta = m\\omega^{2}(L\\sin\\theta) \\implies T = m\\omega^{2}L$.<br><b>Step 2:</b> Substituting $T_{\\max} = 10\\text{ N}$, $m = 0.5\\text{ kg}$, and $L = 0.8\\text{ m}$ gives $10 = (0.5)\\omega_{\\max}^{2}(0.8) = 0.4\\omega_{\\max}^{2} \\implies \\omega_{\\max}^{2} = 25 \\implies \\omega_{\\max} = 5\\text{ rad/s}$.<br><b>Step 3:</b> From vertical equilibrium at the instant of breaking, $T_{\\max}\\cos\\theta = mg \\implies 10\\cos\\theta = 0.5 \\times 10 = 5 \\implies \\cos\\theta = \\frac{1}{2} \\implies \\theta = 60^{\\circ}$."
+    },
+    {
+      "id": "Q42",
+      "type": "mcq",
+      "sourceChapter": "Work, Energy, and Power",
+      "topic": "Vertical Spring-Block System",
+      "q": "A block of mass $2\\text{ kg}$ is dropped from rest from a height of $0.4\\text{ m}$ directly above the free upper end of a massless vertical spring of force constant $k = 600\\text{ N/m}$ fixed to a horizontal floor. Taking $g = 10\\text{ m/s}^{2}$, the maximum compression produced in the spring and the magnitude of the acceleration of the block at its lowest point are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$20\\text{ cm}$ and $60\\text{ m/s}^{2}$",
+        "$10\\text{ cm}$ and $20\\text{ m/s}^{2}$",
+        "$20\\text{ cm}$ and $50\\text{ m/s}^{2}$",
+        "$25\\text{ cm}$ and $65\\text{ m/s}^{2}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Let $x$ be the maximum compression of the spring; the block descends a total vertical distance $(h + x)$, so conservation of mechanical energy gives $mg(h + x) = \\frac{1}{2}kx^{2}$.<br><b>Step 2:</b> Substituting $m = 2\\text{ kg}$, $g = 10\\text{ m/s}^{2}$, $h = 0.4\\text{ m}$, and $k = 600\\text{ N/m}$ gives $20(0.4 + x) = 300x^{2} \\implies 75x^{2} - 5x - 2 = 0 \\implies (5x - 1)(15x + 2) = 0$, yielding $x = 0.2\\text{ m} = 20\\text{ cm}$.<br><b>Step 3:</b> At the lowest point, the upward spring force is $kx = 600(0.2) = 120\\text{ N}$ while weight is $mg = 20\\text{ N}$ downwards, so the magnitude of acceleration is $a = \\frac{kx - mg}{m} = \\frac{120 - 20}{2} = 50\\text{ m/s}^{2}$ upwards."
+    },
+    {
+      "id": "Q43",
+      "type": "mcq",
+      "sourceChapter": "Gravitation",
+      "topic": "Gravitational Field of Sphere with Cavity",
+      "q": "A uniform solid sphere of radius $R$ and original mass $M$ has a spherical cavity of radius $\\frac{R}{2}$ hollowed out such that the cavity passes through the centre $O$ and touches the outer surface of the sphere, as shown in the figure. The magnitude of the net gravitational field at point $P$ located at a distance $2R$ from $O$ on the line joining the centres (on the cavity side) is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20340%20205%22%20width%3D%22340%22%20height%3D%22205%22%3E%3Crect%20width%3D%22340%22%20height%3D%22205%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23475569%22/%3E%3C/marker%3E%3Cmarker%20id%3D%22arrB%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%231d4ed8%22/%3E%3C/marker%3E%3C/defs%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%2292%22%20r%3D%2266%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.2%22/%3E%3Ccircle%20cx%3D%22153%22%20cy%3D%2292%22%20r%3D%2233%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%2235%22%20y1%3D%2292%22%20x2%3D%22295%22%20y2%3D%2292%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.3%22%20stroke-dasharray%3D%224,3%22/%3E%3Cline%20x1%3D%22120%22%20y1%3D%2292%22%20x2%3D%2274%22%20y2%3D%2246%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.5%22%20marker-end%3D%22url(%23arrB)%22/%3E%3Cline%20x1%3D%22153%22%20y1%3D%2292%22%20x2%3D%22153%22%20y2%3D%2261%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.4%22%20marker-end%3D%22url(%23arrB)%22/%3E%3Cline%20x1%3D%22120%22%20y1%3D%2295%22%20x2%3D%22120%22%20y2%3D%22192%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,3%22/%3E%3Cline%20x1%3D%22252%22%20y1%3D%2296%22%20x2%3D%22252%22%20y2%3D%22192%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,3%22/%3E%3Cline%20x1%3D%22124%22%20y1%3D%22184%22%20x2%3D%22248%22%20y2%3D%22184%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.4%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%2292%22%20r%3D%223%22%20fill%3D%22%23222222%22/%3E%3Ccircle%20cx%3D%22153%22%20cy%3D%2292%22%20r%3D%222.5%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22252%22%20cy%3D%2292%22%20r%3D%224%22%20fill%3D%22%23dc2626%22/%3E%3Ctext%20x%3D%22106%22%20y%3D%2288%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EO%3C/text%3E%3Ctext%20x%3D%22252%22%20y%3D%2281%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EP%3C/text%3E%3Ctext%20x%3D%2284%22%20y%3D%2274%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%231d4ed8%22%3ER%3C/text%3E%3Ctext%20x%3D%22158%22%20y%3D%2280%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%231d4ed8%22%3ER/2%3C/text%3E%3Ctext%20x%3D%22153%22%20y%3D%22111%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23475569%22%3ECavity%3C/text%3E%3Ctext%20x%3D%22186%22%20y%3D%22177%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E2R%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$\\frac{7GM}{36R^{2}}$",
+        "$\\frac{11GM}{36R^{2}}$",
+        "$\\frac{7GM}{18R^{2}}$",
+        "$\\frac{5GM}{18R^{2}}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> By superposition, the gravitational field of the sphere with the cavity equals the field of the complete solid sphere of mass $M$ minus the field of the removed smaller sphere of radius $\\frac{R}{2}$ and mass $M' = M\\left(\\frac{R/2}{R}\\right)^{3} = \\frac{M}{8}$.<br><b>Step 2:</b> At point $P$, the distance from the centre $O$ of the full sphere is $2R$ (giving $E_1 = \\frac{GM}{(2R)^{2}} = \\frac{GM}{4R^{2}}$), while the distance from the centre of the cavity is $2R - \\frac{R}{2} = \\frac{3R}{2}$ (giving $E_2 = \\frac{G(M/8)}{(3R/2)^{2}} = \\frac{GM}{18R^{2}}$).<br><b>Step 3:</b> Subtracting the cavity contribution yields $E_{\\text{net}} = E_1 - E_2 = \\frac{GM}{R^{2}}\\left(\\frac{1}{4} - \\frac{1}{18}\\right) = \\frac{7GM}{36R^{2}}$."
+    },
+    {
+      "id": "Q44",
+      "type": "mcq",
+      "sourceChapter": "Moving Charges and Magnetism",
+      "topic": "Motion in Crossed Electric and Magnetic Fields",
+      "q": "A positively charged particle of specific charge $\\frac{q}{m} = 5 \\times 10^{7}\\text{ C/kg}$ enters along the $+x$-axis into a region containing a uniform electric field $\\vec{E} = 4 \\times 10^{4}\\hat{j}\\text{ V/m}$ and a uniform magnetic field $\\vec{B} = 0.2\\hat{k}\\text{ T}$, and passes straight through undeflected. If the electric field is suddenly switched off while the magnetic field remains unchanged, the speed of the particle and the radius of the circular path subsequently traced by it are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$2 \\times 10^{5}\\text{ m/s}$ and $4\\text{ cm}$",
+        "$8 \\times 10^{3}\\text{ m/s}$ and $2\\text{ cm}$",
+        "$2 \\times 10^{5}\\text{ m/s}$ and $1\\text{ cm}$",
+        "$2 \\times 10^{5}\\text{ m/s}$ and $2\\text{ cm}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> For the particle moving along $+\\hat{i}$ to pass undeflected, the net Lorentz force $\\vec{F} = q(\\vec{E} + \\vec{v} \\times \\vec{B}) = q(E - vB)\\hat{j}$ must be zero, giving $v = \\frac{E}{B}$.<br><b>Step 2:</b> Substituting $E = 4 \\times 10^{4}\\text{ V/m}$ and $B = 0.2\\text{ T}$ yields $v = \\frac{4 \\times 10^{4}}{0.2} = 2 \\times 10^{5}\\text{ m/s}$.<br><b>Step 3:</b> When $\\vec{E}$ is switched off, the particle moves in a circle of radius $r = \\frac{mv}{qB} = \\frac{v}{(q/m)B} = \\frac{2 \\times 10^{5}}{(5 \\times 10^{7})(0.2)} = 2 \\times 10^{-2}\\text{ m} = 2\\text{ cm}$."
+    },
+    {
+      "id": "Q45",
+      "type": "mcq",
+      "sourceChapter": "Magnetism and Matter",
+      "topic": "Magnetic Properties of Materials",
+      "q": "The figure shows the modification of uniform external magnetic field lines when two spheres made of materials $X$ and $Y$ are placed separately in the field. Which of the following statements is INCORRECT regarding materials $X$ and $Y$?",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20185%22%20width%3D%22360%22%20height%3D%22185%22%3E%3Crect%20width%3D%22360%22%20height%3D%22185%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23475569%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%22180%22%20y1%3D%2215%22%20x2%3D%22180%22%20y2%3D%22170%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%221.4%22%20stroke-dasharray%3D%224,4%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2290%22%20r%3D%2228%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22270%22%20cy%3D%2290%22%20r%3D%2228%22%20fill%3D%22%23fef3c7%22%20stroke%3D%22%23d97706%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M%2016%2044%20C%2055%2044,%2065%2034,%2090%2034%20C%20115%2034,%20125%2044,%20164%2044%22%20fill%3D%22none%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpath%20d%3D%22M%2016%2074%20C%2052%2074,%2060%2054,%2090%2054%20C%20120%2054,%20128%2074,%20164%2074%22%20fill%3D%22none%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpath%20d%3D%22M%2016%20106%20C%2052%20106,%2060%20126,%2090%20126%20C%20120%20126,%20128%20106,%20164%20106%22%20fill%3D%22none%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpath%20d%3D%22M%2016%20136%20C%2055%20136,%2065%20146,%2090%20146%20C%20115%20146,%20125%20136,%20164%20136%22%20fill%3D%22none%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpath%20d%3D%22M%20196%2044%20C%20232%2044,%20240%2068,%20270%2068%20C%20300%2068,%20308%2044,%20344%2044%22%20fill%3D%22none%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpath%20d%3D%22M%20196%2074%20C%20232%2074,%20242%2082,%20270%2082%20C%20298%2082,%20308%2074,%20344%2074%22%20fill%3D%22none%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpath%20d%3D%22M%20196%20106%20C%20232%20106,%20242%2098,%20270%2098%20C%20298%2098,%20308%20106,%20344%20106%22%20fill%3D%22none%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpath%20d%3D%22M%20196%20136%20C%20232%20136,%20240%20112,%20270%20112%20C%20300%20112,%20308%20136,%20344%20136%22%20fill%3D%22none%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.6%22%20marker-end%3D%22url(%23arr)%22/%3E%3Ctext%20x%3D%2290%22%20y%3D%2295%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3EX%3C/text%3E%3Ctext%20x%3D%22270%22%20y%3D%2295%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%2392400e%22%3EY%3C/text%3E%3Ctext%20x%3D%2290%22%20y%3D%22172%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EMaterial%20X%3C/text%3E%3Ctext%20x%3D%22270%22%20y%3D%22172%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EMaterial%20Y%3C/text%3E%3C/svg%3E",
+      "options": [
+        "Material $X$ has negative magnetic susceptibility ($\\chi_X < 0$) and could be bismuth or copper",
+        "In a non-uniform magnetic field, a specimen of material $X$ tends to move from the stronger to the weaker region of the field",
+        "Increasing the temperature of material $X$ significantly decreases the magnitude of its magnetic susceptibility $|\\chi_X|$",
+        "Material $Y$ has relative permeability $\\mu_r > 1$ and tends to move from the weaker to the stronger region of a non-uniform magnetic field"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Because magnetic field lines are expelled from sphere $X$, material $X$ is diamagnetic ($\\chi_X < 0$, $\\mu_r < 1$, e.g., bismuth or copper), and it moves from stronger to weaker regions of a non-uniform magnetic field.<br><b>Step 2:</b> Because magnetic field lines are concentrated inside sphere $Y$, material $Y$ is paramagnetic or ferromagnetic ($\\chi_Y > 0$, $\\mu_r > 1$), so it moves from weaker to stronger regions of a non-uniform magnetic field.<br><b>Step 3:</b> The magnetic susceptibility of a diamagnetic material is independent of temperature, so the statement that increasing temperature significantly decreases $|\\chi_X|$ is incorrect."
+    }
   ]
 }
