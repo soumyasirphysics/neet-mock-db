@@ -1442,5 +1442,727 @@
       "correct": 2,
       "sol": "<b>Step 1:</b> Because magnetic field lines are expelled from sphere $X$, material $X$ is diamagnetic ($\\chi_X < 0$, $\\mu_r < 1$, e.g., bismuth or copper), and it moves from stronger to weaker regions of a non-uniform magnetic field.<br><b>Step 2:</b> Because magnetic field lines are concentrated inside sphere $Y$, material $Y$ is paramagnetic or ferromagnetic ($\\chi_Y > 0$, $\\mu_r > 1$), so it moves from weaker to stronger regions of a non-uniform magnetic field.<br><b>Step 3:</b> The magnetic susceptibility of a diamagnetic material is independent of temperature, so the statement that increasing temperature significantly decreases $|\\chi_X|$ is incorrect."
     }
+  ],
+  "NEET_MOCK_2026_03": [
+    {
+      "id": "Q1",
+      "type": "mcq",
+      "sourceChapter": "System of Particles and Rotational Motion",
+      "topic": "Moment of Inertia",
+      "q": "A uniform circular disc of initial mass $M$ and radius $R$ has a circular hole of radius $\\frac{R}{2}$ cut out from it such that the rim of the hole passes through the centre $O$ of the disc and touches its outer edge, as shown in the figure. The moment of inertia of the remaining portion about an axis passing through $O$ and perpendicular to the plane of the disc is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20260%20200%22%20width%3D%22260%22%20height%3D%22200%22%3E%3Crect%20width%3D%22260%22%20height%3D%22200%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%231d4ed8%22/%3E%3C/marker%3E%3C/defs%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22100%22%20r%3D%2270%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.2%22/%3E%3Ccircle%20cx%3D%22165%22%20cy%3D%22100%22%20r%3D%2235%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%2248%22%20y1%3D%22100%22%20x2%3D%22212%22%20y2%3D%22100%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.3%22%20stroke-dasharray%3D%224,3%22/%3E%3Cline%20x1%3D%22130%22%20y1%3D%22100%22%20x2%3D%2282%22%20y2%3D%2252%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.5%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22165%22%20y1%3D%22100%22%20x2%3D%22165%22%20y2%3D%2267%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.4%22%20marker-end%3D%22url(%23arr)%22/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22100%22%20r%3D%226%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.5%22/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22100%22%20r%3D%222.2%22%20fill%3D%22%23dc2626%22/%3E%3Ccircle%20cx%3D%22165%22%20cy%3D%22100%22%20r%3D%222.5%22%20fill%3D%22%231d4ed8%22/%3E%3Ctext%20x%3D%22114%22%20y%3D%22117%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EO%3C/text%3E%3Ctext%20x%3D%2290%22%20y%3D%2282%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%231d4ed8%22%3ER%3C/text%3E%3Ctext%20x%3D%22170%22%20y%3D%2286%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%231d4ed8%22%3ER/2%3C/text%3E%3Ctext%20x%3D%22165%22%20y%3D%22118%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23475569%22%3EHole%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$\\frac{15}{32}MR^{2}$",
+        "$\\frac{13}{32}MR^{2}$",
+        "$\\frac{11}{32}MR^{2}$",
+        "$\\frac{7}{16}MR^{2}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> The moment of inertia of the complete uniform disc about $O$ is $I_{\\text{full}} = \\frac{1}{2}MR^{2}$. Since mass is proportional to area, the removed disc of radius $r = \\frac{R}{2}$ has mass $m = M\\left(\\frac{R/2}{R}\\right)^{2} = \\frac{M}{4}$.<br><b>Step 2:</b> By the parallel axis theorem, the moment of inertia of the removed portion about $O$ (at distance $d = \\frac{R}{2}$ from its own centre) is $I_{\\text{hole}} = \\frac{1}{2}mr^{2} + md^{2} = \\frac{3}{2}\\left(\\frac{M}{4}\\right)\\left(\\frac{R}{2}\\right)^{2} = \\frac{3}{32}MR^{2}$.<br><b>Step 3:</b> Subtracting the hole's contribution yields $I_{\\text{rem}} = \\frac{1}{2}MR^{2} - \\frac{3}{32}MR^{2} = \\frac{13}{32}MR^{2}$."
+    },
+    {
+      "id": "Q2",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Induction",
+      "topic": "Motional EMF",
+      "q": "A conducting rod $PQ$ of length $L = 0.5\\text{ m}$ and negligible resistance slides smoothly at a constant speed $v = 4\\text{ m/s}$ to the right on two parallel horizontal conducting rails connected to resistors $R_1 = 6\\ \\Omega$ and $R_2 = 3\\ \\Omega$ at the ends, as shown in the figure. A uniform magnetic field $B = 0.6\\text{ T}$ acts perpendicularly into the plane of the rails. The external horizontal force required to keep the rod moving at this constant velocity is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20195%22%20width%3D%22360%22%20height%3D%22195%22%3E%3Crect%20width%3D%22360%22%20height%3D%22195%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2272%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%2296%22%20y1%3D%2268%22%20x2%3D%22104%22%20y2%3D%2276%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22104%22%20y1%3D%2268%22%20x2%3D%2296%22%20y2%3D%2276%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22126%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%2296%22%20y1%3D%22122%22%20x2%3D%22104%22%20y2%3D%22130%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22104%22%20y1%3D%22122%22%20x2%3D%2296%22%20y2%3D%22130%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22258%22%20cy%3D%2272%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22254%22%20y1%3D%2268%22%20x2%3D%22262%22%20y2%3D%2276%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22262%22%20y1%3D%2268%22%20x2%3D%22254%22%20y2%3D%2276%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22258%22%20cy%3D%22126%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22254%22%20y1%3D%22122%22%20x2%3D%22262%22%20y2%3D%22130%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22262%22%20y1%3D%22122%22%20x2%3D%22254%22%20y2%3D%22130%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22238%22%20cy%3D%2224%22%20r%3D%225.5%22%20fill%3D%22none%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22234.5%22%20y1%3D%2220.5%22%20x2%3D%22241.5%22%20y2%3D%2227.5%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22241.5%22%20y1%3D%2220.5%22%20x2%3D%22234.5%22%20y2%3D%2227.5%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.2%22/%3E%3Crect%20x%3D%2255%22%20y%3D%2245%22%20width%3D%22250%22%20height%3D%22105%22%20fill%3D%22none%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2248%22%20y%3D%2275%22%20width%3D%2214%22%20height%3D%2245%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Crect%20x%3D%22298%22%20y%3D%2275%22%20width%3D%2214%22%20height%3D%2245%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%22180%22%20y1%3D%2238%22%20x2%3D%22180%22%20y2%3D%22157%22%20stroke%3D%22%230f766e%22%20stroke-width%3D%224.5%22/%3E%3Cline%20x1%3D%22183%22%20y1%3D%2298%22%20x2%3D%22238%22%20y2%3D%2298%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.4%22%20marker-end%3D%22url(%23arr)%22/%3E%3Ctext%20x%3D%2216%22%20y%3D%22102%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3E6%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22318%22%20y%3D%22102%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3E3%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22180%22%20y%3D%2231%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%230f766e%22%3EP%3C/text%3E%3Ctext%20x%3D%22180%22%20y%3D%22174%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%230f766e%22%3EQ%3C/text%3E%3Ctext%20x%3D%22212%22%20y%3D%2290%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3Ev%20%3D%204%20m/s%3C/text%3E%3Ctext%20x%3D%22146%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EL%20%3D%200.5%20m%3C/text%3E%3Ctext%20x%3D%22250%22%20y%3D%2229%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23475569%22%3EB%20%3D%200.6%20T%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$0.04\\text{ N}$",
+        "$0.09\\text{ N}$",
+        "$0.18\\text{ N}$",
+        "$0.36\\text{ N}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> The motional emf induced across the moving rod is $\\varepsilon = BvL = 0.6 \\times 4 \\times 0.5 = 1.2\\text{ V}$.<br><b>Step 2:</b> The rod acts as a voltage source connected in parallel across $R_1 = 6\\ \\Omega$ and $R_2 = 3\\ \\Omega$, so $R_{\\text{eq}} = \\frac{6 \\times 3}{6 + 3} = 2\\ \\Omega$ and the total current through the rod is $I = \\frac{\\varepsilon}{R_{\\text{eq}}} = \\frac{1.2}{2} = 0.6\\text{ A}$.<br><b>Step 3:</b> To maintain constant velocity against the opposing magnetic force, the external force required is $F_{\\text{ext}} = ILB = 0.6 \\times 0.5 \\times 0.6 = 0.18\\text{ N}$."
+    },
+    {
+      "id": "Q3",
+      "type": "mcq",
+      "sourceChapter": "Mechanical Properties of Solids",
+      "topic": "Young's Modulus and Elastic Energy Density",
+      "q": "Two uniform cylindrical wires $A$ and $B$ are joined end-to-end in series and stretched by a tensile force $F$. Wire $A$ has length $L$, radius $r$, and Young's modulus $Y$, while wire $B$ has length $2L$, radius $2r$, and Young's modulus $2Y$. The ratio of the elongation of wire $A$ to that of wire $B$ ($\\Delta l_A : \\Delta l_B$) and the ratio of elastic potential energy stored per unit volume in wire $A$ to that in wire $B$ ($u_A : u_B$) are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$4:1$ and $32:1$",
+        "$4:1$ and $4:1$",
+        "$2:1$ and $16:1$",
+        "$4:1$ and $16:1$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Since the wires are in series, both experience the same tensile force $F$, while their cross-sectional areas satisfy $A_B = \\pi(2r)^{2} = 4A_A$.<br><b>Step 2:</b> Using $\\Delta l = \\frac{Fl}{AY}$, the ratio of elongations is $\\frac{\\Delta l_A}{\\Delta l_B} = \\frac{L}{2L} \\cdot \\frac{4A_A}{A_A} \\cdot \\frac{2Y}{Y} = 4:1$.<br><b>Step 3:</b> The elastic energy density is $u = \\frac{\\sigma^{2}}{2Y} = \\frac{F^{2}}{2A^{2}Y}$, so $\\frac{u_A}{u_B} = \\left(\\frac{A_B}{A_A}\\right)^{2}\\left(\\frac{Y_B}{Y_A}\\right) = (4)^{2}(2) = 32:1$."
+    },
+    {
+      "id": "Q4",
+      "type": "mcq",
+      "sourceChapter": "Alternating Current",
+      "topic": "Series LCR Circuit",
+      "q": "A series $LCR$ circuit is connected across a $250\\text{ V}$ (rms) AC supply. Ideal AC voltmeters connected across the inductor and the capacitor read $V_L = 300\\text{ V}$ and $V_C = 100\\text{ V}$, respectively. If the resistance of the resistor in the circuit is $R = 30\\ \\Omega$, the rms current in the circuit and the average power dissipated in the circuit are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$5\\text{ A}$ and $1250\\text{ W}$",
+        "$5\\text{ A}$ and $750\\text{ W}$",
+        "$8.33\\text{ A}$ and $750\\text{ W}$",
+        "$3\\text{ A}$ and $450\\text{ W}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> For a series $LCR$ circuit, the supply rms voltage satisfies $V^{2} = V_R^{2} + (V_L - V_C)^{2}$, so $V_R = \\sqrt{250^{2} - (300 - 100)^{2}} = \\sqrt{62500 - 40000} = 150\\text{ V}$.<br><b>Step 2:</b> The rms current flowing through the circuit is $I_{\\text{rms}} = \\frac{V_R}{R} = \\frac{150}{30} = 5\\text{ A}$.<br><b>Step 3:</b> Since power is dissipated solely in the resistor, the average power is $P_{\\text{avg}} = V_R I_{\\text{rms}} = 150 \\times 5 = 750\\text{ W}$."
+    },
+    {
+      "id": "Q5",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Waves",
+      "topic": "Transverse Nature of EM Waves",
+      "q": "The electric field of a plane electromagnetic wave propagating in vacuum is given by $\\vec{E} = 60\\sin\\left(3\\pi \\times 10^{6}x + 9\\pi \\times 10^{14}t\\right)\\hat{j}\\text{ V/m}$, where $x$ is in metres and $t$ is in seconds. The corresponding magnetic field vector $\\vec{B}$ of the wave is:",
+      "imgUrl": "",
+      "options": [
+        "$+2 \\times 10^{-7}\\sin\\left(3\\pi \\times 10^{6}x + 9\\pi \\times 10^{14}t\\right)\\hat{k}\\text{ T}$",
+        "$-2 \\times 10^{-7}\\sin\\left(3\\pi \\times 10^{6}x + 9\\pi \\times 10^{14}t\\right)\\hat{i}\\text{ T}$",
+        "$-2 \\times 10^{-7}\\sin\\left(3\\pi \\times 10^{6}x + 9\\pi \\times 10^{14}t\\right)\\hat{k}\\text{ T}$",
+        "$+2 \\times 10^{-7}\\cos\\left(3\\pi \\times 10^{6}x + 9\\pi \\times 10^{14}t\\right)\\hat{k}\\text{ T}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> From the phase term $(kx + \\omega t)$, the wave propagates along the negative $x$-axis ($\\hat{c} = -\\hat{i}$) with speed $c = \\frac{\\omega}{k} = \\frac{9\\pi \\times 10^{14}}{3\\pi \\times 10^{6}} = 3 \\times 10^{8}\\text{ m/s}$.<br><b>Step 2:</b> The magnetic field amplitude is $B_0 = \\frac{E_0}{c} = \\frac{60}{3 \\times 10^{8}} = 2 \\times 10^{-7}\\text{ T}$, and $\\vec{B}$ oscillates in phase with $\\vec{E}$.<br><b>Step 3:</b> Using $\\hat{E} \\times \\hat{B} = \\hat{c}$ with $\\hat{E} = +\\hat{j}$ and $\\hat{c} = -\\hat{i}$ requires $\\hat{B} = -\\hat{k}$ (since $\\hat{j} \\times (-\\hat{k}) = -\\hat{i}$), yielding $\\vec{B} = -2 \\times 10^{-7}\\sin\\left(3\\pi \\times 10^{6}x + 9\\pi \\times 10^{14}t\\right)\\hat{k}\\text{ T}$."
+    },
+    {
+      "id": "Q6",
+      "type": "mcq",
+      "sourceChapter": "System of Particles and Rotational Motion",
+      "topic": "Conservation of Angular Momentum",
+      "q": "A uniform horizontal circular disc of mass $4\\text{ kg}$ and radius $0.5\\text{ m}$ rotates freely about a frictionless vertical axis through its centre with an angular speed of $12\\text{ rad/s}$. A thin uniform ring of mass $2\\text{ kg}$ and radius $0.5\\text{ m}$ is gently placed coaxially onto the rotating disc. Once slipping stops, the final common angular speed of the system and the loss in rotational kinetic energy are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$8\\text{ rad/s}$ and $12\\text{ J}$",
+        "$6\\text{ rad/s}$ and $36\\text{ J}$",
+        "$8\\text{ rad/s}$ and $24\\text{ J}$",
+        "$6\\text{ rad/s}$ and $18\\text{ J}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> The moments of inertia about the central axis are $I_{\\text{disc}} = \\frac{1}{2}MR^{2} = \\frac{1}{2}(4)(0.5)^{2} = 0.5\\text{ kg}\\cdot\\text{m}^{2}$ and $I_{\\text{ring}} = mR^{2} = 2(0.5)^{2} = 0.5\\text{ kg}\\cdot\\text{m}^{2}$.<br><b>Step 2:</b> With zero external torque, angular momentum is conserved: $I_{\\text{disc}}\\omega_0 = (I_{\\text{disc}} + I_{\\text{ring}})\\omega_f \\implies 0.5(12) = (0.5 + 0.5)\\omega_f \\implies \\omega_f = 6\\text{ rad/s}$.<br><b>Step 3:</b> The loss in rotational kinetic energy is $\\Delta K = \\frac{1}{2}I_{\\text{disc}}\\omega_0^{2} - \\frac{1}{2}(I_{\\text{disc}} + I_{\\text{ring}})\\omega_f^{2} = \\frac{1}{2}(0.5)(144) - \\frac{1}{2}(1.0)(36) = 36 - 18 = 18\\text{ J}$."
+    },
+    {
+      "id": "Q7",
+      "type": "mcq",
+      "sourceChapter": "Mechanical Properties of Fluids",
+      "topic": "Stokes' Law and Terminal Velocity",
+      "q": "A small solid metallic sphere of density $\\rho = 8.0\\text{ g/cm}^{3}$ attains a terminal velocity of $18\\text{ cm/s}$ when falling vertically through a liquid of density $\\sigma_1 = 2.0\\text{ g/cm}^{3}$ and coefficient of viscosity $\\eta_1 = 0.5\\text{ Pa}\\cdot\\text{s}$. If another solid sphere of the same metal having double the radius is dropped into a second liquid of density $\\sigma_2 = 1.0\\text{ g/cm}^{3}$ and coefficient of viscosity $\\eta_2 = 1.4\\text{ Pa}\\cdot\\text{s}$, its terminal velocity will be:",
+      "imgUrl": "",
+      "options": [
+        "$30\\text{ cm/s}$",
+        "$15\\text{ cm/s}$",
+        "$24\\text{ cm/s}$",
+        "$45\\text{ cm/s}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> By Stokes' law, the terminal velocity of a sphere of radius $r$ and density $\\rho$ in a fluid of density $\\sigma$ and viscosity $\\eta$ is $v_T = \\frac{2r^{2}(\\rho - \\sigma)g}{9\\eta}$.<br><b>Step 2:</b> Taking the ratio for the two cases gives $\\frac{v_{T2}}{v_{T1}} = \\left(\\frac{r_2}{r_1}\\right)^{2}\\left(\\frac{\\rho - \\sigma_2}{\\rho - \\sigma_1}\\right)\\left(\\frac{\\eta_1}{\\eta_2}\\right) = (2)^{2}\\left(\\frac{8.0 - 1.0}{8.0 - 2.0}\\right)\\left(\\frac{0.5}{1.4}\\right)$.<br><b>Step 3:</b> Simplifying yields $\\frac{v_{T2}}{18} = 4 \\times \\frac{7}{6} \\times \\frac{5}{14} = \\frac{5}{3} \\implies v_{T2} = 30\\text{ cm/s}$."
+    },
+    {
+      "id": "Q8",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Induction",
+      "topic": "Faraday's Law of Induction",
+      "q": "A circular conducting coil of $100$ turns, cross-sectional area $0.05\\text{ m}^{2}$, and total resistance $5\\ \\Omega$ is placed in a uniform magnetic field directed perpendicular to its plane. The magnetic field $B$ varies with time $t$ as shown in the figure. The total heat dissipated in the coil from $t = 0\\text{ s}$ to $t = 6\\text{ s}$ is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20210%22%20width%3D%22360%22%20height%3D%22210%22%3E%3Crect%20width%3D%22360%22%20height%3D%22210%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23222222%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2260%22%20y1%3D%2258%22%20x2%3D%22140%22%20y2%3D%2258%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%22140%22%20y1%3D%2258%22%20x2%3D%22140%22%20y2%3D%22168%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%22260%22%20y1%3D%2258%22%20x2%3D%22260%22%20y2%3D%22168%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%224,4%22/%3E%3Cline%20x1%3D%2260%22%20y1%3D%22178%22%20x2%3D%2260%22%20y2%3D%2220%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%22168%22%20x2%3D%22338%22%20y2%3D%22168%22%20stroke%3D%22%23222222%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpolyline%20points%3D%2260,168%20140,58%20260,58%20300,168%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22168%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%2258%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22260%22%20cy%3D%2258%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22168%22%20r%3D%223%22%20fill%3D%22%231d4ed8%22/%3E%3Ctext%20x%3D%2268%22%20y%3D%2228%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EB%20(T)%3C/text%3E%3Ctext%20x%3D%22316%22%20y%3D%22186%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3Et%20(s)%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%2262%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E0.4%3C/text%3E%3Ctext%20x%3D%2245%22%20y%3D%22184%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E0%3C/text%3E%3Ctext%20x%3D%22136%22%20y%3D%22185%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E2%3C/text%3E%3Ctext%20x%3D%22256%22%20y%3D%22185%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E5%3C/text%3E%3Ctext%20x%3D%22296%22%20y%3D%22185%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23222222%22%3E6%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$0\\text{ J}$",
+        "$0.8\\text{ J}$",
+        "$1.2\\text{ J}$",
+        "$1.6\\text{ J}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Here $NA = 100 \\times 0.05 = 5\\text{ m}^{2}$. From $t = 0\\text{ s}$ to $2\\text{ s}$, $|\\varepsilon_1| = NA\\left|\\frac{\\Delta B}{\\Delta t}\\right| = 5 \\times \\frac{0.4}{2} = 1\\text{ V}$, dissipating heat $H_1 = \\frac{\\varepsilon_1^{2}}{R}\\Delta t_1 = \\frac{1^{2}}{5}(2) = 0.4\\text{ J}$.<br><b>Step 2:</b> From $t = 2\\text{ s}$ to $5\\text{ s}$, $B$ is constant so $\\varepsilon_2 = 0$ and $H_2 = 0$. From $t = 5\\text{ s}$ to $6\\text{ s}$, $|\\varepsilon_3| = 5 \\times \\frac{0.4}{1} = 2\\text{ V}$, dissipating $H_3 = \\frac{2^{2}}{5}(1) = 0.8\\text{ J}$.<br><b>Step 3:</b> Summing the positive heat dissipated in all intervals gives $H_{\\text{total}} = 0.4 + 0 + 0.8 = 1.2\\text{ J}$."
+    },
+    {
+      "id": "Q9",
+      "type": "mcq",
+      "sourceChapter": "Alternating Current",
+      "topic": "Transformer",
+      "q": "A step-down transformer operates on a $2200\\text{ V}$ AC primary supply and delivers power to a purely resistive load connected across its secondary coil at $220\\text{ V}$. If the efficiency of the transformer is $80\\%$ and the current drawn by the primary coil is $5\\text{ A}$, the current in the secondary coil and the power lost inside the transformer are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$50\\text{ A}$ and $2.2\\text{ kW}$",
+        "$40\\text{ A}$ and $2.2\\text{ kW}$",
+        "$40\\text{ A}$ and $8.8\\text{ kW}$",
+        "$50\\text{ A}$ and $0\\text{ kW}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> The input power supplied to the primary coil is $P_p = V_p I_p = 2200 \\times 5 = 11000\\text{ W} = 11\\text{ kW}$.<br><b>Step 2:</b> With $80\\%$ efficiency, the output power delivered to the resistive secondary load is $P_s = 0.80\\,P_p = 8.8\\text{ kW}$, giving secondary current $I_s = \\frac{P_s}{V_s} = \\frac{8800}{220} = 40\\text{ A}$.<br><b>Step 3:</b> The power lost inside the transformer is $P_{\\text{loss}} = P_p - P_s = 11\\text{ kW} - 8.8\\text{ kW} = 2.2\\text{ kW}$."
+    },
+    {
+      "id": "Q10",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Waves",
+      "topic": "Displacement Current and Ampere-Maxwell Law",
+      "q": "A parallel plate capacitor with circular plates of radius $R = 10\\text{ cm}$ is being charged by a steady conduction current $I = 4\\text{ A}$. Neglecting edge effects, the displacement current passing through a concentric circular loop of radius $r = 5\\text{ cm}$ lying in a plane parallel to the plates between them, and the magnitude of the induced magnetic field at this radial distance $r = 5\\text{ cm}$, are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$2\\text{ A}$ and $8\\ \\mu\\text{T}$",
+        "$4\\text{ A}$ and $16\\ \\mu\\text{T}$",
+        "$1\\text{ A}$ and $2\\ \\mu\\text{T}$",
+        "$1\\text{ A}$ and $4\\ \\mu\\text{T}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> The total displacement current between the plates equals the charging current $I_d = 4\\text{ A}$ and is uniformly distributed over the plate area $\\pi R^{2}$.<br><b>Step 2:</b> The displacement current enclosed within the concentric circular loop of radius $r = 5\\text{ cm}$ is $I_d' = I_d\\left(\\frac{r}{R}\\right)^{2} = 4 \\times \\left(\\frac{5}{10}\\right)^{2} = 1\\text{ A}$.<br><b>Step 3:</b> Applying the Ampere-Maxwell law ($B \\cdot 2\\pi r = \\mu_0 I_d'$) gives $B = \\frac{\\mu_0 I_d'}{2\\pi r} = \\frac{(2 \\times 10^{-7})(1)}{0.05} = 4 \\times 10^{-6}\\text{ T} = 4\\ \\mu\\text{T}$."
+    },
+    {
+      "id": "Q11",
+      "type": "mcq",
+      "sourceChapter": "System of Particles and Rotational Motion",
+      "topic": "Centre of Mass",
+      "q": "A boy of mass $40\\text{ kg}$ stands at one end of a uniform wooden plank of mass $60\\text{ kg}$ and length $5\\text{ m}$ resting on a frictionless horizontal ice surface. If the boy walks slowly to the other end of the plank, the distance through which the plank shifts on the ice is:",
+      "imgUrl": "",
+      "options": [
+        "$2.0\\text{ m}$",
+        "$2.5\\text{ m}$",
+        "$3.0\\text{ m}$",
+        "$1.5\\text{ m}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Since the horizontal ice surface is frictionless, no external horizontal force acts on the boy-plank system, so the horizontal position of its centre of mass remains unchanged ($\\Delta x_{\\text{COM}} = 0$).<br><b>Step 2:</b> Let the plank shift backward by a distance $x$; relative to the ice, the displacement of the plank is $-x$ while the displacement of the boy is $(5 - x)$.<br><b>Step 3:</b> Setting $m_b(5 - x) + m_p(-x) = 0$ gives $40(5 - x) = 60x \\implies 200 = 100x \\implies x = 2.0\\text{ m}$."
+    },
+    {
+      "id": "Q12",
+      "type": "mcq",
+      "sourceChapter": "Mechanical Properties of Fluids",
+      "topic": "Bernoulli's Principle and Torricelli's Law",
+      "q": "A large open cylindrical tank is filled with water up to a height $H = 20\\text{ m}$ from its base, which rests on level ground. A small circular orifice is punched in the vertical side wall of the tank at a depth $h = 5\\text{ m}$ below the free surface of water, as shown in the figure. Taking $g = 10\\text{ m/s}^{2}$, the speed of efflux of water from the orifice and the horizontal distance $R$ from the base of the tank where the water jet strikes the ground are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20220%22%20width%3D%22360%22%20height%3D%22220%22%3E%3Crect%20width%3D%22360%22%20height%3D%22220%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23475569%22/%3E%3C/marker%3E%3Cmarker%20id%3D%22arrB%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%230284c7%22/%3E%3C/marker%3E%3C/defs%3E%3Crect%20x%3D%2268%22%20y%3D%2245%22%20width%3D%2286%22%20height%3D%22140%22%20fill%3D%22%23e0f2fe%22%20stroke%3D%22none%22/%3E%3Cpolyline%20points%3D%2268,26%2068,185%20154,185%20154,84%22%20fill%3D%22none%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.4%22/%3E%3Cline%20x1%3D%22154%22%20y1%3D%2226%22%20x2%3D%22154%22%20y2%3D%2276%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.4%22/%3E%3Cline%20x1%3D%2268%22%20y1%3D%2245%22%20x2%3D%22154%22%20y2%3D%2245%22%20stroke%3D%22%230284c7%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%2224%22%20y1%3D%22185%22%20x2%3D%22336%22%20y2%3D%22185%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M%20154%2080%20Q%20215%2080%20276%20185%22%20fill%3D%22none%22%20stroke%3D%22%230284c7%22%20stroke-width%3D%222.2%22%20stroke-dasharray%3D%225,3%22%20marker-end%3D%22url(%23arrB)%22/%3E%3Cline%20x1%3D%2244%22%20y1%3D%2245%22%20x2%3D%2264%22%20y2%3D%2245%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%2248%22%20y1%3D%2249%22%20x2%3D%2248%22%20y2%3D%22181%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.3%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22158%22%20y1%3D%2245%22%20x2%3D%22192%22%20y2%3D%2245%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%22158%22%20y1%3D%2280%22%20x2%3D%22192%22%20y2%3D%2280%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%22186%22%20y1%3D%2249%22%20x2%3D%22186%22%20y2%3D%2276%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.3%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22158%22%20y1%3D%22199%22%20x2%3D%22272%22%20y2%3D%22199%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.4%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Ctext%20x%3D%2224%22%20y%3D%22119%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EH%20%3D%2020%20m%3C/text%3E%3Ctext%20x%3D%22220%22%20y%3D%2266%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3Eh%20%3D%205%20m%3C/text%3E%3Ctext%20x%3D%22215%22%20y%3D%22213%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3ER%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$10\\text{ m/s}$ and $10\\sqrt{3}\\text{ m}$",
+        "$10\\sqrt{3}\\text{ m/s}$ and $10\\text{ m}$",
+        "$10\\text{ m/s}$ and $20\\text{ m}$",
+        "$20\\text{ m/s}$ and $10\\sqrt{3}\\text{ m}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> By Torricelli's theorem, the horizontal speed of efflux through the orifice at depth $h = 5\\text{ m}$ is $v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 5} = 10\\text{ m/s}$.<br><b>Step 2:</b> The vertical distance fallen by the water jet to reach the ground is $y = H - h = 20 - 5 = 15\\text{ m}$, taking time $t = \\sqrt{\\frac{2y}{g}} = \\sqrt{\\frac{2 \\times 15}{10}} = \\sqrt{3}\\text{ s}$.<br><b>Step 3:</b> The horizontal range from the base of the tank is $R = vt = 10\\sqrt{3}\\text{ m}$."
+    },
+    {
+      "id": "Q13",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Induction",
+      "topic": "Mutual Inductance",
+      "q": "Two long coaxial solenoids $S_1$ and $S_2$, each of length $0.5\\text{ m}$, have radii $r_1 = 2\\text{ cm}$ and $r_2 = 4\\text{ cm}$ respectively, with $S_1$ placed completely inside $S_2$. The inner solenoid $S_1$ has $400\\text{ turns}$ and the outer solenoid $S_2$ has $1000\\text{ turns}$. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T}\\cdot\\text{m/A}$ and $\\pi^{2} \\approx 10$, if the current in the outer solenoid changes uniformly from $0$ to $5\\text{ A}$ in $0.1\\text{ s}$, the magnitude of the emf induced in the inner solenoid is:",
+      "imgUrl": "",
+      "options": [
+        "$16\\text{ mV}$",
+        "$64\\text{ mV}$",
+        "$8\\text{ mV}$",
+        "$32\\text{ mV}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> The mutual inductance of two long coaxial solenoids depends on the cross-sectional area $A_1 = \\pi r_1^{2}$ of the inner solenoid: $M = \\frac{\\mu_0 N_1 N_2 (\\pi r_1^{2})}{l}$.<br><b>Step 2:</b> Substituting the values gives $M = \\frac{(4\\pi \\times 10^{-7})(400)(1000)\\pi(0.02)^{2}}{0.5} = 32\\pi^{2} \\times 10^{-6}\\text{ H} \\approx 3.2 \\times 10^{-4}\\text{ H}$.<br><b>Step 3:</b> The induced emf in the inner solenoid is $|\\varepsilon_1| = M\\frac{\\Delta I_2}{\\Delta t} = (3.2 \\times 10^{-4})\\left(\\frac{5 - 0}{0.1}\\right) = 1.6 \\times 10^{-2}\\text{ V} = 16\\text{ mV}$."
+    },
+    {
+      "id": "Q14",
+      "type": "mcq",
+      "sourceChapter": "Alternating Current",
+      "topic": "Resonance in Series LCR Circuit",
+      "q": "A series $LCR$ circuit containing an inductor of inductance $L = 50\\text{ mH}$, a capacitor of capacitance $C = 20\\ \\mu\\text{F}$, and a resistor of resistance $R = 25\\ \\Omega$ is connected across a variable-frequency AC source of rms voltage $200\\text{ V}$. At resonance, the angular frequency of the source and the rms potential difference across the capacitor are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$1000\\text{ rad/s}$ and $200\\text{ V}$",
+        "$1000\\text{ rad/s}$ and $400\\text{ V}$",
+        "$500\\text{ rad/s}$ and $400\\text{ V}$",
+        "$1000\\text{ rad/s}$ and $0\\text{ V}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> At resonance, the angular frequency is $\\omega_0 = \\frac{1}{\\sqrt{LC}} = \\frac{1}{\\sqrt{(50 \\times 10^{-3})(20 \\times 10^{-6})}} = \\frac{1}{\\sqrt{10^{-6}}} = 1000\\text{ rad/s}$.<br><b>Step 2:</b> At resonance, the circuit impedance equals $Z = R = 25\\ \\Omega$, so the rms current is $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{R} = \\frac{200}{25} = 8\\text{ A}$, and the capacitive reactance is $X_C = \\frac{1}{\\omega_0 C} = \\frac{1}{1000 \\times 20 \\times 10^{-6}} = 50\\ \\Omega$.<br><b>Step 3:</b> The rms potential difference across the capacitor at resonance is $V_C = I_{\\text{rms}} X_C = 8 \\times 50 = 400\\text{ V}$."
+    },
+    {
+      "id": "Q15",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Waves",
+      "topic": "Intensity and Radiation Pressure",
+      "q": "A plane electromagnetic wave of intensity $I = 600\\text{ W/m}^{2}$ is incident normally on a flat, perfectly reflecting mirror of surface area $A = 0.5\\text{ m}^{2}$. Taking the speed of light in vacuum as $c = 3 \\times 10^{8}\\text{ m/s}$, the radiation pressure exerted on the mirror and the average force acting on it are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$2 \\times 10^{-6}\\text{ Pa}$ and $1\\ \\mu\\text{N}$",
+        "$4 \\times 10^{-6}\\text{ Pa}$ and $4\\ \\mu\\text{N}$",
+        "$4 \\times 10^{-6}\\text{ Pa}$ and $2\\ \\mu\\text{N}$",
+        "$2 \\times 10^{-6}\\text{ Pa}$ and $2\\ \\mu\\text{N}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> For an electromagnetic wave incident normally on a perfectly reflecting surface, momentum transfer doubles compared to complete absorption, giving radiation pressure $P_{\\text{rad}} = \\frac{2I}{c}$.<br><b>Step 2:</b> Substituting $I = 600\\text{ W/m}^{2}$ and $c = 3 \\times 10^{8}\\text{ m/s}$ yields $P_{\\text{rad}} = \\frac{2 \\times 600}{3 \\times 10^{8}} = 4 \\times 10^{-6}\\text{ Pa}$.<br><b>Step 3:</b> The average radiation force acting on the mirror is $F = P_{\\text{rad}} A = (4 \\times 10^{-6})(0.5) = 2 \\times 10^{-6}\\text{ N} = 2\\ \\mu\\text{N}$."
+    },
+    {
+      "id": "Q16",
+      "type": "mcq",
+      "sourceChapter": "System of Particles and Rotational Motion",
+      "topic": "Rotational Dynamics",
+      "q": "Two blocks of masses $m_1 = 2\\text{ kg}$ and $m_2 = 6\\text{ kg}$ are connected by a light inextensible string passing over a uniform solid cylindrical pulley of mass $M = 4\\text{ kg}$ and radius $R = 0.2\\text{ m}$ free to rotate without friction about its fixed horizontal axle, as shown in the figure. Assuming the string does not slip on the pulley and taking $g = 10\\text{ m/s}^{2}$, the angular acceleration of the pulley after the system is released from rest is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20280%20225%22%20width%3D%22280%22%20height%3D%22225%22%3E%3Crect%20width%3D%22280%22%20height%3D%22225%22%20fill%3D%22%23ffffff%22/%3E%3Cline%20x1%3D%2285%22%20y1%3D%2220%22%20x2%3D%22195%22%20y2%3D%2220%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%2295%22%20y1%3D%2220%22%20x2%3D%22103%22%20y2%3D%2211%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22115%22%20y1%3D%2220%22%20x2%3D%22123%22%20y2%3D%2211%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22135%22%20y1%3D%2220%22%20x2%3D%22143%22%20y2%3D%2211%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22155%22%20y1%3D%2220%22%20x2%3D%22163%22%20y2%3D%2211%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22175%22%20y1%3D%2220%22%20x2%3D%22183%22%20y2%3D%2211%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22140%22%20y1%3D%2220%22%20x2%3D%22140%22%20y2%3D%2266%22%20stroke%3D%22%23334155%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%2266%22%20r%3D%2228%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.2%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%2266%22%20r%3D%223%22%20fill%3D%22%23334155%22/%3E%3Cline%20x1%3D%22112%22%20y1%3D%2266%22%20x2%3D%22112%22%20y2%3D%22138%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22168%22%20y1%3D%2266%22%20x2%3D%22168%22%20y2%3D%22162%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2290%22%20y%3D%22138%22%20width%3D%2244%22%20height%3D%2230%22%20fill%3D%22%23fef3c7%22%20stroke%3D%22%23d97706%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22144%22%20y%3D%22162%22%20width%3D%2248%22%20height%3D%2236%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22112%22%20y%3D%22157%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%2392400e%22%3E2%20kg%3C/text%3E%3Ctext%20x%3D%22168%22%20y%3D%22184%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3E6%20kg%3C/text%3E%3Ctext%20x%3D%22206%22%20y%3D%2262%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EM%20%3D%204%20kg%3C/text%3E%3Ctext%20x%3D%22206%22%20y%3D%2278%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3ER%20%3D%200.2%20m%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$10\\text{ rad/s}^{2}$",
+        "$15\\text{ rad/s}^{2}$",
+        "$20\\text{ rad/s}^{2}$",
+        "$25\\text{ rad/s}^{2}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> For a uniform solid cylindrical pulley, the moment of inertia about its central axis is $I = \\frac{1}{2}MR^{2}$, so its effective translational inertia is $\\frac{I}{R^{2}} = \\frac{M}{2} = \\frac{4}{2} = 2\\text{ kg}$.<br><b>Step 2:</b> The linear acceleration of the blocks is $a = \\frac{(m_2 - m_1)g}{m_1 + m_2 + \\frac{I}{R^{2}}} = \\frac{(6 - 2)(10)}{2 + 6 + 2} = \\frac{40}{10} = 4\\text{ m/s}^{2}$.<br><b>Step 3:</b> Since the string does not slip on the pulley, the angular acceleration of the pulley is $\\alpha = \\frac{a}{R} = \\frac{4}{0.2} = 20\\text{ rad/s}^{2}$."
+    },
+    {
+      "id": "Q17",
+      "type": "mcq",
+      "sourceChapter": "Mechanical Properties of Solids",
+      "topic": "Bulk Modulus and Compressibility",
+      "q": "A solid metal sphere is taken from the surface of an ocean to a depth of $2\\text{ km}$, where the density of seawater is $\\rho = 1.0 \\times 10^{3}\\text{ kg/m}^{3}$. If the bulk modulus of the metal is $B = 2.0 \\times 10^{11}\\text{ N/m}^{2}$ and $g = 10\\text{ m/s}^{2}$, the fractional increase in the density of the metal sphere $\\left(\\frac{\\Delta \\rho}{\\rho_0}\\right)$ at that depth is:",
+      "imgUrl": "",
+      "options": [
+        "$1.0 \\times 10^{-5}$",
+        "$2.0 \\times 10^{-4}$",
+        "$5.0 \\times 10^{-5}$",
+        "$1.0 \\times 10^{-4}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> The excess hydrostatic pressure acting on the sphere at depth $h = 2000\\text{ m}$ is $\\Delta P = \\rho_{\\text{water}}gh = (1.0 \\times 10^{3})(10)(2000) = 2.0 \\times 10^{7}\\text{ N/m}^{2}$.<br><b>Step 2:</b> From the definition of bulk modulus $B = -\\frac{\\Delta P}{\\Delta V / V_0}$, the fractional decrease in volume is $\\left|\\frac{\\Delta V}{V_0}\\right| = \\frac{\\Delta P}{B} = \\frac{2.0 \\times 10^{7}}{2.0 \\times 10^{11}} = 1.0 \\times 10^{-4}$.<br><b>Step 3:</b> Because the mass $M = \\rho V$ of the sphere remains constant, the fractional increase in density is $\\frac{\\Delta \\rho}{\\rho_0} = \\left|\\frac{\\Delta V}{V_0}\\right| = 1.0 \\times 10^{-4}$."
+    },
+    {
+      "id": "Q18",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Induction",
+      "topic": "Induced EMF in Rotating Spoked Wheel",
+      "q": "A metallic wheel with $8$ conducting spokes, each of length $L = 0.5\\text{ m}$, is rotated in a vertical plane at a uniform angular speed of $\\omega = 20\\text{ rad/s}$ about its horizontal axle in a uniform horizontal magnetic field $B = 0.4\\text{ T}$ perpendicular to the plane of the wheel, as shown in the figure. The magnitude of the induced emf between the axle and the metallic rim of the wheel is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20280%20215%22%20width%3D%22280%22%20height%3D%22215%22%3E%3Crect%20width%3D%22280%22%20height%3D%22215%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%2232%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%2231%22%20y1%3D%2228%22%20x2%3D%2239%22%20y2%3D%2236%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%2239%22%20y1%3D%2228%22%20x2%3D%2231%22%20y2%3D%2236%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22245%22%20cy%3D%2232%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22241%22%20y1%3D%2228%22%20x2%3D%22249%22%20y2%3D%2236%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22249%22%20y1%3D%2228%22%20x2%3D%22241%22%20y2%3D%2236%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%22185%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%2231%22%20y1%3D%22181%22%20x2%3D%2239%22%20y2%3D%22189%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%2239%22%20y1%3D%22181%22%20x2%3D%2231%22%20y2%3D%22189%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22245%22%20cy%3D%22185%22%20r%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22241%22%20y1%3D%22181%22%20x2%3D%22249%22%20y2%3D%22189%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Cline%20x1%3D%22249%22%20y1%3D%22181%22%20x2%3D%22241%22%20y2%3D%22189%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22108%22%20r%3D%2268%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%223.2%22/%3E%3Cline%20x1%3D%2272%22%20y1%3D%22108%22%20x2%3D%22208%22%20y2%3D%22108%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.6%22/%3E%3Cline%20x1%3D%22140%22%20y1%3D%2240%22%20x2%3D%22140%22%20y2%3D%22176%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.6%22/%3E%3Cline%20x1%3D%2291.9%22%20y1%3D%2259.9%22%20x2%3D%22188.1%22%20y2%3D%22156.1%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.6%22/%3E%3Cline%20x1%3D%22188.1%22%20y1%3D%2259.9%22%20x2%3D%2291.9%22%20y2%3D%22156.1%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.6%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22108%22%20r%3D%226%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M%20196%2052%20A%2079%2079%200%200%201%20218%2096%22%20fill%3D%22none%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.8%22%20marker-end%3D%22url(%23arr)%22/%3E%3Ctext%20x%3D%22223%22%20y%3D%2274%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3E%CF%89%3C/text%3E%3Ctext%20x%3D%22174%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23334155%22%3EL%3C/text%3E%3Ctext%20x%3D%22140%22%20y%3D%2224%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23475569%22%3EB%20%3D%200.4%20T%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$1.0\\text{ V}$",
+        "$8.0\\text{ V}$",
+        "$2.0\\text{ V}$",
+        "$4.0\\text{ V}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Each spoke of length $L$ rotating with uniform angular speed $\\omega$ in a perpendicular magnetic field $B$ develops a motional emf $\\varepsilon = \\frac{1}{2}B\\omega L^{2}$ between the axle and the outer rim.<br><b>Step 2:</b> Because all $8$ spokes are connected in parallel between the common central axle and the outer conducting rim, the net induced emf across the terminals is independent of the number of spokes.<br><b>Step 3:</b> Substituting $B = 0.4\\text{ T}$, $\\omega = 20\\text{ rad/s}$, and $L = 0.5\\text{ m}$ gives $\\varepsilon = \\frac{1}{2}(0.4)(20)(0.5)^{2} = 1.0\\text{ V}$."
+    },
+    {
+      "id": "Q19",
+      "type": "mcq",
+      "sourceChapter": "Alternating Current",
+      "topic": "Impedance and Power in RL Circuit",
+      "q": "When a steady DC voltage of $100\\text{ V}$ is applied across an inductor coil, a steady current of $5\\text{ A}$ flows through it. When an AC source of rms voltage $100\\text{ V}$ and angular frequency $\\omega = 100\\text{ rad/s}$ is connected across the same coil, the rms current drops to $4\\text{ A}$. The self-inductance $L$ of the coil and the average power dissipated in it when connected to the AC source are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$150\\text{ mH}$ and $400\\text{ W}$",
+        "$250\\text{ mH}$ and $320\\text{ W}$",
+        "$150\\text{ mH}$ and $320\\text{ W}$",
+        "$150\\text{ mH}$ and $500\\text{ W}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Under a steady DC supply, inductive reactance is zero ($X_L = 0$), so the resistance of the coil is $R = \\frac{V_{\\text{DC}}}{I_{\\text{DC}}} = \\frac{100}{5} = 20\\ \\Omega$.<br><b>Step 2:</b> Under the AC supply, the impedance of the coil is $Z = \\frac{V_{\\text{rms}}}{I_{\\text{rms}}} = \\frac{100}{4} = 25\\ \\Omega$, giving $X_L = \\sqrt{Z^{2} - R^{2}} = \\sqrt{25^{2} - 20^{2}} = 15\\ \\Omega$ and $L = \\frac{X_L}{\\omega} = \\frac{15}{100} = 0.15\\text{ H} = 150\\text{ mH}$.<br><b>Step 3:</b> The average power dissipated in the coil under AC operation is $P_{\\text{avg}} = I_{\\text{rms}}^{2} R = (4)^{2}(20) = 320\\text{ W}$."
+    },
+    {
+      "id": "Q20",
+      "type": "mcq",
+      "sourceChapter": "Mechanical Properties of Fluids",
+      "topic": "Excess Pressure in Bubble",
+      "q": "An air bubble of radius $r = 0.5\\text{ mm}$ is situated at a depth of $h = 20\\text{ cm}$ below the free surface of a liquid of density $\\rho = 1.2 \\times 10^{3}\\text{ kg/m}^{3}$ and surface tension $T = 0.06\\text{ N/m}$. If the atmospheric pressure at the surface is $P_0 = 1.01 \\times 10^{5}\\text{ Pa}$ and $g = 10\\text{ m/s}^{2}$, the total pressure inside the air bubble is:",
+      "imgUrl": "",
+      "options": [
+        "$1.0364 \\times 10^{5}\\text{ Pa}$",
+        "$1.0388 \\times 10^{5}\\text{ Pa}$",
+        "$1.0340 \\times 10^{5}\\text{ Pa}$",
+        "$1.0124 \\times 10^{5}\\text{ Pa}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> The hydrostatic gauge pressure at a depth $h = 0.20\\text{ m}$ inside the liquid is $\\Delta P_h = \\rho gh = (1.2 \\times 10^{3})(10)(0.20) = 2400\\text{ Pa}$.<br><b>Step 2:</b> Since an air bubble submerged in a liquid has only one liquid-air surface, the excess pressure due to surface tension is $\\Delta P_T = \\frac{2T}{r} = \\frac{2 \\times 0.06}{0.5 \\times 10^{-3}} = 240\\text{ Pa}$.<br><b>Step 3:</b> Adding all contributions gives the total internal pressure $P_{\\text{in}} = P_0 + \\Delta P_h + \\Delta P_T = 101000 + 2400 + 240 = 103640\\text{ Pa} = 1.0364 \\times 10^{5}\\text{ Pa}$."
+    },
+    {
+      "id": "Q21",
+      "type": "mcq",
+      "sourceChapter": "System of Particles and Rotational Motion",
+      "topic": "Pure Rolling on an Inclined Plane",
+      "q": "A uniform solid sphere and a thin-walled hollow spherical shell of the same mass and radius are released simultaneously from rest from the top of a rough inclined plane of height $h$ and inclination $\\theta$, as shown in the figure. If both roll down without slipping, the ratio of the time taken by the solid sphere to reach the bottom to that taken by the hollow spherical shell ($t_{\\text{solid}} : t_{\\text{hollow}}$) is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20200%22%20width%3D%22360%22%20height%3D%22200%22%3E%3Crect%20width%3D%22360%22%20height%3D%22200%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23475569%22/%3E%3C/marker%3E%3Cmarker%20id%3D%22arrR%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Cpolygon%20points%3D%2240,170%20310,170%20310,45%22%20fill%3D%22%23f1f5f9%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%2220%22%20y1%3D%22170%22%20x2%3D%22342%22%20y2%3D%22170%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22276%22%20cy%3D%2243%22%20r%3D%2216%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.2%22/%3E%3Cline%20x1%3D%22248%22%20y1%3D%2256%22%20x2%3D%22204%22%20y2%3D%2276%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Cpath%20d%3D%22M%2084%20170%20A%2044%2044%200%200%200%2080%20151.5%22%20fill%3D%22none%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.5%22/%3E%3Cline%20x1%3D%22312%22%20y1%3D%2245%22%20x2%3D%22338%22%20y2%3D%2245%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%22332%22%20y1%3D%2249%22%20x2%3D%22332%22%20y2%3D%22166%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.4%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Crect%20x%3D%2222%22%20y%3D%2216%22%20width%3D%22126%22%20height%3D%2258%22%20rx%3D%226%22%20fill%3D%22%23f8fafc%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%221.2%22/%3E%3Ccircle%20cx%3D%2239%22%20cy%3D%2234%22%20r%3D%228%22%20fill%3D%22%231d4ed8%22/%3E%3Ccircle%20cx%3D%2239%22%20cy%3D%2258%22%20r%3D%228%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%230f766e%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2254%22%20y%3D%2238%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3ESolid%20sphere%3C/text%3E%3Ctext%20x%3D%2254%22%20y%3D%2262%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%230f766e%22%3EHollow%20shell%3C/text%3E%3Ctext%20x%3D%2290%22%20y%3D%22164%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%231d4ed8%22%3E%CE%B8%3C/text%3E%3Ctext%20x%3D%22344%22%20y%3D%22112%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23334155%22%3Eh%3C/text%3E%3Ctext%20x%3D%22220%22%20y%3D%22138%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23475569%22%3EPure%20rolling%3C/text%3E%3Ctext%20x%3D%22276%22%20y%3D%2222%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3Eu%20%3D%200%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$21:25$",
+        "$5:\\sqrt{21}$",
+        "$\\sqrt{21}:5$",
+        "$\\sqrt{15}:7$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> For a rigid body rolling down an inclined plane without slipping, its linear acceleration is $a = \\frac{g\\sin\\theta}{1 + \\frac{I}{mR^{2}}}$.<br><b>Step 2:</b> Using $\\frac{I}{mR^{2}} = \\frac{2}{5}$ for a solid sphere and $\\frac{2}{3}$ for a thin hollow spherical shell gives $a_{\\text{solid}} = \\frac{5}{7}g\\sin\\theta$ and $a_{\\text{hollow}} = \\frac{3}{5}g\\sin\\theta$.<br><b>Step 3:</b> Since both start from rest and travel the same incline length $s = \\frac{h}{\\sin\\theta}$, the time taken satisfies $t = \\sqrt{\\frac{2s}{a}} \\propto \\frac{1}{\\sqrt{a}}$, yielding $\\frac{t_{\\text{solid}}}{t_{\\text{hollow}}} = \\sqrt{\\frac{a_{\\text{hollow}}}{a_{\\text{solid}}}} = \\sqrt{\\frac{3/5}{5/7}} = \\sqrt{\\frac{21}{25}} = \\frac{\\sqrt{21}}{5}$."
+    },
+    {
+      "id": "Q22",
+      "type": "mcq",
+      "sourceChapter": "Mechanical Properties of Fluids",
+      "topic": "Capillary Tube of Insufficient Length",
+      "q": "In a clean glass capillary tube of radius $r$, water (angle of contact $0^{\\circ}$) rises to a height of $10\\text{ cm}$. A second clean glass capillary tube of radius $\\frac{r}{2}$ is dipped vertically into the same water such that only $10\\text{ cm}$ of its length projects above the water surface. The radius of curvature of the water meniscus at the top of the second tube and the new angle of contact made by water with the tube wall are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$\\frac{r}{2}$ and $60^{\\circ}$",
+        "$r$ and $60^{\\circ}$",
+        "$r$ and $30^{\\circ}$",
+        "$2r$ and $60^{\\circ}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> From Jurin's law for the first tube ($\\theta = 0^{\\circ}$), the meniscus radius equals $r$ and $h_1 = \\frac{2T}{r\\rho g} = 10\\text{ cm}$.<br><b>Step 2:</b> In the second tube of radius $r_2 = \\frac{r}{2}$, water would naturally rise to $h_2 = 20\\text{ cm}$; since the available height $h' = 10\\text{ cm}$ is insufficient, water reaches the top without overflowing and adjusts its meniscus radius $R'$ so that $\\frac{2T}{R'\\rho g} = h' = 10\\text{ cm} = \\frac{2T}{r\\rho g}$, giving $R' = r$.<br><b>Step 3:</b> The new angle of contact $\\theta'$ satisfies $r_2 = R'\\cos\\theta' \\implies \\cos\\theta' = \\frac{r/2}{r} = \\frac{1}{2} \\implies \\theta' = 60^{\\circ}$."
+    },
+    {
+      "id": "Q23",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Induction",
+      "topic": "Self-Inductance and Potential Difference",
+      "q": "In the circuit branch $AB$ shown in the figure, the current $I = 4\\text{ A}$ flowing from $A$ to $B$ is decreasing at a constant rate of $2 \\times 10^{3}\\text{ A/s}$. The potential difference $(V_A - V_B)$ between points $A$ and $B$ is:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20140%22%20width%3D%22360%22%20height%3D%22140%22%3E%3Crect%20width%3D%22360%22%20height%3D%22140%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2230%22%20y1%3D%2272%22%20x2%3D%2280%22%20y2%3D%2272%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2280%22%20y%3D%2264%22%20width%3D%2248%22%20height%3D%2216%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22128%22%20y1%3D%2272%22%20x2%3D%22172%22%20y2%3D%2272%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22172%22%20y1%3D%2252%22%20x2%3D%22172%22%20y2%3D%2292%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22182%22%20y1%3D%2262%22%20x2%3D%22182%22%20y2%3D%2282%22%20stroke%3D%22%23222222%22%20stroke-width%3D%223.8%22/%3E%3Cline%20x1%3D%22182%22%20y1%3D%2272%22%20x2%3D%22224%22%20y2%3D%2272%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M%20224%2072%20A%208%2011%200%200%201%20240%2072%20A%208%2011%200%200%201%20256%2072%20A%208%2011%200%200%201%20272%2072%20A%208%2011%200%200%201%20288%2072%22%20fill%3D%22none%22%20stroke%3D%22%230f766e%22%20stroke-width%3D%222.2%22/%3E%3Cline%20x1%3D%22288%22%20y1%3D%2272%22%20x2%3D%22330%22%20y2%3D%2272%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%2238%22%20y1%3D%2252%22%20x2%3D%2270%22%20y2%3D%2252%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.2%22%20marker-end%3D%22url(%23arr)%22/%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23dc2626%22/%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2272%22%20r%3D%224%22%20fill%3D%22%23dc2626%22/%3E%3Ctext%20x%3D%2230%22%20y%3D%2298%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EA%3C/text%3E%3Ctext%20x%3D%22330%22%20y%3D%2298%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EB%3C/text%3E%3Ctext%20x%3D%2254%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EI%20%3D%204%20A%3C/text%3E%3Ctext%20x%3D%22104%22%20y%3D%2252%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3E3%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22160%22%20y%3D%2256%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E%2B%3C/text%3E%3Ctext%20x%3D%22187%22%20y%3D%2256%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E-%3C/text%3E%3Ctext%20x%3D%22177%22%20y%3D%22110%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3E10%20V%3C/text%3E%3Ctext%20x%3D%22256%22%20y%3D%2250%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%230f766e%22%3EL%20%3D%202%20mH%3C/text%3E%3Ctext%20x%3D%22180%22%20y%3D%22130%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20fill%3D%22%23475569%22%3E(Current%20I%20is%20decreasing%20at%202%20%C3%97%2010%C2%B3%20A/s)%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$+26\\text{ V}$",
+        "$+6\\text{ V}$",
+        "$-2\\text{ V}$",
+        "$+18\\text{ V}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> Applying Kirchhoff's voltage law from point $A$ to point $B$ in the direction of current $I$ gives $V_A - IR - E - L\\frac{dI}{dt} = V_B$.<br><b>Step 2:</b> Because the current is decreasing, $\\frac{dI}{dt} = -2 \\times 10^{3}\\text{ A/s}$, so the inductor induces a supporting emf of $-L\\frac{dI}{dt} = -(2 \\times 10^{-3})(-2 \\times 10^{3}) = +4\\text{ V}$.<br><b>Step 3:</b> Substituting $IR = 4 \\times 3 = 12\\text{ V}$ and $E = 10\\text{ V}$ yields $V_A - V_B = 12 + 10 - 4 = +18\\text{ V}$."
+    },
+    {
+      "id": "Q24",
+      "type": "mcq",
+      "sourceChapter": "Alternating Current",
+      "topic": "Power Factor and Wattless Current",
+      "q": "An alternating voltage $V = 200\\sqrt{2}\\sin(100t)\\text{ V}$ is applied across a series AC circuit, producing a steady-state current $I = 10\\sqrt{2}\\sin\\left(100t - \\frac{\\pi}{3}\\right)\\text{ A}$. The average power consumed by the circuit and the rms value of the wattless component of current are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$1000\\text{ W}$ and $5\\sqrt{3}\\text{ A}$",
+        "$2000\\text{ W}$ and $5\\text{ A}$",
+        "$1000\\sqrt{3}\\text{ W}$ and $5\\text{ A}$",
+        "$1000\\text{ W}$ and $5\\sqrt{6}\\text{ A}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> From the given sinusoidal expressions, $V_{\\text{rms}} = \\frac{200\\sqrt{2}}{\\sqrt{2}} = 200\\text{ V}$, $I_{\\text{rms}} = \\frac{10\\sqrt{2}}{\\sqrt{2}} = 10\\text{ A}$, and the phase difference between voltage and current is $\\phi = \\frac{\\pi}{3} = 60^{\\circ}$.<br><b>Step 2:</b> The average power consumed by the circuit is $P_{\\text{avg}} = V_{\\text{rms}}I_{\\text{rms}}\\cos\\phi = 200 \\times 10 \\times \\cos 60^{\\circ} = 2000 \\times \\frac{1}{2} = 1000\\text{ W}$.<br><b>Step 3:</b> The rms value of the wattless component of current is $I_{\\text{wattless}} = I_{\\text{rms}}\\sin\\phi = 10 \\times \\sin 60^{\\circ} = 5\\sqrt{3}\\text{ A}$."
+    },
+    {
+      "id": "Q25",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Waves",
+      "topic": "Electromagnetic Spectrum",
+      "q": "Match List-I (Electromagnetic waves) with List-II (Production / Application) and choose the correct option:<br><b>List-I:</b> (A) Microwaves, (B) Infrared waves, (C) Ultraviolet rays, (D) Gamma rays<br><b>List-II:</b> (I) Emitted during nuclear transitions; used in medicine to destroy cancer cells, (II) Produced by klystron or magnetron valves; used in radar systems, (III) Produced by hot bodies and vibrating molecules; used in remote switches, (IV) Produced by special lamps and very hot bodies; used in LASIK eye surgery and water purifiers",
+      "imgUrl": "",
+      "options": [
+        "(A)-(II), (B)-(IV), (C)-(III), (D)-(I)",
+        "(A)-(II), (B)-(III), (C)-(IV), (D)-(I)",
+        "(A)-(III), (B)-(II), (C)-(IV), (D)-(I)",
+        "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Microwaves are generated by klystron or magnetron valves and are used in radar systems, giving (A)-(II); infrared waves are produced by hot bodies and vibrating molecules and are used in remote switches, giving (B)-(III).<br><b>Step 2:</b> Ultraviolet rays are produced by special lamps and very hot bodies and are used in LASIK eye surgery and water purifiers, giving (C)-(IV).<br><b>Step 3:</b> Gamma rays originate from nuclear transitions and are used in radiotherapy to destroy cancer cells, giving (D)-(I); hence the correct match is (A)-(II), (B)-(III), (C)-(IV), (D)-(I)."
+    },
+    {
+      "id": "Q26",
+      "type": "mcq",
+      "sourceChapter": "System of Particles and Rotational Motion",
+      "topic": "Equilibrium of Rigid Bodies",
+      "q": "A uniform horizontal beam $AB$ of length $4.0\\text{ m}$ and mass $20\\text{ kg}$ rests on two vertical knife-edge supports placed at end $A$ and at point $C$, which is $0.8\\text{ m}$ from end $B$, as shown in the figure. Taking $g = 10\\text{ m/s}^{2}$, the maximum mass $m$ that can be suspended from end $B$ without causing the beam to tip over (lift off support $A$), and the normal reaction exerted by support $C$ at that critical instant, are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20195%22%20width%3D%22360%22%20height%3D%22195%22%3E%3Crect%20width%3D%22360%22%20height%3D%22195%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23475569%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2250%22%20y1%3D%2222%22%20x2%3D%2250%22%20y2%3D%2266%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%22300%22%20y1%3D%2222%22%20x2%3D%22300%22%20y2%3D%2266%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%2254%22%20y1%3D%2228%22%20x2%3D%22296%22%20y2%3D%2228%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.3%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Crect%20x%3D%2250%22%20y%3D%2268%22%20width%3D%22250%22%20height%3D%2214%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Cpolygon%20points%3D%2250,82%2039,104%2061,104%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%23334155%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%2232%22%20y1%3D%22104%22%20x2%3D%2268%22%20y2%3D%22104%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Cpolygon%20points%3D%22250,82%20239,104%20261,104%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%23334155%22%20stroke-width%3D%221.8%22/%3E%3Cline%20x1%3D%22232%22%20y1%3D%22104%22%20x2%3D%22268%22%20y2%3D%22104%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22300%22%20y1%3D%2282%22%20x2%3D%22300%22%20y2%3D%22146%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22282%22%20y%3D%22146%22%20width%3D%2236%22%20height%3D%2230%22%20fill%3D%22%23fef3c7%22%20stroke%3D%22%23d97706%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%22108%22%20x2%3D%2250%22%20y2%3D%22138%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%22250%22%20y1%3D%22108%22%20x2%3D%22250%22%20y2%3D%22138%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%2254%22%20y1%3D%22132%22%20x2%3D%22246%22%20y2%3D%22132%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.3%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22254%22%20y1%3D%22132%22%20x2%3D%22296%22%20y2%3D%22132%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.3%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Ctext%20x%3D%22175%22%20y%3D%2221%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E4.0%20m%3C/text%3E%3Ctext%20x%3D%2250%22%20y%3D%2260%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EA%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%2260%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3EM%20%3D%2020%20kg%3C/text%3E%3Ctext%20x%3D%22250%22%20y%3D%2260%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EC%3C/text%3E%3Ctext%20x%3D%22300%22%20y%3D%2260%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EB%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22124%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E3.2%20m%3C/text%3E%3Ctext%20x%3D%22275%22%20y%3D%22124%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E0.8%20m%3C/text%3E%3Ctext%20x%3D%22300%22%20y%3D%22166%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%2392400e%22%3Em%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$15\\text{ kg}$ and $350\\text{ N}$",
+        "$20\\text{ kg}$ and $400\\text{ N}$",
+        "$30\\text{ kg}$ and $500\\text{ N}$",
+        "$30\\text{ kg}$ and $300\\text{ N}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> The weight $Mg = 200\\text{ N}$ of the uniform beam acts at its centre of mass $G$ ($2.0\\text{ m}$ from $A$), which lies at a horizontal distance of $3.2 - 2.0 = 1.2\\text{ m}$ to the left of support $C$.<br><b>Step 2:</b> At the verge of tipping about support $C$, the normal reaction at $A$ vanishes ($N_A = 0$); balancing torques about $C$ gives $Mg(1.2) = mg(0.8) \\implies 20(1.2) = 0.8m \\implies m = 30\\text{ kg}$.<br><b>Step 3:</b> From vertical force equilibrium at this critical instant, support $C$ bears the entire combined weight: $N_C = (M + m)g = (20 + 30)(10) = 500\\text{ N}$."
+    },
+    {
+      "id": "Q27",
+      "type": "mcq",
+      "sourceChapter": "Mechanical Properties of Solids",
+      "topic": "Elongation Under Self-Weight and Load",
+      "q": "A uniform metallic wire of length $L = 4\\text{ m}$, cross-sectional area $A = 2 \\times 10^{-6}\\text{ m}^{2}$, mass $M = 8\\text{ kg}$, and Young's modulus $Y = 2 \\times 10^{11}\\text{ N/m}^{2}$ hangs vertically from a rigid ceiling, with a block of mass $m = 6\\text{ kg}$ suspended from its lower end. Taking $g = 10\\text{ m/s}^{2}$, the total elongation produced in the wire is:",
+      "imgUrl": "",
+      "options": [
+        "$0.6\\text{ mm}$",
+        "$1.4\\text{ mm}$",
+        "$0.8\\text{ mm}$",
+        "$1.0\\text{ mm}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> The elongation due to the suspended load $m$ is $\\Delta l_1 = \\frac{mgL}{AY}$, while the elongation due to the wire's own uniformly distributed weight $M$ is $\\Delta l_2 = \\frac{MgL}{2AY}$.<br><b>Step 2:</b> Adding both contributions gives the total elongation $\\Delta l = \\frac{\\left(m + \\frac{M}{2}\\right)gL}{AY}$, where the effective mass is $6 + \\frac{8}{2} = 10\\text{ kg}$.<br><b>Step 3:</b> Substituting the given values yields $\\Delta l = \\frac{10 \\times 10 \\times 4}{(2 \\times 10^{-6})(2 \\times 10^{11})} = \\frac{400}{4 \\times 10^{5}} = 1.0 \\times 10^{-3}\\text{ m} = 1.0\\text{ mm}$."
+    },
+    {
+      "id": "Q28",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Induction",
+      "topic": "AC Generator",
+      "q": "A flat rectangular coil of $200$ turns and cross-sectional area $0.05\\text{ m}^{2}$ is rotated at a uniform angular speed of $50\\text{ rad/s}$ about an axis in its plane perpendicular to a uniform magnetic field of $0.2\\text{ T}$. If the total resistance of the closed coil circuit is $25\\ \\Omega$, the peak induced emf in the coil and the average power dissipated as heat over one complete rotation are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$100\\text{ V}$ and $200\\text{ W}$",
+        "$100\\text{ V}$ and $400\\text{ W}$",
+        "$50\\sqrt{2}\\text{ V}$ and $200\\text{ W}$",
+        "$200\\text{ V}$ and $400\\text{ W}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> The peak induced emf generated in a rotating coil of $N$ turns and area $A$ is $\\varepsilon_0 = NBA\\omega = 200 \\times 0.2 \\times 0.05 \\times 50 = 100\\text{ V}$.<br><b>Step 2:</b> The corresponding rms emf across the closed resistive coil is $\\varepsilon_{\\text{rms}} = \\frac{\\varepsilon_0}{\\sqrt{2}} = \\frac{100}{\\sqrt{2}}\\text{ V}$.<br><b>Step 3:</b> The average power dissipated as Joule heat over one complete cycle is $P_{\\text{avg}} = \\frac{\\varepsilon_{\\text{rms}}^{2}}{R} = \\frac{\\varepsilon_0^{2}}{2R} = \\frac{100^{2}}{2 \\times 25} = 200\\text{ W}$."
+    },
+    {
+      "id": "Q29",
+      "type": "mcq",
+      "sourceChapter": "Alternating Current",
+      "topic": "Impedance and Phase Angle in Series LCR Circuit",
+      "q": "In the series $LCR$ AC circuit shown in the figure, the source voltage is $V = 200\\sqrt{2}\\sin(100t)\\text{ V}$. Taking $\\tan 37^{\\circ} = \\frac{3}{4}$, the rms current in the circuit and the phase relationship between the source voltage and the current are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20195%22%20width%3D%22360%22%20height%3D%22195%22%3E%3Crect%20width%3D%22360%22%20height%3D%22195%22%20fill%3D%22%23ffffff%22/%3E%3Cpolyline%20points%3D%22162,145%2055,145%2055,55%2078,55%22%20fill%3D%22none%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2278%22%20y%3D%2247%22%20width%3D%2244%22%20height%3D%2216%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22122%22%20y1%3D%2255%22%20x2%3D%22148%22%20y2%3D%2255%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M%20148%2055%20A%208%2011%200%200%201%20164%2055%20A%208%2011%200%200%201%20180%2055%20A%208%2011%200%200%201%20196%2055%20A%208%2011%200%200%201%20212%2055%22%20fill%3D%22none%22%20stroke%3D%22%230f766e%22%20stroke-width%3D%222.2%22/%3E%3Cline%20x1%3D%22212%22%20y1%3D%2255%22%20x2%3D%22248%22%20y2%3D%2255%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22248%22%20y1%3D%2241%22%20x2%3D%22248%22%20y2%3D%2269%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.6%22/%3E%3Cline%20x1%3D%22258%22%20y1%3D%2241%22%20x2%3D%22258%22%20y2%3D%2269%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.6%22/%3E%3Cpolyline%20points%3D%22258,55%20305,55%20305,145%20198,145%22%20fill%3D%22none%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%22145%22%20r%3D%2218%22%20fill%3D%22%23f8fafc%22%20stroke%3D%22%23222222%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M%20169%20145%20Q%20174.5%20134%20180%20145%20T%20191%20145%22%20fill%3D%22none%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22100%22%20y%3D%2234%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3ER%20%3D%2040%20%CE%A9%3C/text%3E%3Ctext%20x%3D%22180%22%20y%3D%2234%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%230f766e%22%3EL%20%3D%200.8%20H%3C/text%3E%3Ctext%20x%3D%22258%22%20y%3D%2234%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EC%20%3D%20200%20%C2%B5F%3C/text%3E%3Ctext%20x%3D%22180%22%20y%3D%22183%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EV%20%3D%20200%E2%88%9A2%20sin(100t)%20V%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$4\\text{ A}$ and voltage lags current by $37^{\\circ}$",
+        "$4\\text{ A}$ and voltage leads current by $37^{\\circ}$",
+        "$4\\sqrt{2}\\text{ A}$ and voltage leads current by $53^{\\circ}$",
+        "$5\\text{ A}$ and voltage leads current by $37^{\\circ}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> Here $\\omega = 100\\text{ rad/s}$ and $V_{\\text{rms}} = 200\\text{ V}$; the reactances are $X_L = \\omega L = 100 \\times 0.8 = 80\\ \\Omega$ and $X_C = \\frac{1}{\\omega C} = \\frac{1}{100 \\times 200 \\times 10^{-6}} = 50\\ \\Omega$.<br><b>Step 2:</b> The circuit impedance is $Z = \\sqrt{R^{2} + (X_L - X_C)^{2}} = \\sqrt{40^{2} + (80 - 50)^{2}} = 50\\ \\Omega$, giving rms current $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{Z} = \\frac{200}{50} = 4\\text{ A}$.<br><b>Step 3:</b> Since $X_L > X_C$, the circuit is inductive and the source voltage leads the current by $\\phi = \\tan^{-1}\\left(\\frac{X_L - X_C}{R}\\right) = \\tan^{-1}\\left(\\frac{30}{40}\\right) = 37^{\\circ}$."
+    },
+    {
+      "id": "Q30",
+      "type": "mcq",
+      "sourceChapter": "Mechanical Properties of Fluids",
+      "topic": "Surface Energy and Splitting of Drops",
+      "q": "A spherical water drop of radius $R = 1\\text{ mm}$ is sprayed into $1000$ identical tiny spherical droplets at constant temperature. Taking the surface tension of water as $T = 0.07\\text{ N/m}$ and $\\pi = \\frac{22}{7}$, the work done against surface tension in this process is:",
+      "imgUrl": "",
+      "options": [
+        "$8.80\\ \\mu\\text{J}$",
+        "$15.84\\ \\mu\\text{J}$",
+        "$7.92\\ \\mu\\text{J}$",
+        "$3.96\\ \\mu\\text{J}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> By conservation of volume for $n = 1000$ identical droplets of radius $r$, $\\frac{4}{3}\\pi R^{3} = n\\left(\\frac{4}{3}\\pi r^{3}\\right) \\implies r = \\frac{R}{n^{1/3}} = \\frac{R}{10}$.<br><b>Step 2:</b> The increase in total surface area is $\\Delta A = n(4\\pi r^{2}) - 4\\pi R^{2} = 4\\pi R^{2}(n^{1/3} - 1) = 4\\pi R^{2}(10 - 1) = 36\\pi R^{2}$.<br><b>Step 3:</b> Therefore, the work done against surface tension is $W = T\\Delta A = 0.07 \\times 36 \\times \\frac{22}{7} \\times (10^{-3})^{2} = 7.92 \\times 10^{-6}\\text{ J} = 7.92\\ \\mu\\text{J}$."
+    },
+    {
+      "id": "Q31",
+      "type": "mcq",
+      "sourceChapter": "System of Particles and Rotational Motion",
+      "topic": "Rotational Dynamics of Rigid Body",
+      "q": "A uniform thin rod $AB$ of mass $M = 4\\text{ kg}$ and length $L = 1.5\\text{ m}$ is smoothly hinged at end $A$ so that it can rotate freely in a vertical plane. The rod is held horizontally and released from rest, as shown in the figure. Taking $g = 10\\text{ m/s}^{2}$, the initial angular acceleration of the rod and the upward vertical reaction force exerted by the hinge $A$ immediately after release are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20340%20165%22%20width%3D%22340%22%20height%3D%22165%22%3E%3Crect%20width%3D%22340%22%20height%3D%22165%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23475569%22/%3E%3C/marker%3E%3Cmarker%20id%3D%22arrR%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2252%22%20y1%3D%2222%22%20x2%3D%2252%22%20y2%3D%22142%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%2252%22%20y1%3D%2232%22%20x2%3D%2242%22%20y2%3D%2240%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%2252%22%20y1%3D%2252%22%20x2%3D%2242%22%20y2%3D%2260%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%2252%22%20y1%3D%2272%22%20x2%3D%2242%22%20y2%3D%2280%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%2252%22%20y1%3D%2292%22%20x2%3D%2242%22%20y2%3D%22100%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%2252%22%20y1%3D%22112%22%20x2%3D%2242%22%20y2%3D%22120%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%2252%22%20y1%3D%22132%22%20x2%3D%2242%22%20y2%3D%22140%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cpolygon%20points%3D%2252,62%2068,72%2052,82%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%23334155%22%20stroke-width%3D%221.8%22/%3E%3Crect%20x%3D%2268%22%20y%3D%2265%22%20width%3D%22216%22%20height%3D%2214%22%20fill%3D%22%23dbeafe%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%2268%22%20cy%3D%2272%22%20r%3D%225%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%2268%22%20cy%3D%2272%22%20r%3D%222%22%20fill%3D%22%23dc2626%22/%3E%3Cline%20x1%3D%2268%22%20y1%3D%2282%22%20x2%3D%2268%22%20y2%3D%22126%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%22284%22%20y1%3D%2282%22%20x2%3D%22284%22%20y2%3D%22126%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%2272%22%20y1%3D%22118%22%20x2%3D%22280%22%20y2%3D%22118%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.4%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cpath%20d%3D%22M%20294%2082%20A%2080%2080%200%200%201%20286%20118%22%20fill%3D%22none%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Ctext%20x%3D%2278%22%20y%3D%2253%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3EA%20(Hinge)%3C/text%3E%3Ctext%20x%3D%22284%22%20y%3D%2253%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3EB%3C/text%3E%3Ctext%20x%3D%22186%22%20y%3D%2253%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3EM%20%3D%204%20kg%3C/text%3E%3Ctext%20x%3D%22176%22%20y%3D%22136%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EL%20%3D%201.5%20m%3C/text%3E%3Ctext%20x%3D%22312%22%20y%3D%22104%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%23dc2626%22%3E%CF%89%20%3D%200%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$10\\text{ rad/s}^{2}$ and $20\\text{ N}$",
+        "$5\\text{ rad/s}^{2}$ and $10\\text{ N}$",
+        "$10\\text{ rad/s}^{2}$ and $10\\text{ N}$",
+        "$15\\text{ rad/s}^{2}$ and $10\\text{ N}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> Immediately after release from the horizontal position, taking torque about the hinge $A$ gives $\\tau_A = Mg\\frac{L}{2} = I_A \\alpha$, where $I_A = \\frac{1}{3}ML^{2}$; thus $\\alpha = \\frac{3g}{2L} = \\frac{3 \\times 10}{2 \\times 1.5} = 10\\text{ rad/s}^{2}$.<br><b>Step 2:</b> The initial downward linear acceleration of the centre of mass (at distance $\\frac{L}{2}$ from $A$) is $a_{\\text{COM}} = \\alpha\\frac{L}{2} = 10 \\times 0.75 = 7.5\\text{ m/s}^{2}$.<br><b>Step 3:</b> Applying Newton's second law vertically to the rod gives $Mg - R_y = Ma_{\\text{COM}} \\implies R_y = 4(10 - 7.5) = 10\\text{ N}$ upwards."
+    },
+    {
+      "id": "Q32",
+      "type": "mcq",
+      "sourceChapter": "Mechanical Properties of Fluids",
+      "topic": "Archimedes' Principle and Buoyancy",
+      "q": "A uniform cuboidal block of height $H = 8\\text{ cm}$ and density $850\\text{ kg/m}^{3}$ floats in equilibrium at the interface of two immiscible liquids—oil of density $600\\text{ kg/m}^{3}$ and water of density $1000\\text{ kg/m}^{3}$—such that its top face coincides with the free surface of the oil layer, as shown in the figure. Taking $g = 10\\text{ m/s}^{2}$, the height $x$ of the block submerged in water and the gauge pressure at the bottom face of the block are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20340%20215%22%20width%3D%22340%22%20height%3D%22215%22%3E%3Crect%20width%3D%22340%22%20height%3D%22215%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23475569%22/%3E%3C/marker%3E%3Cmarker%20id%3D%22arrR%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Crect%20x%3D%2236%22%20y%3D%2290%22%20width%3D%22218%22%20height%3D%22100%22%20fill%3D%22%23dbeafe%22/%3E%3Crect%20x%3D%2236%22%20y%3D%2254%22%20width%3D%22218%22%20height%3D%2236%22%20fill%3D%22%23fef3c7%22/%3E%3Cline%20x1%3D%2236%22%20y1%3D%2254%22%20x2%3D%22254%22%20y2%3D%2254%22%20stroke%3D%22%23d97706%22%20stroke-width%3D%221.6%22/%3E%3Cline%20x1%3D%2236%22%20y1%3D%2290%22%20x2%3D%22254%22%20y2%3D%2290%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%221.6%22/%3E%3Cpolyline%20points%3D%2236,30%2036,190%20254,190%20254,30%22%20fill%3D%22none%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.4%22/%3E%3Crect%20x%3D%22108%22%20y%3D%2254%22%20width%3D%2274%22%20height%3D%2296%22%20fill%3D%22%23cbd5e1%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22182%22%20y1%3D%2254%22%20x2%3D%22284%22%20y2%3D%2254%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%22182%22%20y1%3D%22150%22%20x2%3D%22284%22%20y2%3D%22150%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%22276%22%20y1%3D%2258%22%20x2%3D%22276%22%20y2%3D%22146%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.4%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%22206%22%20y1%3D%2294%22%20x2%3D%22206%22%20y2%3D%22146%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.4%22%20marker-start%3D%22url(%23arrR)%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Ctext%20x%3D%2272%22%20y%3D%2269%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%2392400e%22%3EOil%3C/text%3E%3Ctext%20x%3D%2272%22%20y%3D%2282%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2210%22%20fill%3D%22%2392400e%22%3E600%20kg/m%C2%B3%3C/text%3E%3Ctext%20x%3D%22145%22%20y%3D%2298%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%231e293b%22%3EBlock%3C/text%3E%3Ctext%20x%3D%22145%22%20y%3D%22113%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2210%22%20font-weight%3D%22bold%22%20fill%3D%22%231e293b%22%3E850%20kg/m%C2%B3%3C/text%3E%3Ctext%20x%3D%22145%22%20y%3D%22175%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3EWater%20(1000%20kg/m%C2%B3)%3C/text%3E%3Ctext%20x%3D%22220%22%20y%3D%22124%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3Ex%3C/text%3E%3Ctext%20x%3D%22305%22%20y%3D%22106%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3E8%20cm%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$5\\text{ cm}$ and $680\\text{ Pa}$",
+        "$5\\text{ cm}$ and $500\\text{ Pa}$",
+        "$3\\text{ cm}$ and $680\\text{ Pa}$",
+        "$6\\text{ cm}$ and $720\\text{ Pa}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> Let the cross-sectional area of the block be $A$; since its height in water is $x$ and its height in oil is $(8 - x)$, balancing weight against total upthrust gives $\\rho_b A(8)g = \\rho_{\\text{water}} A x g + \\rho_{\\text{oil}} A(8 - x)g$.<br><b>Step 2:</b> Substituting the densities yields $850 \\times 8 = 1000x + 600(8 - x) \\implies 6800 = 4800 + 400x \\implies x = 5\\text{ cm}$ (with $3\\text{ cm}$ in oil).<br><b>Step 3:</b> The gauge pressure at the bottom face of the block is $P_{\\text{gauge}} = \\rho_{\\text{oil}} g(0.03) + \\rho_{\\text{water}} g(0.05) = 600(10)(0.03) + 1000(10)(0.05) = 180 + 500 = 680\\text{ Pa}$."
+    },
+    {
+      "id": "Q33",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Induction",
+      "topic": "Faraday's Law and Induced Charge",
+      "q": "A square conducting coil of $50$ turns, side length $20\\text{ cm}$, and total resistance $5\\ \\Omega$ is placed with its plane perpendicular to a uniform magnetic field of $0.25\\text{ T}$. If the coil is rotated through $180^{\\circ}$ about an axis in its plane in $0.2\\text{ s}$, the magnitude of the average induced emf and the total charge that flows through any cross-section of the wire during this rotation are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$2.5\\text{ V}$ and $0.1\\text{ C}$",
+        "$5.0\\text{ V}$ and $0.2\\text{ C}$",
+        "$5.0\\text{ V}$ and $0.1\\text{ C}$",
+        "$2.5\\text{ V}$ and $0.2\\text{ C}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> The area of the square coil is $A = (0.20\\text{ m})^{2} = 0.04\\text{ m}^{2}$, and rotating the coil by $180^{\\circ}$ reverses the flux from $+BA$ to $-BA$, so the total flux linkage change is $|\\Delta\\Phi_{\\text{total}}| = 2NBA = 2 \\times 50 \\times 0.25 \\times 0.04 = 1.0\\text{ Wb}$.<br><b>Step 2:</b> By Faraday's law, the magnitude of the average induced emf is $\\varepsilon_{\\text{avg}} = \\frac{|\\Delta\\Phi_{\\text{total}}|}{\\Delta t} = \\frac{1.0}{0.2} = 5.0\\text{ V}$.<br><b>Step 3:</b> The total induced charge flowing through the coil is $q = \\frac{|\\Delta\\Phi_{\\text{total}}|}{R} = \\frac{1.0}{5} = 0.2\\text{ C}$."
+    },
+    {
+      "id": "Q34",
+      "type": "mcq",
+      "sourceChapter": "Alternating Current",
+      "topic": "RMS and Average Values of Combined Current",
+      "q": "The instantaneous current in a circuit is given by $I(t) = \\left(3 + 4\\sqrt{2}\\sin\\omega t\\right)\\text{ A}$. The root-mean-square (rms) value of the current and its average value over one complete cycle ($T = \\frac{2\\pi}{\\omega}$) are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$7\\text{ A}$ and $3\\text{ A}$",
+        "$5\\text{ A}$ and $0\\text{ A}$",
+        "$\\sqrt{41}\\text{ A}$ and $3\\text{ A}$",
+        "$5\\text{ A}$ and $3\\text{ A}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> For a combined current $I(t) = I_{\\text{DC}} + I_0\\sin\\omega t$, the mean square current over a full cycle is $\\langle I^{2} \\rangle = I_{\\text{DC}}^{2} + 2I_{\\text{DC}}I_0\\langle \\sin\\omega t \\rangle + I_0^{2}\\langle \\sin^{2}\\omega t \\rangle = I_{\\text{DC}}^{2} + \\frac{I_0^{2}}{2}$.<br><b>Step 2:</b> Substituting $I_{\\text{DC}} = 3\\text{ A}$ and $I_0 = 4\\sqrt{2}\\text{ A}$ gives $I_{\\text{rms}} = \\sqrt{3^{2} + \\frac{(4\\sqrt{2})^{2}}{2}} = \\sqrt{9 + 16} = 5\\text{ A}$.<br><b>Step 3:</b> Since the average of $\\sin\\omega t$ over one complete cycle is zero, the average current is $I_{\\text{avg}} = 3 + 0 = 3\\text{ A}$."
+    },
+    {
+      "id": "Q35",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Waves",
+      "topic": "Propagation in Material Media",
+      "q": "A plane electromagnetic wave of frequency $50\\text{ MHz}$ travelling in vacuum ($c = 3 \\times 10^{8}\\text{ m/s}$) enters normally into a transparent medium having relative permittivity $\\varepsilon_r = 4.5$ and relative permeability $\\mu_r = 2.0$. The speed and wavelength of the electromagnetic wave inside the medium are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$1.0 \\times 10^{8}\\text{ m/s}$ and $2.0\\text{ m}$",
+        "$1.0 \\times 10^{8}\\text{ m/s}$ and $6.0\\text{ m}$",
+        "$3.0 \\times 10^{8}\\text{ m/s}$ and $2.0\\text{ m}$",
+        "$1.5 \\times 10^{8}\\text{ m/s}$ and $3.0\\text{ m}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> The refractive index of the medium is $n = \\sqrt{\\mu_r \\varepsilon_r} = \\sqrt{2.0 \\times 4.5} = \\sqrt{9} = 3$.<br><b>Step 2:</b> The speed of the electromagnetic wave inside the medium decreases to $v = \\frac{c}{n} = \\frac{3 \\times 10^{8}}{3} = 1.0 \\times 10^{8}\\text{ m/s}$.<br><b>Step 3:</b> Because the frequency $f = 50\\text{ MHz} = 5.0 \\times 10^{7}\\text{ Hz}$ remains unchanged across the boundary, the wavelength inside the medium is $\\lambda = \\frac{v}{f} = \\frac{1.0 \\times 10^{8}}{5.0 \\times 10^{7}} = 2.0\\text{ m}$."
+    },
+    {
+      "id": "Q36",
+      "type": "mcq",
+      "sourceChapter": "System of Particles and Rotational Motion",
+      "topic": "Angular Momentum of a Particle",
+      "q": "A particle of mass $2\\text{ kg}$ is projected from level ground with an initial speed of $20\\text{ m/s}$ at an angle of $30^{\\circ}$ above the horizontal. Taking $g = 10\\text{ m/s}^{2}$, the magnitude of the angular momentum of the particle about the point of projection at the instant it reaches the highest point of its trajectory is:",
+      "imgUrl": "",
+      "options": [
+        "$100\\text{ kg}\\cdot\\text{m}^{2}\\text{/s}$",
+        "$200\\sqrt{3}\\text{ kg}\\cdot\\text{m}^{2}\\text{/s}$",
+        "$100\\sqrt{3}\\text{ kg}\\cdot\\text{m}^{2}\\text{/s}$",
+        "$50\\sqrt{3}\\text{ kg}\\cdot\\text{m}^{2}\\text{/s}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> The initial velocity components are $u_x = u\\cos 30^{\\circ} = 20 \\times \\frac{\\sqrt{3}}{2} = 10\\sqrt{3}\\text{ m/s}$ and $u_y = u\\sin 30^{\\circ} = 20 \\times \\frac{1}{2} = 10\\text{ m/s}$.<br><b>Step 2:</b> At the highest point, the velocity is purely horizontal ($v = u_x = 10\\sqrt{3}\\text{ m/s}$) and the vertical height above the point of projection is $H = \\frac{u_y^{2}}{2g} = \\frac{10^{2}}{2 \\times 10} = 5\\text{ m}$.<br><b>Step 3:</b> Since $H$ is the perpendicular lever arm from the point of projection to the horizontal momentum vector, $L = m v H = 2 \\times 10\\sqrt{3} \\times 5 = 100\\sqrt{3}\\text{ kg}\\cdot\\text{m}^{2}\\text{/s}$."
+    },
+    {
+      "id": "Q37",
+      "type": "mcq",
+      "sourceChapter": "Mechanical Properties of Solids",
+      "topic": "Stress and Strain in Parallel Wires",
+      "q": "A rigid horizontal bar $AB$ of negligible mass and length $L = 1.5\\text{ m}$ is suspended by two vertical wires of equal initial length attached at its ends, as shown in the figure. The steel wire at end $A$ has cross-sectional area $A_1 = 2\\text{ mm}^{2}$ and Young's modulus $Y_1 = 2 \\times 10^{11}\\text{ N/m}^{2}$, while the brass wire at end $B$ has $A_2 = 1\\text{ mm}^{2}$ and $Y_2 = 1 \\times 10^{11}\\text{ N/m}^{2}$. The distances $x$ from end $A$ at which a weight $W$ must be suspended to produce (i) equal stresses in both wires and (ii) equal strains in both wires are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20205%22%20width%3D%22360%22%20height%3D%22205%22%3E%3Crect%20width%3D%22360%22%20height%3D%22205%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23475569%22/%3E%3C/marker%3E%3Cmarker%20id%3D%22arrR%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%2245%22%20y1%3D%2224%22%20x2%3D%22315%22%20y2%3D%2224%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.5%22/%3E%3Cline%20x1%3D%2260%22%20y1%3D%2224%22%20x2%3D%2268%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%2290%22%20y1%3D%2224%22%20x2%3D%2298%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22120%22%20y1%3D%2224%22%20x2%3D%22128%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22150%22%20y1%3D%2224%22%20x2%3D%22158%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22180%22%20y1%3D%2224%22%20x2%3D%22188%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22210%22%20y1%3D%2224%22%20x2%3D%22218%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22240%22%20y1%3D%2224%22%20x2%3D%22248%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22270%22%20y1%3D%2224%22%20x2%3D%22278%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%22300%22%20y1%3D%2224%22%20x2%3D%22308%22%20y2%3D%2214%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.3%22/%3E%3Cline%20x1%3D%2278%22%20y1%3D%2224%22%20x2%3D%2278%22%20y2%3D%22112%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.8%22/%3E%3Cline%20x1%3D%22282%22%20y1%3D%2224%22%20x2%3D%22282%22%20y2%3D%22112%22%20stroke%3D%22%23d97706%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2278%22%20y%3D%22112%22%20width%3D%22204%22%20height%3D%2212%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22138%22%20y1%3D%22124%22%20x2%3D%22138%22%20y2%3D%22160%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22120%22%20y%3D%22160%22%20width%3D%2236%22%20height%3D%2228%22%20fill%3D%22%23fee2e2%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%2282%22%20y1%3D%2272%22%20x2%3D%22278%22%20y2%3D%2272%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.3%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%2278%22%20y1%3D%22126%22%20x2%3D%2278%22%20y2%3D%22154%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.1%22%20stroke-dasharray%3D%223,2%22/%3E%3Cline%20x1%3D%2282%22%20y1%3D%22146%22%20x2%3D%22134%22%20y2%3D%22146%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%221.3%22%20marker-start%3D%22url(%23arrR)%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Ctext%20x%3D%2239%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231d4ed8%22%3ESteel%3C/text%3E%3Ctext%20x%3D%2239%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20fill%3D%22%231e3a8a%22%3EA%3Ctspan%20dy%3D%223%22%20font-size%3D%228%22%3E1%3C/tspan%3E%3Ctspan%20dy%3D%22-3%22%3E,%20Y%3C/tspan%3E%3Ctspan%20dy%3D%223%22%20font-size%3D%228%22%3E1%3C/tspan%3E%3C/text%3E%3Ctext%20x%3D%22321%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23d97706%22%3EBrass%3C/text%3E%3Ctext%20x%3D%22321%22%20y%3D%2280%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2211%22%20fill%3D%22%2392400e%22%3EA%3Ctspan%20dy%3D%223%22%20font-size%3D%228%22%3E2%3C/tspan%3E%3Ctspan%20dy%3D%22-3%22%3E,%20Y%3C/tspan%3E%3Ctspan%20dy%3D%223%22%20font-size%3D%228%22%3E2%3C/tspan%3E%3C/text%3E%3Ctext%20x%3D%22180%22%20y%3D%2264%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3EL%20%3D%201.5%20m%3C/text%3E%3Ctext%20x%3D%2264%22%20y%3D%22122%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EA%3C/text%3E%3Ctext%20x%3D%22296%22%20y%3D%22122%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23222222%22%3EB%3C/text%3E%3Ctext%20x%3D%22108%22%20y%3D%22140%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3Ex%3C/text%3E%3Ctext%20x%3D%22138%22%20y%3D%22179%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%23991b1b%22%3EW%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$0.3\\text{ m}$ and $0.5\\text{ m}$",
+        "$0.5\\text{ m}$ and $0.3\\text{ m}$",
+        "$0.75\\text{ m}$ and $0.3\\text{ m}$",
+        "$0.5\\text{ m}$ and $0.75\\text{ m}$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> For rotational equilibrium of the bar about the point of suspension of weight $W$, the wire tensions satisfy $T_1 x = T_2(L - x) \\implies \\frac{T_1}{T_2} = \\frac{L - x}{x}$.<br><b>Step 2:</b> For equal stresses ($\\frac{T_1}{A_1} = \\frac{T_2}{A_2}$), we have $\\frac{T_1}{T_2} = \\frac{A_1}{A_2} = \\frac{2}{1}$, giving $\\frac{1.5 - x_1}{x_1} = 2 \\implies 3x_1 = 1.5 \\implies x_1 = 0.5\\text{ m}$.<br><b>Step 3:</b> For equal strains ($\\frac{T_1}{A_1 Y_1} = \\frac{T_2}{A_2 Y_2}$), we have $\\frac{T_1}{T_2} = \\frac{A_1 Y_1}{A_2 Y_2} = \\frac{2 \\times 2}{1 \\times 1} = 4$, giving $\\frac{1.5 - x_2}{x_2} = 4 \\implies 5x_2 = 1.5 \\implies x_2 = 0.3\\text{ m}$."
+    },
+    {
+      "id": "Q38",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Induction",
+      "topic": "Lenz's Law",
+      "q": "Two rectangular conducting loops $A$ and $B$ lie in the same plane on opposite sides of a very long straight wire carrying an upward current $I$, as shown in the figure. If the current $I$ in the straight wire decreases steadily with time, the directions of the induced currents in loops $A$ and $B$, and the direction of the net magnetic force acting on loop $B$, are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20195%22%20width%3D%22360%22%20height%3D%22195%22%3E%3Crect%20width%3D%22360%22%20height%3D%22195%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arrR%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Cline%20x1%3D%22180%22%20y1%3D%2216%22%20x2%3D%22180%22%20y2%3D%22164%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.6%22/%3E%3Cline%20x1%3D%22180%22%20y1%3D%22112%22%20x2%3D%22180%22%20y2%3D%2268%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.6%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Crect%20x%3D%2248%22%20y%3D%2248%22%20width%3D%2284%22%20height%3D%2284%22%20fill%3D%22%23f8fafc%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.2%22/%3E%3Crect%20x%3D%22228%22%20y%3D%2248%22%20width%3D%2284%22%20height%3D%2284%22%20fill%3D%22%23f8fafc%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.2%22/%3E%3Ctext%20x%3D%2290%22%20y%3D%2295%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3ELoop%20A%3C/text%3E%3Ctext%20x%3D%22270%22%20y%3D%2295%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3ELoop%20B%3C/text%3E%3Ctext%20x%3D%22195%22%20y%3D%2296%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3EI%3C/text%3E%3Ctext%20x%3D%22180%22%20y%3D%22184%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23475569%22%3E(Current%20I%20is%20decreasing%20steadily)%3C/text%3E%3C/svg%3E",
+      "options": [
+        "Clockwise in $A$, anticlockwise in $B$, and away from the wire",
+        "Anticlockwise in $A$, clockwise in $B$, and away from the wire",
+        "Clockwise in $A$, anticlockwise in $B$, and towards the wire",
+        "Anticlockwise in $A$, clockwise in $B$, and towards the wire"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> By the right-hand thumb rule, the upward current $I$ produces a magnetic field directed out of the plane through loop $A$ and into the plane through loop $B$.<br><b>Step 2:</b> Because $I$ is decreasing, the outward flux through $A$ and inward flux through $B$ both decrease; by Lenz's law, induced currents oppose this decrease by producing an outward field in $A$ (anticlockwise) and an inward field in $B$ (clockwise).<br><b>Step 3:</b> In loop $B$'s clockwise current, the side closest to the straight wire carries an upward current parallel to $I$, causing a stronger attraction than the repulsion on the farther side; hence the net magnetic force on loop $B$ is towards the wire."
+    },
+    {
+      "id": "Q39",
+      "type": "mcq",
+      "sourceChapter": "Alternating Current",
+      "topic": "Series LCR Circuit at Resonance",
+      "q": "A series $LCR$ circuit containing a resistor of resistance $R = 40\\ \\Omega$ is connected across a $200\\text{ V}$ (rms) AC source. When only the capacitor is removed from the circuit, the current lags behind the source voltage by $60^{\\circ}$; when only the inductor is removed from the circuit, the current leads the source voltage by $60^{\\circ}$. The rms current and the average power dissipated in the complete $LCR$ circuit are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$5\\text{ A}$ and $1000\\text{ W}$",
+        "$2.5\\text{ A}$ and $500\\text{ W}$",
+        "$5\\text{ A}$ and $500\\text{ W}$",
+        "$2.5\\text{ A}$ and $250\\text{ W}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> When only the capacitor is removed, the circuit becomes an $LR$ circuit with $\\tan 60^{\\circ} = \\frac{X_L}{R} \\implies X_L = R\\tan 60^{\\circ}$; when only the inductor is removed, it becomes a $CR$ circuit with $\\tan 60^{\\circ} = \\frac{X_C}{R} \\implies X_C = R\\tan 60^{\\circ}$.<br><b>Step 2:</b> Since $X_L = X_C$, the complete $LCR$ circuit is at resonance with impedance $Z = R = 40\\ \\Omega$ and power factor $\\cos\\phi = 1$.<br><b>Step 3:</b> Therefore, the rms current is $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{R} = \\frac{200}{40} = 5\\text{ A}$, and the average power dissipated is $P_{\\text{avg}} = I_{\\text{rms}}^{2} R = (5)^{2}(40) = 1000\\text{ W}$."
+    },
+    {
+      "id": "Q40",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Waves",
+      "topic": "Intensity and Field Amplitudes",
+      "q": "A point source emits electromagnetic radiation uniformly in all directions with an average power of $270\\text{ W}$. Taking $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\text{ N}\\cdot\\text{m}^{2}\\text{C}^{-2}$ and $c = 3 \\times 10^{8}\\text{ m/s}$, the rms electric field and rms magnetic field at a distance of $3\\text{ m}$ from the source are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$30\\sqrt{2}\\text{ V/m}$ and $0.1\\ \\mu\\text{T}$",
+        "$15\\text{ V/m}$ and $0.05\\ \\mu\\text{T}$",
+        "$30\\text{ V/m}$ and $0.1\\ \\mu\\text{T}$",
+        "$30\\text{ V/m}$ and $0.2\\ \\mu\\text{T}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> At a distance $r = 3\\text{ m}$, the intensity of radiation from the isotropic point source is $I = \\frac{P}{4\\pi r^{2}}$, which also equals $I = \\varepsilon_0 c E_{\\text{rms}}^{2}$.<br><b>Step 2:</b> Rearranging gives $E_{\\text{rms}}^{2} = \\left(\\frac{1}{4\\pi\\varepsilon_0}\\right)\\frac{P}{cr^{2}} = \\frac{(9 \\times 10^{9})(270)}{(3 \\times 10^{8})(3)^{2}} = 900\\text{ V}^{2}\\text{/m}^{2} \\implies E_{\\text{rms}} = 30\\text{ V/m}$.<br><b>Step 3:</b> The corresponding rms magnetic field is $B_{\\text{rms}} = \\frac{E_{\\text{rms}}}{c} = \\frac{30}{3 \\times 10^{8}} = 1.0 \\times 10^{-7}\\text{ T} = 0.1\\ \\mu\\text{T}$."
+    },
+    {
+      "id": "Q41",
+      "type": "mcq",
+      "sourceChapter": "System of Particles and Rotational Motion",
+      "topic": "Pure Rolling on an Inclined Plane",
+      "q": "A uniform solid cylinder of mass $3\\text{ kg}$ rolls without slipping down a rough inclined plane making an angle of $37^{\\circ}$ with the horizontal. Taking $g = 10\\text{ m/s}^{2}$, $\\sin 37^{\\circ} = \\frac{3}{5}$, and $\\cos 37^{\\circ} = \\frac{4}{5}$, the magnitude of the static friction force acting on the cylinder and the minimum coefficient of static friction $\\mu_{\\min}$ required to prevent slipping are respectively:",
+      "imgUrl": "",
+      "options": [
+        "$12\\text{ N}$ and $0.50$",
+        "$6\\text{ N}$ and $0.25$",
+        "$6\\text{ N}$ and $0.50$",
+        "$9\\text{ N}$ and $0.375$"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> For a uniform solid cylinder ($\\frac{I}{mR^{2}} = \\frac{1}{2}$) rolling without slipping down an incline, the linear acceleration of its centre of mass is $a = \\frac{g\\sin 37^{\\circ}}{1 + \\frac{1}{2}} = \\frac{2}{3}(10)\\left(\\frac{3}{5}\\right) = 4\\text{ m/s}^{2}$.<br><b>Step 2:</b> Applying Newton's second law along the incline gives $mg\\sin 37^{\\circ} - f_s = ma \\implies f_s = 3(10)\\left(\\frac{3}{5}\\right) - 3(4) = 18 - 12 = 6\\text{ N}$.<br><b>Step 3:</b> The normal reaction from the plane is $N = mg\\cos 37^{\\circ} = 3(10)\\left(\\frac{4}{5}\\right) = 24\\text{ N}$, so the minimum coefficient of static friction required for pure rolling is $\\mu_{\\min} = \\frac{f_s}{N} = \\frac{6}{24} = 0.25$."
+    },
+    {
+      "id": "Q42",
+      "type": "mcq",
+      "sourceChapter": "Mechanical Properties of Fluids",
+      "topic": "Bernoulli's Principle and Venturi Meter",
+      "q": "Water flows steadily through a horizontal Venturi tube whose wide section has cross-sectional area $A_1 = 50\\text{ cm}^{2}$ and narrow constriction has cross-sectional area $A_2 = 30\\text{ cm}^{2}$, as shown in the figure. If the difference in water levels in the two vertical open standpipes is $h = 20\\text{ cm}$ and $g = 10\\text{ m/s}^{2}$, the speed of water in the narrow section and the volume rate of flow through the pipe are respectively:",
+      "imgUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20215%22%20width%3D%22360%22%20height%3D%22215%22%3E%3Crect%20width%3D%22360%22%20height%3D%22215%22%20fill%3D%22%23ffffff%22/%3E%3Cdefs%3E%3Cmarker%20id%3D%22arr%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%225%22%20markerHeight%3D%225%22%20orient%3D%22auto-start-reverse%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23475569%22/%3E%3C/marker%3E%3Cmarker%20id%3D%22arrR%22%20viewBox%3D%220%200%2010%2010%22%20refX%3D%228%22%20refY%3D%225%22%20markerWidth%3D%226%22%20markerHeight%3D%226%22%20orient%3D%22auto%22%3E%3Cpath%20d%3D%22M%200%201%20L%2010%205%20L%200%209%20z%22%20fill%3D%22%23dc2626%22/%3E%3C/marker%3E%3C/defs%3E%3Cpolygon%20points%3D%2230,128%20120,128%20165,142%20235,142%20280,128%20330,128%20330,182%20280,182%20235,168%20165,168%20120,182%2030,182%22%20fill%3D%22%23e0f2fe%22/%3E%3Crect%20x%3D%2276%22%20y%3D%2248%22%20width%3D%2216%22%20height%3D%2282%22%20fill%3D%22%23e0f2fe%22/%3E%3Crect%20x%3D%22192%22%20y%3D%2296%22%20width%3D%2216%22%20height%3D%2248%22%20fill%3D%22%23e0f2fe%22/%3E%3Cline%20x1%3D%2276%22%20y1%3D%2248%22%20x2%3D%2292%22%20y2%3D%2248%22%20stroke%3D%22%230284c7%22%20stroke-width%3D%222%22/%3E%3Cline%20x1%3D%22192%22%20y1%3D%2296%22%20x2%3D%22208%22%20y2%3D%2296%22%20stroke%3D%22%230284c7%22%20stroke-width%3D%222%22/%3E%3Cpolyline%20points%3D%2230,128%2076,128%2076,24%22%20fill%3D%22none%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.2%22/%3E%3Cpolyline%20points%3D%2292,24%2092,128%20120,128%20165,142%20192,142%20192,24%22%20fill%3D%22none%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.2%22/%3E%3Cpolyline%20points%3D%22208,24%20208,142%20235,142%20280,128%20330,128%22%20fill%3D%22none%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.2%22/%3E%3Cpolyline%20points%3D%2230,182%20120,182%20165,168%20235,168%20280,182%20330,182%22%20fill%3D%22none%22%20stroke%3D%22%23334155%22%20stroke-width%3D%222.2%22/%3E%3Cline%20x1%3D%2294%22%20y1%3D%2248%22%20x2%3D%22266%22%20y2%3D%2248%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.2%22%20stroke-dasharray%3D%224,3%22/%3E%3Cline%20x1%3D%22210%22%20y1%3D%2296%22%20x2%3D%22266%22%20y2%3D%2296%22%20stroke%3D%22%2364748b%22%20stroke-width%3D%221.2%22%20stroke-dasharray%3D%224,3%22/%3E%3Cline%20x1%3D%22258%22%20y1%3D%2252%22%20x2%3D%22258%22%20y2%3D%2292%22%20stroke%3D%22%23475569%22%20stroke-width%3D%221.4%22%20marker-start%3D%22url(%23arr)%22%20marker-end%3D%22url(%23arr)%22/%3E%3Cline%20x1%3D%2236%22%20y1%3D%22155%22%20x2%3D%2266%22%20y2%3D%22155%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.2%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Cline%20x1%3D%22168%22%20y1%3D%22155%22%20x2%3D%22200%22%20y2%3D%22155%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%222.2%22%20marker-end%3D%22url(%23arrR)%22/%3E%3Ctext%20x%3D%2251%22%20y%3D%22146%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3Ev%3Ctspan%20dy%3D%223%22%20font-size%3D%229%22%20font-style%3D%22normal%22%3E1%3C/tspan%3E%3C/text%3E%3Ctext%20x%3D%22217%22%20y%3D%22159%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20font-style%3D%22italic%22%20fill%3D%22%23dc2626%22%3Ev%3Ctspan%20dy%3D%223%22%20font-size%3D%229%22%20font-style%3D%22normal%22%3E2%3C/tspan%3E%3C/text%3E%3Ctext%20x%3D%22268%22%20y%3D%2276%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%23334155%22%3Eh%20%3D%2020%20cm%3C/text%3E%3Ctext%20x%3D%2284%22%20y%3D%22202%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3EA%3Ctspan%20dy%3D%223%22%20font-size%3D%229%22%3E1%3C/tspan%3E%3Ctspan%20dy%3D%22-3%22%3E%20%3D%2050%20cm%C2%B2%3C/tspan%3E%3C/text%3E%3Ctext%20x%3D%22200%22%20y%3D%22192%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial,sans-serif%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%20fill%3D%22%231e3a8a%22%3EA%3Ctspan%20dy%3D%223%22%20font-size%3D%229%22%3E2%3C/tspan%3E%3Ctspan%20dy%3D%22-3%22%3E%20%3D%2030%20cm%C2%B2%3C/tspan%3E%3C/text%3E%3C/svg%3E",
+      "options": [
+        "$1.5\\text{ m/s}$ and $7.5 \\times 10^{-3}\\text{ m}^{3}\\text{/s}$",
+        "$2.0\\text{ m/s}$ and $6.0 \\times 10^{-3}\\text{ m}^{3}\\text{/s}$",
+        "$2.5\\text{ m/s}$ and $7.5 \\times 10^{-3}\\text{ m}^{3}\\text{/s}$",
+        "$2.5\\text{ m/s}$ and $1.25 \\times 10^{-2}\\text{ m}^{3}\\text{/s}$"
+      ],
+      "correct": 2,
+      "sol": "<b>Step 1:</b> By the equation of continuity ($A_1 v_1 = A_2 v_2$), we have $50 v_1 = 30 v_2 \\implies v_1 = \\frac{3}{5}v_2$.<br><b>Step 2:</b> Applying Bernoulli's equation to the horizontal pipe with $P_1 - P_2 = \\rho gh$ gives $v_2^{2} - v_1^{2} = 2gh = 2(10)(0.20) = 4\\text{ m}^{2}\\text{/s}^{2}$; substituting $v_1 = \\frac{3}{5}v_2$ yields $\\frac{16}{25}v_2^{2} = 4 \\implies v_2 = 2.5\\text{ m/s}$.<br><b>Step 3:</b> The volume rate of flow is $Q = A_2 v_2 = (30 \\times 10^{-4}\\text{ m}^{2})(2.5\\text{ m/s}) = 7.5 \\times 10^{-3}\\text{ m}^{3}\\text{/s}$."
+    },
+    {
+      "id": "Q43",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Induction",
+      "topic": "Self-Inductance and Magnetic Energy",
+      "q": "A closely wound long solenoid of length $0.5\\text{ m}$ and cross-sectional area $5\\text{ cm}^{2}$ has $1000$ turns. If a core of relative permeability $\\mu_r = 250$ is completely inserted into the solenoid and a steady current of $2\\text{ A}$ is passed through it, the self-inductance of the solenoid and the magnetic energy stored in it are respectively: (Take $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T}\\cdot\\text{m/A}$)",
+      "imgUrl": "",
+      "options": [
+        "$0.1\\pi\\text{ H}$ and $0.2\\pi\\text{ J}$",
+        "$0.1\\pi\\text{ H}$ and $0.4\\pi\\text{ J}$",
+        "$0.05\\pi\\text{ H}$ and $0.1\\pi\\text{ J}$",
+        "$0.2\\pi\\text{ H}$ and $0.4\\pi\\text{ J}$"
+      ],
+      "correct": 0,
+      "sol": "<b>Step 1:</b> The self-inductance of a long solenoid filled with a core of relative permeability $\\mu_r$ is $L = \\frac{\\mu_r \\mu_0 N^{2} A}{l}$.<br><b>Step 2:</b> Substituting $\\mu_r = 250$, $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T}\\cdot\\text{m/A}$, $N = 10^{3}$, $A = 5 \\times 10^{-4}\\text{ m}^{2}$, and $l = 0.5\\text{ m}$ gives $L = \\frac{250 \\times (4\\pi \\times 10^{-7}) \\times 10^{6} \\times (5 \\times 10^{-4})}{0.5} = 0.1\\pi\\text{ H}$.<br><b>Step 3:</b> The magnetic potential energy stored in the inductor carrying steady current $I = 2\\text{ A}$ is $U = \\frac{1}{2}LI^{2} = \\frac{1}{2}(0.1\\pi)(2)^{2} = 0.2\\pi\\text{ J}$."
+    },
+    {
+      "id": "Q44",
+      "type": "mcq",
+      "sourceChapter": "Alternating Current",
+      "topic": "Series LR Circuit",
+      "q": "An electric lamp rated $(120\\text{ W},\\ 120\\text{ V})$ is to be operated at its rated power from an AC supply of $200\\text{ V}$ (rms) and frequency $\\frac{50}{\\pi}\\text{ Hz}$ by connecting an ideal inductor of self-inductance $L$ in series with it. The required value of $L$ is:",
+      "imgUrl": "",
+      "options": [
+        "$0.8\\text{ H}$",
+        "$1.2\\text{ H}$",
+        "$2.0\\text{ H}$",
+        "$1.6\\text{ H}$"
+      ],
+      "correct": 3,
+      "sol": "<b>Step 1:</b> For the lamp to operate at its rated specifications ($V_R = 120\\text{ V}$, $P = 120\\text{ W}$), the required rms current in the series circuit is $I_{\\text{rms}} = \\frac{P}{V_R} = \\frac{120}{120} = 1\\text{ A}$.<br><b>Step 2:</b> Since the voltages across the resistive lamp and the ideal inductor are $90^{\\circ}$ out of phase, $V_{\\text{rms}}^{2} = V_R^{2} + V_L^{2} \\implies V_L = \\sqrt{200^{2} - 120^{2}} = 160\\text{ V}$, which gives inductive reactance $X_L = \\frac{V_L}{I_{\\text{rms}}} = 160\\ \\Omega$.<br><b>Step 3:</b> Using $X_L = 2\\pi f L$ with $2\\pi f = 2\\pi\\left(\\frac{50}{\\pi}\\right) = 100\\text{ rad/s}$ yields $L = \\frac{160}{100} = 1.6\\text{ H}$."
+    },
+    {
+      "id": "Q45",
+      "type": "mcq",
+      "sourceChapter": "Electromagnetic Waves",
+      "topic": "Properties and Energy Density of EM Waves",
+      "q": "Consider the following two statements:<br><b>Statement I:</b> In a plane electromagnetic wave propagating in vacuum, the average energy density associated with the electric field is equal to the average energy density associated with the magnetic field.<br><b>Statement II:</b> In a plane electromagnetic wave propagating in vacuum, the electric and magnetic field vectors oscillate in mutually perpendicular planes with a phase difference of $\\frac{\\pi}{2}$ between them.<br>In the light of the above statements, choose the correct option:",
+      "imgUrl": "",
+      "options": [
+        "Both Statement I and Statement II are correct",
+        "Statement I is correct, but Statement II is incorrect",
+        "Statement I is incorrect, but Statement II is correct",
+        "Both Statement I and Statement II are incorrect"
+      ],
+      "correct": 1,
+      "sol": "<b>Step 1:</b> In a plane electromagnetic wave in vacuum, $E_0 = cB_0$ with $c^{2} = \\frac{1}{\\mu_0 \\varepsilon_0}$, so the average electric energy density is $u_E = \\frac{1}{4}\\varepsilon_0 E_0^{2} = \\frac{1}{4}\\varepsilon_0 (c^{2}B_0^{2}) = \\frac{B_0^{2}}{4\\mu_0} = u_B$; hence Statement I is correct.<br><b>Step 2:</b> Although the electric field $\\vec{E}$ and magnetic field $\\vec{B}$ oscillate in mutually perpendicular planes perpendicular to the direction of propagation, they reach their maxima and zeros simultaneously.<br><b>Step 3:</b> Because $\\vec{E}$ and $\\vec{B}$ oscillate in the same phase (phase difference $0$, not $\\frac{\\pi}{2}$), Statement II is incorrect."
+    }
   ]
 }
